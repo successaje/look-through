@@ -1,7 +1,7 @@
 "use client";
 
 import { useQuery } from "@tanstack/react-query";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import type { Board, CompanyDetail, CompanyRow, LensView, QuoteView, TokenView } from "./types";
 import type { Lens } from "./lookthrough";
 import type { LensChoice } from "./lens-context";
@@ -64,8 +64,9 @@ export function useDebounced<T>(value: T, ms: number): T {
   return v;
 }
 
+const noop = () => () => {};
+
+/** True on the client after hydration, false during server render. */
 export function useMounted(): boolean {
-  const [m, setM] = useState(false);
-  useEffect(() => setM(true), []);
-  return m;
+  return useSyncExternalStore(noop, () => true, () => false);
 }

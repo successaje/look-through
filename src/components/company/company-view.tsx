@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { ArrowLeft, ArrowUpRight, Check, Copy } from "lucide-react";
 import { useCompany, pickLens } from "@/lib/hooks";
 import { LENS_COPY, useLens } from "@/lib/lens-context";
@@ -35,7 +35,7 @@ export function CompanyView({ id, fallbackName, ticker }: { id: string; fallback
       ) : isLoading || !data ? (
         <CompanySkeleton name={fallbackName} ticker={ticker} />
       ) : (
-        <Loaded detail={data} />
+        <Loaded key={data.row.entityId} detail={data} />
       )}
     </div>
   );
@@ -45,7 +45,6 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
   const { row } = detail;
   const { lens: choice } = useLens();
   const [tokenIdx, setTokenIdx] = useState(Math.max(row.primaryToken, 0));
-  useEffect(() => setTokenIdx(Math.max(row.primaryToken, 0)), [row.entityId, row.primaryToken]);
 
   const token: TokenView | undefined = row.tokens[tokenIdx];
   const hasMarket = !!token?.tradable;

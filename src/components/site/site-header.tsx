@@ -24,11 +24,9 @@ export function SiteHeader() {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-  useEffect(() => setOpen(false), [pathname]);
 
   return (
     <header
@@ -87,7 +85,7 @@ export function SiteHeader() {
           >
             <div className="flex flex-col gap-1 px-4 py-3">
               {NAV.map((n) => (
-                <Link key={n.href} href={n.href} className="rounded-lg px-3 py-2.5 text-base text-fg hover:bg-fg/5">
+                <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-2.5 text-base text-fg hover:bg-fg/5">
                   {n.label}
                 </Link>
               ))}
