@@ -69,7 +69,8 @@ const TTL = {
   spot: 30_000,
   tokenMarkets: 60_000,
   jupPrices: 30_000,
-  entity: 6 * 60 * MIN,
+  // Holdings move a few times a month. Without a key, re-checking them costs most of the rate limit.
+  entity: (cgk.coingeckoMode === "keyless" ? 24 : 6) * 60 * MIN,
   pools: 2 * MIN,
   history: 30 * MIN,
 };
@@ -196,9 +197,16 @@ const SPOT_FALLBACK_MINTS: Record<string, string> = {
   ethereum: "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
 };
 
+/** Resolve to null if the promise has not settled in time. The work continues and fills the cache for the next caller. */
+function within<T>(p: Promise<T>, ms: number): Promise<T | null> {
+  return Promise.race([p, new Promise<null>((r) => setTimeout(() => r(null), ms))]);
+}
+
 async function loadSpot(): Promise<cgk.CgSimplePrice> {
   try {
-    return await cgk.simplePrice(RESERVE_IDS);
+    const fast = await within(cgk.simplePrice(RESERVE_IDS), 6000);
+    if (!fast) throw new Error("CoinGecko spot price timed out");
+    return fast;
   } catch (e) {
     const px = await jup.prices(Object.values(SPOT_FALLBACK_MINTS));
     const out: cgk.CgSimplePrice = {};
@@ -221,8 +229,10 @@ const MIN_TRADABLE_LIQUIDITY_USD = 500;
 export async function getBoard(): Promise<Board> {
   const [spotHit, marketsHit, jupHit, entities] = await Promise.all([
     cached("spot", TTL.spot, loadSpot),
-    cached("token-markets", TTL.tokenMarkets, () => cgk.markets(ALL_TOKEN_IDS)).catch(() => null),
-    cached("jup-prices", TTL.jupPrices, () => jup.prices(ALL_MINTS)).catch(() => null),
+    // Never hold the page for these two: if one is slow, serve without it and
+    // let the in-flight request fill the cache for the next refresh.
+    within(cached("token-markets", TTL.tokenMarkets, () => cgk.markets(ALL_TOKEN_IDS)).catch(() => null), 7000),
+    within(cached("jup-prices", TTL.jupPrices, () => jup.prices(ALL_MINTS)).catch(() => null), 7000),
     Promise.all(UNIVERSE.map((c) => getEntity(c.entityId))),
   ]);
 
