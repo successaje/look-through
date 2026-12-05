@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:27:11.098Z",
+  "generatedAt": "2026-12-05T19:31:23.846Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -2095,6 +2095,1871 @@
           "balance": 69,
           "valueUsd": 8045679,
           "sourceUrl": "https://investors.strive.com/news-releases/news-release-details/strive-announces-board-directors-and-initial-bitcoin-strategy"
+        }
+      ]
+    },
+    "sharplink": {
+      "capturedAt": "2026-12-05T19:28:44.397Z",
+      "name": "SharpLink",
+      "symbol": "SBET.US",
+      "website": "https://www.sharplink.com/",
+      "twitter": "SharpLinkGaming",
+      "mNav": null,
+      "treasuryPerShareUsd": 5.380611101757284,
+      "holdings": [
+        {
+          "coinId": "ethereum",
+          "amount": 888938,
+          "amountPerShare": 0.004092339563576098,
+          "shareOfSupplyPct": 0.727,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1786320000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 2213,
+          "balance": 888938,
+          "valueUsd": null,
+          "sourceUrl": "https://s3.amazonaws.com/b2icontent.irpass.cc/2597/rl168813.pdf"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 18026,
+          "balance": 886725,
+          "valueUsd": null,
+          "sourceUrl": "https://s3.amazonaws.com/b2icontent.irpass.cc/2597/rl165636.pdf"
+        },
+        {
+          "date": 1773014400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 3859,
+          "balance": 868699,
+          "valueUsd": null,
+          "sourceUrl": "https://s3.amazonaws.com/b2icontent.irpass.cc/2597/rl163062.pdf"
+        },
+        {
+          "date": 1767484800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 4987,
+          "balance": 864840,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sharplink.com/eth-dashboard"
+        },
+        {
+          "date": 1762905600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 43504,
+          "balance": 861251,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-q3-2025-eth-treasury-strategy-growth/"
+        },
+        {
+          "date": 1761004800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 19271,
+          "balance": 859853,
+          "valueUsd": 75002732,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-eth-holdings-rise-to-859853-as-of-oct-19-2025/"
+        },
+        {
+          "date": 1758758400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 1498,
+          "balance": 838728,
+          "valueUsd": 5036994,
+          "sourceUrl": "https://investors.sharplink.com/sec-registered-equity-on-ethereum-sharplink-superstate-tokenize-sbet/"
+        },
+        {
+          "date": 1756771200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 39008,
+          "balance": 837230,
+          "valueUsd": 176745248,
+          "sourceUrl": "https://s3.amazonaws.com/b2icontent.irpass.cc/2597/rl157290.pdf"
+        },
+        {
+          "date": 1756166400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 56533,
+          "balance": 797704,
+          "valueUsd": 252250246,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-announces-total-eth-holdings-increased-to-797704-as-of-august-24-2025-raised-360-9-million-in-net-proceeds-for-week-of-august-18-august-22-2025/"
+        },
+        {
+          "date": 1755561600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 11956,
+          "balance": 740760,
+          "valueUsd": 55571488,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-reports-total-eth-holdings-climb-to-740760-as-of-august-17-2025-raised-537-million-in-net-proceeds-for-week-of-august-10-august-15-2025-2/"
+        },
+        {
+          "date": 1755216000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 130004,
+          "balance": 728804,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-reports-second-quarter-2025-results-now-holds-728804-eth-in-total/"
+        },
+        {
+          "date": 1754870400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 76861,
+          "balance": 598800,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.sharplink.com/sharplinks-eth-holdings-expected-to-exceed-3-billion/"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 83561,
+          "balance": 521939,
+          "valueUsd": 303660674,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-increase-eth-holdings-to-521k-august-2025/"
+        },
+        {
+          "date": 1753660800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 77209.58,
+          "balance": 438190,
+          "valueUsd": 279200000,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-raises-279m-total-eth-holdings-438190/"
+        },
+        {
+          "date": 1753228800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 79949,
+          "balance": 360807,
+          "valueUsd": 258874862,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-acquires-80000-eth/"
+        },
+        {
+          "date": 1752537600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 74656,
+          "balance": 280706,
+          "valueUsd": 212918912,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-becomes-largest-eth-holder/"
+        },
+        {
+          "date": 1752192000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 10000,
+          "balance": 215634,
+          "valueUsd": 25723680,
+          "sourceUrl": "https://investors.sharplink.com/news-eth-foundation-treasury-acquisition/"
+        },
+        {
+          "date": 1751932800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7689,
+          "balance": 205634,
+          "valueUsd": 19230189,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-grows-eth-holdings-to-205634-earns-322-eth-in-staking-rewards-since-launch-of-treasury-strategy-on-june-2-2025/"
+        },
+        {
+          "date": 1751328000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 9468,
+          "balance": 198167,
+          "valueUsd": 22825734,
+          "sourceUrl": "https://investors.sharplink.com/correction-sharplink-gaming-increases-eth-treasury-holdings-to-198167-staking-rewards-yield-222-eth-since-june-2-2025/"
+        },
+        {
+          "date": 1750723200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 12207,
+          "balance": 188478,
+          "valueUsd": 30674829,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-gaming-expands-eth-treasury-holdings-to-188478/"
+        },
+        {
+          "date": 1749772800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 176271,
+          "balance": 176271,
+          "valueUsd": 462947816,
+          "sourceUrl": "https://investors.sharplink.com/sharplink-gaming-acquires-176271-eth-for-463-million-officially-becoming-largest-publicly-traded-eth-holder/"
+        }
+      ]
+    },
+    "galaxy-digital-holdings-ltd": {
+      "capturedAt": "2026-12-05T19:29:00.197Z",
+      "name": "Galaxy Digital Holdings Ltd",
+      "symbol": "GLXY.US",
+      "website": "https://www.galaxy.com/",
+      "twitter": "GalaxyHQ",
+      "mNav": 6.3,
+      "treasuryPerShareUsd": 2.9630756110039598,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 21084,
+          "amountPerShare": 0.000054186584425597535,
+          "shareOfSupplyPct": 0.1,
+          "entryValueUsd": 1307858000,
+          "averageEntryUsd": 62030.82906469361
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 97764,
+          "amountPerShare": 0.0002512567463377024,
+          "shareOfSupplyPct": 0.08,
+          "entryValueUsd": 158183000,
+          "averageEntryUsd": 1618.0086739495111
+        },
+        {
+          "coinId": "hyperliquid",
+          "amount": 1212527,
+          "amountPerShare": 0.0031162349010537137,
+          "shareOfSupplyPct": 0.51,
+          "entryValueUsd": 81975000,
+          "averageEntryUsd": 67.6067419529627
+        },
+        {
+          "coinId": "near",
+          "amount": 0,
+          "amountPerShare": 0,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        },
+        {
+          "coinId": "ripple",
+          "amount": 0,
+          "amountPerShare": 0,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": 0,
+          "averageEntryUsd": null
+        },
+        {
+          "coinId": "solana",
+          "amount": 760835,
+          "amountPerShare": 0.0019553713698278077,
+          "shareOfSupplyPct": 0.128,
+          "entryValueUsd": 96870000,
+          "averageEntryUsd": 127.3206411376974
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1782777600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2704,
+          "balance": 21084,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/828a6f22-b8eb-4390-bd2f-e67d73312b6b"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "hyperliquid",
+          "type": "sell",
+          "change": -1013801,
+          "balance": 1212527,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/828a6f22-b8eb-4390-bd2f-e67d73312b6b"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 174642,
+          "balance": 760835,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/828a6f22-b8eb-4390-bd2f-e67d73312b6b"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -71725,
+          "balance": 97764,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/828a6f22-b8eb-4390-bd2f-e67d73312b6b"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -7343,
+          "balance": 18380,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/828a6f22-b8eb-4390-bd2f-e67d73312b6b"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "solana",
+          "type": "sell",
+          "change": -189096,
+          "balance": 586193,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/b7ffbebc-97a9-45a6-98f6-22c174683d55"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "hyperliquid",
+          "type": "buy",
+          "change": 2226328,
+          "balance": 2226328,
+          "valueUsd": 72830000,
+          "sourceUrl": "https://investor.galaxy.com/static-files/b7ffbebc-97a9-45a6-98f6-22c174683d55"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 108352,
+          "balance": 169489,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/b7ffbebc-97a9-45a6-98f6-22c174683d55"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 116082,
+          "balance": 775289,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/c50e544d-81dd-4d8b-93e7-3e408b9bbbc7"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 7323,
+          "balance": 25723,
+          "valueUsd": 195371000,
+          "sourceUrl": "https://investor.galaxy.com/static-files/c50e544d-81dd-4d8b-93e7-3e408b9bbbc7"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 31937,
+          "balance": 61137,
+          "valueUsd": 63743000,
+          "sourceUrl": "https://investor.galaxy.com/static-files/c50e544d-81dd-4d8b-93e7-3e408b9bbbc7"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "hyperliquid",
+          "type": "sell",
+          "change": -2306639,
+          "balance": 0,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/c50e544d-81dd-4d8b-93e7-3e408b9bbbc7"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "near",
+          "type": "sell",
+          "change": -11115528,
+          "balance": 0,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.galaxy.com/static-files/c50e544d-81dd-4d8b-93e7-3e408b9bbbc7"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "hyperliquid",
+          "type": "sell",
+          "change": -27574,
+          "balance": 2306639,
+          "valueUsd": 17654000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1298,
+          "balance": 18400,
+          "valueUsd": 273421000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -61321,
+          "balance": 29200,
+          "valueUsd": 102621000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "ripple",
+          "type": "sell",
+          "change": -15387541,
+          "balance": 0,
+          "valueUsd": 33576000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "solana",
+          "type": "sell",
+          "change": -439621,
+          "balance": 659207,
+          "valueUsd": 28662000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "near",
+          "type": "buy",
+          "change": 11115528,
+          "balance": 11115528,
+          "valueUsd": 35248000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/aee7e280-0073-4cda-9dbd-0c9258d64b44.pdf"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "ripple",
+          "type": "buy",
+          "change": 15387541,
+          "balance": 15387541,
+          "valueUsd": 33576000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/379a5701-72b8-4ee3-8ba7-724e70fc5564.html#"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1098828,
+          "balance": 1098828,
+          "valueUsd": 165717000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/379a5701-72b8-4ee3-8ba7-724e70fc5564.html#"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 13952,
+          "balance": 17102,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/379a5701-72b8-4ee3-8ba7-724e70fc5564.html#"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "hyperliquid",
+          "type": "buy",
+          "change": 2334213,
+          "balance": 2334213,
+          "valueUsd": 51367000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/379a5701-72b8-4ee3-8ba7-724e70fc5564.html#"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 90521,
+          "balance": 90521,
+          "valueUsd": 219824000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001859392/379a5701-72b8-4ee3-8ba7-724e70fc5564.html#"
+        },
+        {
+          "date": 1753833600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -9680,
+          "balance": 3150,
+          "valueUsd": null,
+          "sourceUrl": "https://ownbetf.com/"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -874,
+          "balance": 12830,
+          "valueUsd": 245229000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1859392/000185939225000005/glxy-20250331.htm"
+        },
+        {
+          "date": 1735603200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10554,
+          "balance": 13704,
+          "valueUsd": 1335194000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1859392/000110465925033095/tm253442-1_424b3.htm"
+        },
+        {
+          "date": 1724025600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -850,
+          "balance": 3150,
+          "valueUsd": null,
+          "sourceUrl": "https://www.thecoinrepublic.com/2024/08/19/mike-novogratzs-galaxy-digital-acquires-400-btc-as-prices-drop/"
+        },
+        {
+          "date": 1663113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4000,
+          "balance": 4000,
+          "valueUsd": null,
+          "sourceUrl": null
+        }
+      ]
+    },
+    "bullish": {
+      "capturedAt": "2026-12-05T19:29:17.245Z",
+      "name": "Bullish",
+      "symbol": "BLSH.US",
+      "website": "https://bullish.com/",
+      "twitter": "bullish",
+      "mNav": 3.04,
+      "treasuryPerShareUsd": 6.945765162465102,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 23800,
+          "amountPerShare": 0.00015834996673320026,
+          "shareOfSupplyPct": 0.113,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 11600,
+          "amountPerShare": 0.0000771789753825682,
+          "shareOfSupplyPct": 0.009,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1782777600000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -3300,
+          "balance": 11600,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.bullish.com/static-files/265a2005-84a9-4e2a-9e9a-690ee43c19ab"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 100,
+          "balance": 23800,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.bullish.com/static-files/265a2005-84a9-4e2a-9e9a-690ee43c19ab"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 400,
+          "balance": 23700,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.bullish.com/static-files/e91c6049-8105-449e-9ee3-af343ee7185e"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 700,
+          "balance": 14900,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.bullish.com/static-files/e91c6049-8105-449e-9ee3-af343ee7185e"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1100,
+          "balance": 23300,
+          "valueUsd": null,
+          "sourceUrl": "https://s206.q4cdn.com/295320002/files/doc_financials/2025/q4/Bullish-2025Q4-Shareholder-Update-2026_2_05-updated.pdf"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -7100,
+          "balance": 14200,
+          "valueUsd": null,
+          "sourceUrl": "https://s206.q4cdn.com/295320002/files/doc_financials/2025/q4/Bullish-2025Q4-Shareholder-Update-2026_2_05-updated.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 100,
+          "balance": 24400,
+          "valueUsd": null,
+          "sourceUrl": "https://s206.q4cdn.com/295320002/files/doc_financials/2025/q3/Bullish-2025Q3-Shareholder-Update-2025_11_18.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 8700,
+          "balance": 21300,
+          "valueUsd": null,
+          "sourceUrl": "https://s206.q4cdn.com/295320002/files/doc_financials/2025/q3/Bullish-2025Q3-Shareholder-Update-2025_11_18.pdf"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 300,
+          "balance": 24300,
+          "valueUsd": null,
+          "sourceUrl": "https://s206.q4cdn.com/295320002/files/doc_financials/2025/q2/Bullish-2025Q2-Shareholder-Update.pdf"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 12600,
+          "balance": 12600,
+          "valueUsd": null,
+          "sourceUrl": "https://s206.q4cdn.com/295320002/files/doc_financials/2025/q2/Bullish-2025Q2-Shareholder-Update.pdf"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 24000,
+          "balance": 24000,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1872195/000110465925069070/tm2421409-15_f1.htm"
+        }
+      ]
+    },
+    "coinbase-global": {
+      "capturedAt": "2026-12-05T19:30:50.726Z",
+      "name": "Coinbase Global",
+      "symbol": "COIN.US",
+      "website": "https://www.coinbase.com/en-gb",
+      "twitter": "coinbase",
+      "mNav": 23.25,
+      "treasuryPerShareUsd": 3.6880585960221843,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 17954,
+          "amountPerShare": 0.00006781235836229037,
+          "shareOfSupplyPct": 0.085,
+          "entryValueUsd": 1258890000,
+          "averageEntryUsd": 70117.52255764732
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 152649,
+          "amountPerShare": 0.000576556126303067,
+          "shareOfSupplyPct": 0.125,
+          "entryValueUsd": 346292000,
+          "averageEntryUsd": 2268.550727485932
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1790726400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 2370,
+          "balance": 152649,
+          "valueUsd": 5690000,
+          "sourceUrl": "https://s27.q4cdn.com/397450999/files/content_files/Coinbase-Global_-Inc-Q3-2026-10Q.pdf"
+        },
+        {
+          "date": 1790726400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 643,
+          "balance": 17954,
+          "valueUsd": 45199000,
+          "sourceUrl": "https://s27.q4cdn.com/397450999/files/content_files/Coinbase-Global_-Inc-Q3-2026-10Q.pdf"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 819,
+          "balance": 17311,
+          "valueUsd": 56968001,
+          "sourceUrl": "https://s27.q4cdn.com/397450999/files/doc_financials/2026/q2/Coinbase-Global-Inc-Q2-2026-10Q.pdf"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 86,
+          "balance": 150279,
+          "valueUsd": null,
+          "sourceUrl": "https://s27.q4cdn.com/397450999/files/doc_financials/2026/q2/Coinbase-Global-Inc-Q2-2026-10Q.pdf"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -982,
+          "balance": 150193,
+          "valueUsd": 8141000,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001679788/000167978826000054/coin-20260331.htm#fact-identifier-663"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1103,
+          "balance": 16492,
+          "valueUsd": 77569999,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001679788/000167978826000054/coin-20260331.htm#fact-identifier-628"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 841,
+          "balance": 15389,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/bfd1f1fb-c113-49c9-acec-07af6b8acb64.pdf"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 2460,
+          "balance": 151175,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/bfd1f1fb-c113-49c9-acec-07af6b8acb64.pdf"
+        },
+        {
+          "date": 1761782400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 11933,
+          "balance": 148715,
+          "valueUsd": null,
+          "sourceUrl": "https://s27.q4cdn.com/397450999/files/doc_financials/2025/q3/a869e9e6-7bef-461f-ae28-5a688f86bcb8.pdf"
+        },
+        {
+          "date": 1761782400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2772,
+          "balance": 14548,
+          "valueUsd": null,
+          "sourceUrl": "https://s27.q4cdn.com/397450999/files/doc_financials/2025/q3/a869e9e6-7bef-461f-ae28-5a688f86bcb8.pdf"
+        },
+        {
+          "date": 1753920000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 21082,
+          "balance": 136782,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/23a907fd-1893-4395-baf1-ac8b7a06e097.pdf"
+        },
+        {
+          "date": 1753920000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2509,
+          "balance": 11776,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/23a907fd-1893-4395-baf1-ac8b7a06e097.pdf"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2382,
+          "balance": 9267,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm"
+        },
+        {
+          "date": 1735603200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -2478,
+          "balance": 6885,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 364,
+          "balance": 9363,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm"
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -184,
+          "balance": 8999,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm"
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -212,
+          "balance": 9183,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm"
+        },
+        {
+          "date": 1703980800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -85,
+          "balance": 9395,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm"
+        },
+        {
+          "date": 1672444800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1607,
+          "balance": 9480,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/86fe25e0-342b-40fa-aacc-ea04faf322cb.pdf"
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3385,
+          "balance": 7873,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/8e5e0508-da75-434d-9505-cba99fa00147.pdf"
+        },
+        {
+          "date": 1609372800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4488,
+          "balance": 4488,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000162828021003168/coinbaseglobalincs-1.htm"
+        }
+      ]
+    },
+    "mara-holdings": {
+      "capturedAt": "2026-12-05T19:31:07.378Z",
+      "name": "MARA Holdings",
+      "symbol": "MARA.US",
+      "website": "https://ir.mara.com/",
+      "twitter": "MARA",
+      "mNav": 5.37,
+      "treasuryPerShareUsd": 2.2824937493128608,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 20415,
+          "amountPerShare": 0.000052847527828112866,
+          "shareOfSupplyPct": 0.097,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1794182400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -15162,
+          "balance": 20415,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000028/mara-20260930.htm"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 274,
+          "balance": 35577,
+          "valueUsd": null,
+          "sourceUrl": "https://d1io3yog0oux5.cloudfront.net/_acac9787cc36f15214b4079363d57bfc/marathondh/db/440/7581/shareholder_letter/Q2%2726+Shareholder+Letter.pdf"
+        },
+        {
+          "date": 1778457600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -3386,
+          "balance": 35303,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000016/0001507605-26-000016.pdf"
+        },
+        {
+          "date": 1774483200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -15133,
+          "balance": 38689,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1418/mara-holdings-inc-announces-1-0-billion-repurchase-of-0-00-convertible-senior-notes-due-2030-and-2031-and-sale-of-15133-bitcoin"
+        },
+        {
+          "date": 1772409600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 972,
+          "balance": 53822,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000007/mara-20251231.htm#id32b7b1249ef4fb88f3c1189f4390bb2_340"
+        },
+        {
+          "date": 1759449600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 373,
+          "balance": 52850,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1410/mara-announces-bitcoin-production-and-mining-operation-updates-forseptember-2025"
+        },
+        {
+          "date": 1756944000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1838,
+          "balance": 52477,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1409/mara-announces-bitcoin-production-and-mining-operation-updates-for-august-2025"
+        },
+        {
+          "date": 1754265600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 639,
+          "balance": 50639,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1406/mara-announces-bitcoin-production-and-mining-operation-updates-for-july-2025"
+        },
+        {
+          "date": 1751500800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 60,
+          "balance": 50000,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/mara/status/1940799202159992835?s=46"
+        },
+        {
+          "date": 1751328000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 81,
+          "balance": 49940,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/mara/status/1940018905466249376?s=46"
+        },
+        {
+          "date": 1751155200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 181,
+          "balance": 49859,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/CK_Cryptoklepto/status/1939297526353379348"
+        },
+        {
+          "date": 1750550400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 135,
+          "balance": 49678,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/CK_Cryptoklepto/status/1936778124538085514"
+        },
+        {
+          "date": 1750032000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 168,
+          "balance": 49543,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/CK_Cryptoklepto/status/1934591645627892046"
+        },
+        {
+          "date": 1749340800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 64,
+          "balance": 49375,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/ck_cryptoklepto/status/1931752280610439550?s=46"
+        },
+        {
+          "date": 1749081600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 83,
+          "balance": 49311,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/CK_Cryptoklepto/status/1930599402491511228"
+        },
+        {
+          "date": 1748822400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 49,
+          "balance": 49228,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/ck_cryptoklepto/status/1929571824322417104?s=46"
+        },
+        {
+          "date": 1748649600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 39,
+          "balance": 49179,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1396/mara-announces-bitcoin-production-and-mining-operation-updates-for-may-2025"
+        },
+        {
+          "date": 1748563200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 100,
+          "balance": 48237,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1394/mara-announces-bitcoin-production-and-mining-operation-updates-for-april-2025"
+        },
+        {
+          "date": 1748563200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 903,
+          "balance": 49140,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/ck_cryptoklepto/status/1928524319690260545?s=46"
+        },
+        {
+          "date": 1747353600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -100,
+          "balance": 48137,
+          "valueUsd": null,
+          "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "date": 1745971200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 637,
+          "balance": 48237,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MARAHoldings/status/1919363379115770165"
+        },
+        {
+          "date": 1743638400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1226,
+          "balance": 47600,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/HODL15Capital/status/1907780904954540302"
+        },
+        {
+          "date": 1741564800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 715,
+          "balance": 46374,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1391/mara-announces-bitcoin-production-and-mining-operation-updates-forfebruary-2025"
+        },
+        {
+          "date": 1738540800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 766,
+          "balance": 45659,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1386/mara-announces-bitcoin-production-and-mining-operation-updates-forjanuary-2025"
+        },
+        {
+          "date": 1735862400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 499,
+          "balance": 44893,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1385/mara-announces-bitcoin-production-and-mining-operation-updates-fordecember-2024"
+        },
+        {
+          "date": 1734566400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3959,
+          "balance": 44394,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MARAHoldings/status/1869729480211664974"
+        },
+        {
+          "date": 1733788800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4053,
+          "balance": 40435,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MARAHoldings/status/1866467993183543461"
+        },
+        {
+          "date": 1733443200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1423,
+          "balance": 36382,
+          "valueUsd": null,
+          "sourceUrl": "https://news.bitcoin.com/mara-acquires-1423-bitcoin-after-completing-850m-convertible-bond-issuance/"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 165,
+          "balance": 34959,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1381/mara-announces-bitcoin-production-and-mining-operation-updates-fornovember-2024"
+        },
+        {
+          "date": 1732665600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 919,
+          "balance": 34794,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MARAHoldings/status/1861848253362274469"
+        },
+        {
+          "date": 1732233600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 6313,
+          "balance": 33875,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MARAHoldings/status/1860047929719021739"
+        },
+        {
+          "date": 1730332800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 720,
+          "balance": 27562,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1373/mara-announces-bitcoin-production-and-mining-operation-updates-for-october-2024"
+        },
+        {
+          "date": 1727827200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 642,
+          "balance": 26842,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MARAHoldings/status/1841449867467497809"
+        },
+        {
+          "date": 1726272000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 255,
+          "balance": 26200,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitcoinMagazine/status/1834237544755552322?t=r2WwbcGmid3jNgSjbff5OQ&s=19"
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 945,
+          "balance": 25945,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/investors/news-events/press-releases/detail/1369/mara-announces-bitcoin-production-and-mining-operation-updates-for-august-2024"
+        },
+        {
+          "date": 1723593600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 5000,
+          "balance": 25000,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/MarathonDH/status/1823835982740816127"
+        },
+        {
+          "date": 1721865600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1464,
+          "balance": 20000,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/investors/news-events/press-releases/detail/1363/mara-purchases-100-million-of-bitcoin"
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 679,
+          "balance": 18536,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 226,
+          "balance": 17857,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1714435200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 250,
+          "balance": 17631,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 451,
+          "balance": 17381,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1710892800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 0,
+          "balance": 16930,
+          "valueUsd": null,
+          "sourceUrl": "https://www.mara.com/"
+        },
+        {
+          "date": 1709164800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1189,
+          "balance": 16930,
+          "valueUsd": null,
+          "sourceUrl": "https://twitter.com/MarathonDH/status/1765143897657749628"
+        },
+        {
+          "date": 1706659200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 567,
+          "balance": 15741,
+          "valueUsd": null,
+          "sourceUrl": "https://www.mara.com/"
+        },
+        {
+          "date": 1703980800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1448,
+          "balance": 15174,
+          "valueUsd": null,
+          "sourceUrl": "https://www.mara.com/"
+        },
+        {
+          "date": 1700006400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 330,
+          "balance": 13726,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1698710400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -330,
+          "balance": 13396,
+          "valueUsd": null,
+          "sourceUrl": "https://twitter.com/MarathonDH/status/1720441996773384378"
+        },
+        {
+          "date": 1696032000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 440,
+          "balance": 13726,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1327/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1693440000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 322,
+          "balance": 13286,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1324/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1690761600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 426,
+          "balance": 12964,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1322/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1688083200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 279,
+          "balance": 12538,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1320/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1685491200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 691,
+          "balance": 12259,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1315/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1682899200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 102,
+          "balance": 11568,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1309/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1680220800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 74,
+          "balance": 11466,
+          "valueUsd": 189087000,
+          "sourceUrl": "https://ir.mara.com/sec-filings/all-sec-filings/content/0001493152-23-016184/0001493152-23-016184.pdf"
+        },
+        {
+          "date": 1677542400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -840,
+          "balance": 11392,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.mara.com/news-events/press-releases/detail/1303/marathon-digital-holdings-announces-bitcoin-production-and"
+        },
+        {
+          "date": 1672444800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1562,
+          "balance": 12232,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/sec-filings/all-sec-filings/content/0001493152-23-007879/0001493152-23-007879.pdf"
+        },
+        {
+          "date": 1664496000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 615,
+          "balance": 10670,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1297/marathon-digital-holdings-reports-third-quarter-2022-results"
+        },
+        {
+          "date": 1656547200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 681,
+          "balance": 10055,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1292/marathon-digital-holdings-reports-second-quarter-2022"
+        },
+        {
+          "date": 1648684800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 418,
+          "balance": 9374,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1285/marathon-digital-holdings-reports-first-quarter-2022-results"
+        },
+        {
+          "date": 1646006400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 823,
+          "balance": 8956,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1277/marathon-digital-holdings-reports-fourth-quarter-and-fiscal"
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1098,
+          "balance": 8133,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1277/marathon-digital-holdings-reports-fourth-quarter-and-fiscal"
+        },
+        {
+          "date": 1632960000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1251,
+          "balance": 7035,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1264/marathon-digital-holdings-reports-third-quarter-2021-results"
+        },
+        {
+          "date": 1625011200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 460,
+          "balance": 5784,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1254/marathon-digital-holdings-reports-second-quarter-2021"
+        },
+        {
+          "date": 1620259200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 257.3,
+          "balance": 5324,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1240/marathon-reports-first-quarter-2021-results"
+        },
+        {
+          "date": 1615766400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 128,
+          "balance": 5067,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1230/marathon-reports-fourth-quarter-and-fiscal-year-2020-results"
+        },
+        {
+          "date": 1611532800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4813,
+          "balance": 4939,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1224/marathon-invests-150-million-in-bitcoin"
+        },
+        {
+          "date": 1609372800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 126,
+          "balance": 126,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.marathondh.com/news-events/press-releases/detail/1230/marathon-reports-fourth-quarter-and-fiscal-year-2020-results"
+        }
+      ]
+    },
+    "hut-8-mining-corp": {
+      "capturedAt": "2026-12-05T19:31:23.846Z",
+      "name": "Hut 8 Mining Corp",
+      "symbol": "HUT.US",
+      "website": "https://www.hut8.com/",
+      "twitter": "Hut8Corp",
+      "mNav": 9.88,
+      "treasuryPerShareUsd": 6.325875074916323,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 13696,
+          "amountPerShare": 0.00014646561865041172,
+          "shareOfSupplyPct": 0.065,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1762214400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3029,
+          "balance": 13696,
+          "valueUsd": null,
+          "sourceUrl": "https://cdn.kscope.io/2e3fb84fcb11d5b1fd4907809d01f01a.html"
+        },
+        {
+          "date": 1754611200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 394,
+          "balance": 10667,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/07/3129017/0/en/Hut-8-Reports-Second-Quarter-2025-Results.html"
+        },
+        {
+          "date": 1741564800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 65,
+          "balance": 10273,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/03/06/3038686/0/en/Hut-8-Operations-Update-for-February-2025.html"
+        },
+        {
+          "date": 1738713600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 37,
+          "balance": 10208,
+          "valueUsd": null,
+          "sourceUrl": "https://www.stocktitan.net/news/HUT/hut-8-operations-update-for-january-iacb0s688v6x.html"
+        },
+        {
+          "date": 1736553600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 75,
+          "balance": 10171,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8.com/2025/01/07/hut-8-operations-update-for-december-2024/"
+        },
+        {
+          "date": 1734566400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 974,
+          "balance": 10096,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2024/12/19/2999697/0/en/Hut-8-s-Strategic-Bitcoin-Reserve-Surpasses-1-Billion-in-Market-Value-with-Purchase-of-100-Million-of-Bitcoin.html"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 12,
+          "balance": 9122,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8.com/2024/12/05/hut-8-operations-update-for-november-2024/"
+        },
+        {
+          "date": 1730764800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4,
+          "balance": 9110,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8.com/2024/11/05/hut-8-operations-update-for-october-2024/"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 9106,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -4,
+          "balance": 9105,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1714953600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1,
+          "balance": 9109,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1709164800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -6,
+          "balance": 9110,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8.com/2024/03/05/hut-8-operations-update-for-february-2024/"
+        },
+        {
+          "date": 1706659200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -79,
+          "balance": 9116,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8.com/2024/03/05/hut-8-operations-update-for-february-2024/"
+        },
+        {
+          "date": 1704412800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 82,
+          "balance": 9195,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8.com/2024/01/05/hut-8-operations-update-for-december-2023/"
+        },
+        {
+          "date": 1699228800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 725,
+          "balance": 9113,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2023/11/06/2774606/0/en/Hut-8-Mining-Production-and-Operations-Update-for-October-2023.html"
+        },
+        {
+          "date": 1664496000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 982,
+          "balance": 8388,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2022/11/Hut-8-FS-Q3-2022-Final.pdf"
+        },
+        {
+          "date": 1656547200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 328,
+          "balance": 7406,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2022/08/Hut-8-FS-Q2-2022-Final.pdf"
+        },
+        {
+          "date": 1653955200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 618,
+          "balance": 7078,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/2022/06/06/hut-8-mining-production-and-operations-update/"
+        },
+        {
+          "date": 1648684800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 942,
+          "balance": 6460,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2022/05/Hut-8-FS-Q1-2022-Final.pdf"
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 276,
+          "balance": 5518,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2022/03/Year-End-Financial-Statements-PDF.pdf"
+        },
+        {
+          "date": 1638230400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 513,
+          "balance": 5242,
+          "valueUsd": null,
+          "sourceUrl": "https://twitter.com/Hut8Mining/status/1466477532417560579"
+        },
+        {
+          "date": 1632960000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 489,
+          "balance": 4729,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/11/Hut-8-FS-Q3-2021-v4.1-FINAL.pdf"
+        },
+        {
+          "date": 1628726400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 416,
+          "balance": 4240,
+          "valueUsd": null,
+          "sourceUrl": "https://twitter.com/Hut8Mining/status/1425804606337167371"
+        },
+        {
+          "date": 1625011200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1553,
+          "balance": 3824,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Hut-8-FS-Q2-2021-v9.0-FINAL.pdf"
+        },
+        {
+          "date": 1617148800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -490,
+          "balance": 2271,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q1-2021-financial-statements.pdf"
+        },
+        {
+          "date": 1609372800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -90,
+          "balance": 2761,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/2020-year-end-financial-statements.pdf"
+        },
+        {
+          "date": 1601424000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -103,
+          "balance": 2851,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q3-2020-financial-statement.pdf"
+        },
+        {
+          "date": 1593475200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -35,
+          "balance": 2954,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q2-2020-financial-statements.pdf"
+        },
+        {
+          "date": 1585612800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 66,
+          "balance": 2989,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q1-2020-Financial-statements.pdf"
+        },
+        {
+          "date": 1577750400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -573,
+          "balance": 2923,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/2019-End-of-year-statements.pdf"
+        },
+        {
+          "date": 1569801600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 246,
+          "balance": 3496,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q3-2019-financial-statements.pdf"
+        },
+        {
+          "date": 1561852800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 635,
+          "balance": 3250,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q2-2019-financial-statements.pdf"
+        },
+        {
+          "date": 1553990400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -420,
+          "balance": 2615,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q1-2019-financial-statements.pdf"
+        },
+        {
+          "date": 1546214400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -59,
+          "balance": 3035,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/2018-year-end-financial-statements.pdf"
+        },
+        {
+          "date": 1538265600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1431,
+          "balance": 3094,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q3-2018-interim-financial-statements.pdf"
+        },
+        {
+          "date": 1530316800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 772,
+          "balance": 1663,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q2-2018-interim-financial-statements.pdf"
+        },
+        {
+          "date": 1522454400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 829,
+          "balance": 891,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q1-2018-Interim-Financial-Statements.pdf"
+        },
+        {
+          "date": 1514678400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 62,
+          "balance": 62,
+          "valueUsd": null,
+          "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q1-2018-Interim-Financial-Statements.pdf"
         }
       ]
     }

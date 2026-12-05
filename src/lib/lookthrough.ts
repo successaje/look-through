@@ -85,7 +85,9 @@ export function computeLens(lens: Lens, input: LookThroughInput): LensResult {
         (capital.otherAssetsUsd ?? 0) -
         (capital.debtUsd ?? 0) -
         (capital.preferredUsd ?? 0);
-      complete = capital.dilutedShares !== undefined && hasLiabilities;
+      // Without a diluted count this lens still subtracts what ranks ahead; it just
+      // cannot also account for new shares, and callers say so.
+      complete = hasLiabilities;
       break;
     }
   }
