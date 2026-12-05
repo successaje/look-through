@@ -19,7 +19,7 @@ import type {
   TokenView,
   TransactionView,
 } from "@/lib/types";
-import { cached, seed } from "./cache";
+import { cached, has, seed } from "./cache";
 import * as cgk from "./coingecko";
 import * as jup from "./jupiter";
 
@@ -83,8 +83,16 @@ for (const [id, e] of Object.entries(SNAPSHOT)) {
 
 /* ---------- entity (slow data) ---------- */
 
-async function loadEntity(id: string): Promise<SnapshotEntity> {
-  const [detail, history] = await Promise.all([cgk.entity(id), cgk.entityTransactions(id).catch(() => null)]);
+async function loadEntity(id: string, urgent = false): Promise<SnapshotEntity> {
+  const priority = urgent ? "urgent" : "background";
+  const detail = await cgk.entity(id, priority);
+  const prev = SNAPSHOT[id];
+  // Purchase history only changes when holdings do; skip the second call otherwise.
+  const unchanged =
+    !!prev &&
+    prev.holdings.length === detail.holdings.length &&
+    detail.holdings.every((h) => prev.holdings.find((p) => p.coinId === h.coin_id)?.amount === h.amount);
+  const history = unchanged ? null : await cgk.entityTransactions(id, priority).catch(() => null);
   return {
     capturedAt: new Date().toISOString(),
     name: detail.name,
@@ -108,16 +116,25 @@ async function loadEntity(id: string): Promise<SnapshotEntity> {
         balance: t.holding_balance,
         valueUsd: t.transaction_value_usd || null,
         sourceUrl: t.source_url,
-      })) ?? SNAPSHOT[id]?.transactions ?? [],
+      })) ?? prev?.transactions ?? [],
   };
 }
 
-async function getEntity(id: string): Promise<{ entity: SnapshotEntity | null; fetchedAt: number }> {
+/**
+ * Holdings for one company. Never blocks the board: a company we have no data
+ * for yet is fetched in the background and simply appears on a later refresh.
+ */
+async function getEntity(id: string, wait = false): Promise<{ entity: SnapshotEntity | null; fetchedAt: number }> {
+  const key = `entity:${id}`;
   try {
-    const hit = await cached(`entity:${id}`, TTL.entity, () => loadEntity(id));
+    if (!has(key) && !wait) {
+      cached(key, TTL.entity, () => loadEntity(id)).catch(() => {});
+      return { entity: null, fetchedAt: 0 };
+    }
+    const hit = await cached(key, TTL.entity, () => loadEntity(id, wait));
     return { entity: hit.value, fetchedAt: hit.fetchedAt };
   } catch {
-    return { entity: SNAPSHOT[id] ?? null, fetchedAt: SNAPSHOT[id] ? new Date(SNAPSHOT[id].capturedAt).getTime() : 0 };
+    return { entity: null, fetchedAt: 0 };
   }
 }
 
@@ -170,6 +187,29 @@ function lensesAt(price: number | null, cryptoValueUsd: number, capital: Capital
   return { basic: pick("basic"), diluted: pick("diluted"), net: pick("net") };
 }
 
+/* ---------- spot prices ---------- */
+
+/** Wrapped versions of each reserve asset on Solana, used only if CoinGecko cannot be reached. */
+const SPOT_FALLBACK_MINTS: Record<string, string> = {
+  solana: "So11111111111111111111111111111111111111112",
+  bitcoin: "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+  ethereum: "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+};
+
+async function loadSpot(): Promise<cgk.CgSimplePrice> {
+  try {
+    return await cgk.simplePrice(RESERVE_IDS);
+  } catch (e) {
+    const px = await jup.prices(Object.values(SPOT_FALLBACK_MINTS));
+    const out: cgk.CgSimplePrice = {};
+    for (const [coin, mint] of Object.entries(SPOT_FALLBACK_MINTS)) {
+      if (px[mint]?.usdPrice) out[coin] = { usd: px[mint].usdPrice, usd_24h_change: px[mint].priceChange24h };
+    }
+    if (Object.keys(out).length === 0) throw e;
+    return out;
+  }
+}
+
 /* ---------- board ---------- */
 
 const ALL_TOKEN_IDS = UNIVERSE.flatMap((c) => c.tokens.map((t) => t.coinId));
@@ -180,7 +220,7 @@ const MIN_TRADABLE_LIQUIDITY_USD = 500;
 
 export async function getBoard(): Promise<Board> {
   const [spotHit, marketsHit, jupHit, entities] = await Promise.all([
-    cached("spot", TTL.spot, () => cgk.simplePrice(RESERVE_IDS)),
+    cached("spot", TTL.spot, loadSpot),
     cached("token-markets", TTL.tokenMarkets, () => cgk.markets(ALL_TOKEN_IDS)).catch(() => null),
     cached("jup-prices", TTL.jupPrices, () => jup.prices(ALL_MINTS)).catch(() => null),
     Promise.all(UNIVERSE.map((c) => getEntity(c.entityId))),
@@ -316,7 +356,7 @@ export async function getCompany(idOrTicker: string): Promise<CompanyDetail | nu
   const board = await getBoard();
   const row = board.rows.find((r) => r.entityId === co.entityId);
   if (!row) return null;
-  const { entity } = await getEntity(co.entityId);
+  const { entity } = await getEntity(co.entityId, true);
 
   const primary = row.tokens[row.primaryToken] ?? row.tokens[0];
   const [pools, history] = await Promise.all([

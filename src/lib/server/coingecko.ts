@@ -29,32 +29,79 @@ export class CoinGeckoError extends Error {
   }
 }
 
-// Space requests out so a cold start does not burn the whole minute's allowance at once.
-const MIN_GAP_MS = coingeckoMode === "pro" ? 130 : coingeckoMode === "demo" ? 2100 : 4000;
-let chain: Promise<unknown> = Promise.resolve();
-let last = 0;
+/**
+ * Two-lane request scheduler.
+ *
+ * Prices must be fresh within seconds; treasury holdings change a few times a
+ * month. If both shared one queue, a background sweep of holdings would starve
+ * the price calls every page depends on. So urgent calls always go first, and
+ * background calls run only in the gaps, at a gentler pace.
+ */
+type Priority = "urgent" | "background";
 
-function schedule<T>(job: () => Promise<T>): Promise<T> {
-  const run = chain.then(async () => {
-    const wait = last + MIN_GAP_MS - Date.now();
-    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
-    last = Date.now();
-    return job();
-  });
-  chain = run.catch(() => {});
-  return run;
+const GAP_MS: Record<Priority, number> =
+  coingeckoMode === "pro"
+    ? { urgent: 130, background: 260 }
+    : coingeckoMode === "demo"
+      ? { urgent: 2100, background: 4000 }
+      : { urgent: 3500, background: 13_000 };
+
+interface Job {
+  run: () => Promise<Response>;
+  resolve: (r: Response) => void;
+  reject: (e: unknown) => void;
+  priority: Priority;
 }
 
-export async function cg<T>(path: string): Promise<T> {
-  return schedule(async () => {
-    const res = await fetch(BASE + path, {
-      headers: { accept: "application/json", ...AUTH },
-      cache: "no-store",
-      signal: AbortSignal.timeout(20_000),
-    });
-    if (!res.ok) throw new CoinGeckoError(res.status, path, await res.text());
-    return (await res.json()) as T;
+const queue: Job[] = [];
+let busy = false;
+let last = 0;
+
+function pump() {
+  if (busy) return;
+  const i = queue.findIndex((j) => j.priority === "urgent");
+  const job = i >= 0 ? queue.splice(i, 1)[0] : queue.shift();
+  if (!job) return;
+  busy = true;
+  const wait = Math.max(0, last + GAP_MS[job.priority] - Date.now());
+  setTimeout(async () => {
+    last = Date.now();
+    try {
+      job.resolve(await job.run());
+    } catch (e) {
+      job.reject(e);
+    } finally {
+      busy = false;
+      pump();
+    }
+  }, wait);
+}
+
+function schedule(run: () => Promise<Response>, priority: Priority): Promise<Response> {
+  return new Promise((resolve, reject) => {
+    queue.push({ run, resolve, reject, priority });
+    pump();
   });
+}
+
+export async function cg<T>(path: string, priority: Priority = "urgent", attempt = 0): Promise<T> {
+  const res = await schedule(
+    () =>
+      fetch(BASE + path, {
+        headers: { accept: "application/json", ...AUTH },
+        cache: "no-store",
+        signal: AbortSignal.timeout(20_000),
+      }),
+    priority,
+  );
+  // A 429 is the shared per-minute allowance running out. Urgent calls back off
+  // briefly and retry; background calls just fail and are retried on a later sweep.
+  if (res.status === 429 && priority === "urgent" && attempt < 2) {
+    await new Promise((r) => setTimeout(r, 2500 * (attempt + 1)));
+    return cg<T>(path, priority, attempt + 1);
+  }
+  if (!res.ok) throw new CoinGeckoError(res.status, path, await res.text());
+  return (await res.json()) as T;
 }
 
 /* ---------- response shapes (only the fields we read) ---------- */
@@ -143,10 +190,10 @@ export const markets = (ids: string[]) =>
     `/coins/markets?vs_currency=usd&ids=${ids.join(",")}&per_page=250&sparkline=true&price_change_percentage=24h,7d`,
   );
 
-export const entity = (id: string) => cg<CgEntity>(`/public_treasury/${id}`);
+export const entity = (id: string, priority: Priority = "background") => cg<CgEntity>(`/public_treasury/${id}`, priority);
 
-export const entityTransactions = (id: string) =>
-  cg<CgTransactions>(`/public_treasury/${id}/transaction_history?per_page=100`);
+export const entityTransactions = (id: string, priority: Priority = "background") =>
+  cg<CgTransactions>(`/public_treasury/${id}/transaction_history?per_page=100`, priority);
 
 export const marketChart = (coinId: string, days: number) =>
   cg<{ prices: [number, number][] }>(`/coins/${coinId}/market_chart?vs_currency=usd&days=${days}`);

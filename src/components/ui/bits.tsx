@@ -1,0 +1,71 @@
+import { cn } from "@/lib/cn";
+import type { IssuerId } from "@/lib/types";
+
+export const ISSUER: Record<IssuerId, { label: string; short: string; kind: string }> = {
+  xstocks: { label: "xStocks", short: "xStocks", kind: "Tracker token backed 1:1 by shares held in custody. No shareholder rights." },
+  ondo: { label: "Ondo Global Markets", short: "Ondo", kind: "Total-return tracker token. Dividends are reinvested into the token's value." },
+  backpack: { label: "Backpack Securities", short: "Backpack", kind: "Token redeemable for the listed share held at Backpack Securities." },
+  securitize: { label: "Securitize", short: "Securitize", kind: "Token issued through a registered transfer agent. Holding is restricted to verified wallets." },
+  superstate: { label: "Superstate Opening Bell", short: "Superstate", kind: "The legal share itself, recorded on-chain by the transfer agent. Wallets must be allowlisted." },
+  dinari: { label: "Dinari", short: "Dinari", kind: "Tokenized share issued to eligible, verified investors." },
+};
+
+/** Deterministic monogram tile. No remote logos to break, and every company gets one. */
+export function Monogram({ ticker, className }: { ticker: string; className?: string }) {
+  let h = 0;
+  for (const c of ticker) h = (h * 31 + c.charCodeAt(0)) % 360;
+  return (
+    <span
+      aria-hidden
+      className={cn("grid size-9 shrink-0 place-items-center rounded-[10px] border border-line text-[10px] font-semibold tracking-wide text-fg", className)}
+      style={{ background: `linear-gradient(135deg, oklch(0.7 0.09 ${h} / 0.22), oklch(0.7 0.09 ${(h + 50) % 360} / 0.06))` }}
+    >
+      {ticker.slice(0, 4)}
+    </span>
+  );
+}
+
+export function IssuerBadge({ issuer, className }: { issuer: IssuerId; className?: string }) {
+  return (
+    <span title={ISSUER[issuer].kind} className={cn("inline-flex items-center rounded-full border border-line px-2 py-0.5 text-[10.5px] leading-none text-muted", className)}>
+      {ISSUER[issuer].short}
+    </span>
+  );
+}
+
+export function ReserveChip({ symbol, className }: { symbol: string; className?: string }) {
+  const tone: Record<string, string> = {
+    SOL: "oklch(0.72 0.16 300)",
+    BTC: "oklch(0.76 0.15 65)",
+    ETH: "oklch(0.7 0.1 265)",
+  };
+  return (
+    <span className={cn("inline-flex items-center gap-1.5 text-xs text-muted", className)}>
+      <span className="size-1.5 rounded-full" style={{ background: tone[symbol] ?? "var(--fg-faint)" }} />
+      {symbol}
+    </span>
+  );
+}
+
+export function Pill({ tone = "neutral", children, className, title }: { tone?: "neutral" | "discount" | "premium" | "caution" | "lens"; children: React.ReactNode; className?: string; title?: string }) {
+  const tones = {
+    neutral: "border-line text-muted",
+    discount: "border-transparent bg-discount-soft text-discount",
+    premium: "border-transparent bg-premium-soft text-premium",
+    caution: "border-transparent bg-caution-soft text-caution",
+    lens: "border-transparent bg-lens-soft text-lens",
+  } as const;
+  return (
+    <span title={title} className={cn("inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] leading-5", tones[tone], className)}>
+      {children}
+    </span>
+  );
+}
+
+export function SourceLink({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) {
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className={cn("underline decoration-line-strong decoration-dotted underline-offset-[3px] transition-colors hover:text-fg hover:decoration-fg", className)}>
+      {children}
+    </a>
+  );
+}

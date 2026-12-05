@@ -58,3 +58,8 @@ export async function cached<T>(key: string, ttlMs: number, load: () => Promise<
 export function seed<T>(key: string, value: T, fetchedAt: number): void {
   if (!store.has(key)) store.set(key, { value, fetchedAt });
 }
+
+/** Whether any value, fresh or stale, is held for this key. */
+export function has(key: string): boolean {
+  return store.has(key);
+}

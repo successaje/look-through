@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:33:30.538Z",
+  "generatedAt": "2026-12-05T19:37:49.271Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -4446,6 +4446,1082 @@
           "balance": 6822000,
           "valueUsd": 1582704000,
           "sourceUrl": "https://www.businesswire.com/news/home/20250914533324/en/Forward-Industries-Now-Holds-More-Than-6.8-Million-SOL-Tokens-as-It-Commences-Solana-Treasury-Strategy"
+        }
+      ]
+    },
+    "trump-media-technology-group-corp": {
+      "capturedAt": "2026-12-05T19:33:48.022Z",
+      "name": "Trump Media & Technology Group Corp.",
+      "symbol": "DJT.US",
+      "website": "https://tmtgcorp.com",
+      "twitter": null,
+      "mNav": 4.29,
+      "treasuryPerShareUsd": 1.576787288168643,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 9542.16,
+          "amountPerShare": 0.00003433172627185724,
+          "shareOfSupplyPct": 0.045,
+          "entryValueUsd": 1131024300,
+          "averageEntryUsd": 118529.1694962147
+        },
+        {
+          "coinId": "crypto-com-chain",
+          "amount": 756079523,
+          "amountPerShare": 2.7202976289846728,
+          "shareOfSupplyPct": 1.455,
+          "entryValueUsd": 113949300,
+          "averageEntryUsd": 0.15071073416704608
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1771977600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -2000,
+          "balance": 9542.16,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1849635/000114036126007174/ef20062365_10k.htm"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "crypto-com-chain",
+          "type": "buy",
+          "change": 71679523,
+          "balance": 756079523,
+          "valueUsd": 9236100,
+          "sourceUrl": "https://s3.amazonaws.com/sec.irpass.cc/2660/0001140361-25-040977.htm"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -6887.84,
+          "balance": 11542.16,
+          "valueUsd": 631917400,
+          "sourceUrl": "https://s3.amazonaws.com/sec.irpass.cc/2660/0001140361-25-040977.htm"
+        },
+        {
+          "date": 1757030400000,
+          "coinId": "crypto-com-chain",
+          "type": "buy",
+          "change": 684400000,
+          "balance": 684400000,
+          "valueUsd": 104713200,
+          "sourceUrl": "https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl157514.pdf"
+        },
+        {
+          "date": 1753056000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18430,
+          "balance": 18430,
+          "valueUsd": 2000000000,
+          "sourceUrl": "https://ir.tmtgcorp.com/news-events/press-releases/"
+        }
+      ]
+    },
+    "block": {
+      "capturedAt": "2026-12-05T19:35:22.926Z",
+      "name": "Block",
+      "symbol": "XYZ.US",
+      "website": "https://block.xyz/",
+      "twitter": "blocks",
+      "mNav": 102.03,
+      "treasuryPerShareUsd": 0.6667465436244671,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 9237,
+          "amountPerShare": 0.000015374756570515488,
+          "shareOfSupplyPct": 0.044,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1790726400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 120,
+          "balance": 9237,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001512673/7ea301bb-18c9-46ff-a4ec-4385c49798aa.pdf"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 85,
+          "balance": 9117,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001512673/7ad903f3-e9b7-44cb-ace3-a4ac120dcab4.pdf"
+        },
+        {
+          "date": 1777507200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 34.11,
+          "balance": 9032,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001512673/000162828026032200/xyz-20260331.htm#fact-identifier-1119"
+        },
+        {
+          "date": 1777334400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 114.89,
+          "balance": 8997.89,
+          "valueUsd": null,
+          "sourceUrl": "https://block.xyz/proof-of-reserves"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 103,
+          "balance": 8883,
+          "valueUsd": 10814000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 88,
+          "balance": 8780,
+          "valueUsd": 10175000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001512673/58ec2fec-b451-41f7-9f69-bc4e9354c93c.pdf"
+        },
+        {
+          "date": 1754611200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 108,
+          "balance": 8692,
+          "valueUsd": 10611000,
+          "sourceUrl": "https://s29.q4cdn.com/628966176/files/doc_financials/2025/q2/5b02b17d-ada5-4ef3-baad-0cd5cdbe4fcc.pdf"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 99,
+          "balance": 8584,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1512673/000162828025021538/sq-20250331.htm"
+        },
+        {
+          "date": 1735603200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 122,
+          "balance": 8485,
+          "valueUsd": null,
+          "sourceUrl": "https://s29.q4cdn.com/628966176/files/doc_financials/2024/q4/bc6dab01-b430-4b1d-ac7b-0e6b96903592.pdf"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 152,
+          "balance": 8363,
+          "valueUsd": 21100000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1512673/000162828024046294/sq-20240930.htm"
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 173,
+          "balance": 8211,
+          "valueUsd": null,
+          "sourceUrl": "https://cointelegraph.com/news/jack-dorsey-block-sees-bitcoin-revenue-grow"
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 11,
+          "balance": 8038,
+          "valueUsd": null,
+          "sourceUrl": "https://block.xyz/documents/bitcoin-blueprint.pdf"
+        },
+        {
+          "date": 1614038400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3318,
+          "balance": 8027,
+          "valueUsd": 170000000,
+          "sourceUrl": "https://investors.block.xyz/news/news-details/2021/Square-Inc.-Announces-Fourth-Quarter-and-Full-Year-2020-Results/default.aspx"
+        },
+        {
+          "date": 1602028800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4709,
+          "balance": 4709,
+          "valueUsd": 50000000,
+          "sourceUrl": "https://squareup.com/us/en/press/2020-bitcoin-investment"
+        }
+      ]
+    },
+    "gemini-space-station": {
+      "capturedAt": "2026-12-05T19:35:38.694Z",
+      "name": "Gemini Space Station",
+      "symbol": "GEMI.US",
+      "website": "https://www.gemini.com/",
+      "twitter": "gemini",
+      "mNav": 3.36,
+      "treasuryPerShareUsd": 1.6222479653238184,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 4827,
+          "amountPerShare": 0.00003683889185682668,
+          "shareOfSupplyPct": 0.023,
+          "entryValueUsd": 235186000,
+          "averageEntryUsd": 48723.01636627305
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 2741,
+          "amountPerShare": 0.00002091887354041059,
+          "shareOfSupplyPct": 0.002,
+          "entryValueUsd": 9590000,
+          "averageEntryUsd": 3498.723093761401
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -477,
+          "balance": 4827,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.gemini.com/node/7541/ixbrl-viewer"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -8393,
+          "balance": 2741,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.gemini.com/node/7541/ixbrl-viewer"
+        },
+        {
+          "date": 1762732800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1300,
+          "balance": 5304,
+          "valueUsd": 157268000,
+          "sourceUrl": "https://investors.gemini.com/node/7166/html"
+        },
+        {
+          "date": 1762732800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 690,
+          "balance": 11134,
+          "valueUsd": 21707000,
+          "sourceUrl": "https://investors.gemini.com/node/7166/html"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4002,
+          "balance": 4002,
+          "valueUsd": 106478000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2055592/000110465925079323/tm255912-12_drsa.htm"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 10444,
+          "balance": 10444,
+          "valueUsd": 24640000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2055592/000110465925079323/tm255912-12_drsa.htm"
+        }
+      ]
+    },
+    "bitgo-holdings": {
+      "capturedAt": "2026-12-05T19:37:11.902Z",
+      "name": "BitGo Holdings",
+      "symbol": "BTGO.US",
+      "website": "https://www.bitgo.com/",
+      "twitter": "BitGo",
+      "mNav": null,
+      "treasuryPerShareUsd": 1.5698526426733195,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 3854,
+          "amountPerShare": 0.000032786048490004256,
+          "shareOfSupplyPct": 0.018,
+          "entryValueUsd": 257424000,
+          "averageEntryUsd": 66793.98028022834
+        },
+        {
+          "coinId": "solana",
+          "amount": 318375,
+          "amountPerShare": 0.0027084219481071886,
+          "shareOfSupplyPct": 0.054,
+          "entryValueUsd": 34833000,
+          "averageEntryUsd": 109.40871613663133
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1774915200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2181,
+          "balance": 3854,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001740604/000174060426000031/btgo-20260331.htm"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 318375,
+          "balance": 318375,
+          "valueUsd": 34833000,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001740604/000174060426000031/btgo-20260331.htm"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -672,
+          "balance": 1673,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000020/btgo-form10xk.htm"
+        },
+        {
+          "date": 1735603200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 423,
+          "balance": 2345,
+          "valueUsd": 26670000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000020/btgo-form10xk.htm"
+        },
+        {
+          "date": 1703980800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1922,
+          "balance": 1922,
+          "valueUsd": 48400000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000020/btgo-form10xk.htm"
+        }
+      ]
+    },
+    "bit-digital": {
+      "capturedAt": "2026-12-05T19:37:28.251Z",
+      "name": "Bit Digital",
+      "symbol": "BTBT.US",
+      "website": "https://bit-digital.com/",
+      "twitter": "BitDigital_BTBT",
+      "mNav": null,
+      "treasuryPerShareUsd": 0.4694439208755907,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 3.9999999999999996,
+          "amountPerShare": 1.109170063499986e-8,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": 348410,
+          "averageEntryUsd": 87102.50000000001
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 128636.75,
+          "amountPerShare": 0.0003567000804148296,
+          "shareOfSupplyPct": 0.105,
+          "entryValueUsd": 450300476,
+          "averageEntryUsd": 3500.558557332955
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1795564800000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -29825,
+          "balance": 128636.75,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-reduces-secured-borrowings-from-galaxy-through-partial-sale-of-eth-holdings/"
+        },
+        {
+          "date": 1779926400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 8568,
+          "balance": 158461.75,
+          "valueUsd": 20000000,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-purchases-20-million-of-ethereum-deepening-its-strategic-asset-position/"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -2.1,
+          "balance": 3.9999999999999996,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1710350/000121390026035544/ea0279621-10k_bitdigit.htm#fact-identifier-1214"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -13538.3,
+          "balance": 140008.6,
+          "valueUsd": 37271331.07,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1710350/000121390026035544/ea0279621-10k_bitdigit.htm#fact-identifier-1214"
+        },
+        {
+          "date": 1761868800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 3302.9,
+          "balance": 153546.9,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-reports-monthly-ethereum-treasury-and-staking-metrics-for-october-2025/#_ftn1"
+        },
+        {
+          "date": 1759881600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 31057,
+          "balance": 150244,
+          "valueUsd": 143300000,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-purchases-31057-eth-with-convertible-notes-proceeds-raising-capital-at-a-premium-to-mnav/"
+        },
+        {
+          "date": 1759795200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 935,
+          "balance": 122187,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-reports-monthly-ethereum-treasury-and-staking-metrics-for-september-2025/#_ftn1"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -274.3,
+          "balance": 6.1,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1710350/000121390025110383/ea0263546-10q_bitdigital.htm"
+        },
+        {
+          "date": 1756944000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 946,
+          "balance": 121252,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-reports-monthly-ethereum-treasury-and-staking-metrics-for-august-2025/"
+        },
+        {
+          "date": 1752796800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 19683,
+          "balance": 120306,
+          "valueUsd": 67300000,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-continues-expansion-of-ethereum-holdings-to-approximately-120000-eth-reinforcing-treasury-strategy/"
+        },
+        {
+          "date": 1751846400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 76169,
+          "balance": 100603,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-shifts-entire-treasury-to-ethereum-becomes-one-of-the-largest-eth-holders-among-public-companies/"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -137.2,
+          "balance": 280.4,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1710350/000121390025076608/ea0251448-10q_bitdigital.htm"
+        },
+        {
+          "date": 1747267200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 24434,
+          "balance": 24434.2,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-first-quarter-of-fiscal-year-2025-financial-results/"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -324.5,
+          "balance": 417.6,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bit-digital-inc-announces-strategic-shift-to-ethereum-treasury-and-staking-operations-302491367.html"
+        },
+        {
+          "date": 1736294400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -70.9,
+          "balance": 742.1,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-monthly-production-update-for-december-2024/"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 31.8,
+          "balance": 813,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-monthly-production-update-for-november-2024/"
+        },
+        {
+          "date": 1730332800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 50.2,
+          "balance": 781.2,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-monthly-production-update-for-october-2024/"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -307.4,
+          "balance": 731,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 81.8,
+          "balance": 1038,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 108.9,
+          "balance": 956.6,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1709596800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 108.5,
+          "balance": 847.7,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1706659200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -180,
+          "balance": 739.2,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1661904000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 58.5,
+          "balance": 919.2,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-monthly-production-update-for-august-2022/"
+        },
+        {
+          "date": 1656547200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 28.56,
+          "balance": 860.7,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-monthly-production-update-for-june-2022/"
+        },
+        {
+          "date": 1648684800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 23.94,
+          "balance": 832.1,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-bitcoin-production-and-mining-operations-update-for-the-first-quarter-of-2022/"
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 181.1,
+          "balance": 808.2,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-bitcoin-production-and-mining-operations-update-for-the-fourth-quarter-of-2021/"
+        },
+        {
+          "date": 1632960000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 38.7,
+          "balance": 627.1,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-bitcoin-production-and-mining-operations-update-for-the-third-quarter-of-202/"
+        },
+        {
+          "date": 1625011200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 7.17,
+          "balance": 588.4,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-bitcoin-production-and-mining-operations-update-for-the-second-quarter-of-2021/"
+        },
+        {
+          "date": 1617148800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -41.71,
+          "balance": 581.2,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-bitcoin-production-and-mining-operations-update-for-the-first-quarter-of-2021/"
+        },
+        {
+          "date": 1614470400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 134.4,
+          "balance": 622.9,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-2020-financial-highlights/"
+        },
+        {
+          "date": 1612051200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 225.9,
+          "balance": 488.5,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-announces-bitcoin-mining-production-of-424-7-bitcoin-for-january-2021/"
+        },
+        {
+          "date": 1609372800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 140.6,
+          "balance": 262.6,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-2020-financial-highlights/"
+        },
+        {
+          "date": 1606694400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 62,
+          "balance": 122,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-the-third-quarter-of-fiscal-year-2020-financial-results/"
+        },
+        {
+          "date": 1601424000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 44,
+          "balance": 60,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-the-first-half-of-fiscal-year-2020-financial-results/"
+        },
+        {
+          "date": 1592092800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 16,
+          "balance": 16,
+          "valueUsd": null,
+          "sourceUrl": "https://bit-digital.com/press-releases/bit-digital-inc-announces-the-first-half-of-fiscal-year-2020-financial-results/"
+        }
+      ]
+    },
+    "defi-dev": {
+      "capturedAt": "2026-12-05T19:37:49.271Z",
+      "name": "DeFi Development Corp.",
+      "symbol": "DFDV.US",
+      "website": "https://defidevcorp.com/",
+      "twitter": "defidevcorp",
+      "mNav": 0.93,
+      "treasuryPerShareUsd": 4.451793514897303,
+      "holdings": [
+        {
+          "coinId": "solana",
+          "amount": 2600948,
+          "amountPerShare": 0.07973476639284999,
+          "shareOfSupplyPct": 0.439,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1793577600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 5336,
+          "balance": 2600948,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/02/3393117/0/en/defi-development-corp-surpasses-2-6-million-sol-as-chad-s-14-annualized-dividend-rate-takes-effect.html"
+        },
+        {
+          "date": 1792972800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 5346,
+          "balance": 2595612,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/26/3388037/0/en/index.html"
+        },
+        {
+          "date": 1792368000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 3983,
+          "balance": 2590266,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/26/3388037/0/en/index.html"
+        },
+        {
+          "date": 1791763200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 22070,
+          "balance": 2586283,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/12/3378819/0/en/dfdv-continues-accumulating-sol-as-treasury-growth-rises-to-12-since-august-12-chad-hits-record-highs-despite-crypto-selloff.html"
+        },
+        {
+          "date": 1791158400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 26203,
+          "balance": 2564213,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/05/3374471/0/en/dfdv-preliminary-q3-26-estimates-indicate-double-digit-sps-growth-and-more-than-100-nav-per-share-growth-in-q3-sol-treasury-growth-rises-to-11-since-august-12.html"
+        },
+        {
+          "date": 1790553600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 47706,
+          "balance": 2538010,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/09/28/3369824/0/en/dfdv-grows-sol-treasury-10-in-just-6-weeks-surpassing-2-5-million-sol-held.html"
+        },
+        {
+          "date": 1789948800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 101381,
+          "balance": 2490304,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/09/21/3365490/0/en/dfdv-grows-sol-treasury-4-in-one-week-as-accumulation-accelerates.html"
+        },
+        {
+          "date": 1789344000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 55491,
+          "balance": 2388923,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/09/14/3361102/0/en/dfdv-expands-sol-treasury-to-2-39-million-sol-and-establishes-300-million-chad-atm-to-fuel-continued-growth.html"
+        },
+        {
+          "date": 1787788800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 21909,
+          "balance": 2333432,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/08/27/3352003/0/en/dfdv-resumes-sol-purchases-expands-treasury-to-2-33m-sol-and-sol-equivalents.html"
+        },
+        {
+          "date": 1786492800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 16947,
+          "balance": 2311523,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/08/12/3344093/0/en/defi-development-corp-reports-q2-2026-results-grows-sol-per-share-24-year-over-year-outlines-q3-cost-efficiencies-and-capital-structure-simplification.html"
+        },
+        {
+          "date": 1778630400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 71502,
+          "balance": 2294576,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/05/13/3294454/0/en/defi-development-corp-reports-q1-2026-results-repurchases-4-4m-of-convertibles-at-41-discount.html"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1745,
+          "balance": 2223074,
+          "valueUsd": null,
+          "sourceUrl": "https://defidevcorp.beehiiv.com/p/mar-2026-recap"
+        },
+        {
+          "date": 1769817600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 25403,
+          "balance": 2221329,
+          "valueUsd": null,
+          "sourceUrl": "https://defidevcorp.beehiiv.com/p/jan-2026"
+        },
+        {
+          "date": 1760572800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 86307,
+          "balance": 2195926,
+          "valueUsd": 9572309.37,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/10/16/3167939/0/en/DeFi-Development-Corp-Acquires-86-307-SOL.html"
+        },
+        {
+          "date": 1758067200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 62745,
+          "balance": 2095748,
+          "valueUsd": 6700000,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/09/17/3151591/0/en/DeFi-Development-Corp-Acquires-15M-of-SOL.html"
+        },
+        {
+          "date": 1756944000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 196141,
+          "balance": 2027817,
+          "valueUsd": 39769549.16,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/09/04/3144760/0/en/DeFi-Development-Corp-Acquires-196-141-SOL-Surpasses-2-Million-in-Total-SOL-Treasury-Holdings.html"
+        },
+        {
+          "date": 1756339200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 407247,
+          "balance": 1792029,
+          "valueUsd": 76961538.06,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/28/3140932/0/en/DeFi-Dev-Corp-Purchases-77M-SOL-Following-Recent-Equity-Raise.html"
+        },
+        {
+          "date": 1755216000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 110000,
+          "balance": 1384782,
+          "valueUsd": 22184800,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/15/3134223/0/en/DeFi-Dev-Corp-Purchases-22M-SOL-Grows-Treasury-to-1-42M-SOL.html"
+        },
+        {
+          "date": 1754956800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 4523,
+          "balance": 1274782,
+          "valueUsd": 808124.41,
+          "sourceUrl": ""
+        },
+        {
+          "date": 1754265600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 110466,
+          "balance": 1270259,
+          "valueUsd": 18400000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1753747200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 181303,
+          "balance": 1159793,
+          "valueUsd": 28200000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1753056000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 140383,
+          "balance": 978490,
+          "valueUsd": 18700000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1752192000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 10758,
+          "balance": 838107,
+          "valueUsd": 1700000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1752105600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 153225,
+          "balance": 827349,
+          "valueUsd": 23700000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1751932800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 47272,
+          "balance": 674124,
+          "valueUsd": 7000000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1751500800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 17760,
+          "balance": 626852,
+          "valueUsd": 2700000,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1747267200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 16447,
+          "balance": 609092,
+          "valueUsd": 2296988.02,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1747008000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 172670,
+          "balance": 592644,
+          "valueUsd": 23622982.7,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1746662400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 20473,
+          "balance": 419974,
+          "valueUsd": 2977388.39,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1746489600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 82405,
+          "balance": 399501,
+          "valueUsd": 11172469.9,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1745366400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 65305,
+          "balance": 317096,
+          "valueUsd": 8463528,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1745280000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 88164,
+          "balance": 251791,
+          "valueUsd": 11507165.28,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1744588800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 79557,
+          "balance": 163627,
+          "valueUsd": 10480043.61,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1744502400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1010,
+          "balance": 84070,
+          "valueUsd": 130189,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1744243200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 44158,
+          "balance": 83060,
+          "valueUsd": 4922733.84,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1744156800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 36044,
+          "balance": 38902,
+          "valueUsd": 4243820.56,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        },
+        {
+          "date": 1744070400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 2858,
+          "balance": 2858,
+          "valueUsd": 300775.92,
+          "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
         }
       ]
     }
