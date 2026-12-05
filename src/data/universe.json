@@ -1,0 +1,838 @@
+{
+  "generatedAt": "2026-12-05T19:25:32.891Z",
+  "source": "CoinGecko API",
+  "companies": [
+    {
+      "entityId": "strategy",
+      "ticker": "MSTR",
+      "name": "Strategy",
+      "country": "US",
+      "figi": "BBG000GQJPZ0",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 36963393701,
+      "tokens": [
+        {
+          "coinId": "microstrategy-ondo-tokenized-stock",
+          "symbol": "MSTRON",
+          "name": "MicroStrategy (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo"
+        },
+        {
+          "coinId": "microstrategy-xstock",
+          "symbol": "MSTRX",
+          "name": "MicroStrategy xStock",
+          "issuer": "xstocks",
+          "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ"
+        },
+        {
+          "coinId": "strategy-backpack-securities",
+          "symbol": "MSTR",
+          "name": "Strategy (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz"
+        }
+      ]
+    },
+    {
+      "entityId": "bitmine",
+      "ticker": "BMNR",
+      "name": "BitMine Immersion",
+      "country": "US",
+      "figi": "BBG000BWFL03",
+      "reserves": [
+        "ethereum",
+        "bitcoin"
+      ],
+      "treasuryUsd": 8040989129,
+      "tokens": [
+        {
+          "coinId": "bitmine-immersion-technologies-ondo-tokenized-stocks",
+          "symbol": "BMNRON",
+          "name": "BitMine Immersion Technologies (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo"
+        },
+        {
+          "coinId": "bitmine-xstock",
+          "symbol": "BMNRX",
+          "name": "Bitmine xStock",
+          "issuer": "xstocks",
+          "mint": "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn"
+        }
+      ]
+    },
+    {
+      "entityId": "strive",
+      "ticker": "ASST",
+      "name": "Strive",
+      "country": "US",
+      "figi": "BBG019HGLML0",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 1884027429,
+      "tokens": [
+        {
+          "coinId": "strive-ondo-tokenized",
+          "symbol": "ASSTON",
+          "name": "Strive (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "qe2YvLAnZ2SjwQahVRPiaJPMWwemEZ9GFamxdeMondo"
+        }
+      ]
+    },
+    {
+      "entityId": "sharplink",
+      "ticker": "SBET",
+      "name": "SharpLink",
+      "country": "US",
+      "figi": "BBG01KB9ZVR6",
+      "reserves": [
+        "ethereum"
+      ],
+      "treasuryUsd": 1171848049,
+      "tokens": [
+        {
+          "coinId": "sharplink-gaming-inc-ondo-tokenized-stock",
+          "symbol": "SBETON",
+          "name": "SharpLink Gaming, Inc (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "iLDu2jjp2i3Uqc2Vm7K7GLiUj3hR4Un49MtD7c4ondo"
+        },
+        {
+          "coinId": "sharplink-gaming-xstock",
+          "symbol": "SBETX",
+          "name": "SharpLink Gaming xStock",
+          "issuer": "xstocks",
+          "mint": "XsEoih2x6nZuUjFwzGoba6MFmtzCkzW2c4YAm6baQbq"
+        }
+      ]
+    },
+    {
+      "entityId": "galaxy-digital-holdings-ltd",
+      "ticker": "GLXY",
+      "name": "Galaxy Digital Holdings Ltd",
+      "country": "US",
+      "figi": "BBG0120SWLS0",
+      "reserves": [
+        "bitcoin",
+        "ethereum",
+        "solana"
+      ],
+      "treasuryUsd": 1085403438,
+      "tokens": [
+        {
+          "coinId": "galaxy-digital-ondo-tokenized",
+          "symbol": "GLXYON",
+          "name": "Galaxy Digital (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "CkWmEM2J79k6AjAwyQVHXteFucAL1zQrKLxLqJHondo"
+        },
+        {
+          "coinId": "galaxy-digital-xstock",
+          "symbol": "GLXYX",
+          "name": "Galaxy Digital xStock",
+          "issuer": "xstocks",
+          "mint": "Xs3c2aZenyRQwXjki5MDxJEJ2km27ef2rWQMFWx7QKJ"
+        }
+      ]
+    },
+    {
+      "entityId": "bullish",
+      "ticker": "BLSH",
+      "name": "Bullish",
+      "country": "US",
+      "figi": "BBG01W8QW0N1",
+      "reserves": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "treasuryUsd": 1047231678,
+      "tokens": [
+        {
+          "coinId": "bullish-ondo-tokenized-stocks",
+          "symbol": "BLSHON",
+          "name": "Bullish (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "A9PFmw9Hu8zzxDUoU351pio1E1XWBWBfWnjT9qoondo"
+        },
+        {
+          "coinId": "bullish-xstock",
+          "symbol": "BLSHX",
+          "name": "Bullish xStock",
+          "issuer": "xstocks",
+          "mint": "XsRiRZg9NGkL3WEZZmqnxvxEoyeHG8LhgzMQF2HRE6F"
+        }
+      ]
+    },
+    {
+      "entityId": "coinbase-global",
+      "ticker": "COIN",
+      "name": "Coinbase Global",
+      "country": "US",
+      "figi": "BBG00ZGF7771",
+      "reserves": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "treasuryUsd": 979694741,
+      "tokens": [
+        {
+          "coinId": "coinbase-global-backpack-securities",
+          "symbol": "COIN",
+          "name": "Coinbase (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq"
+        },
+        {
+          "coinId": "coinbase-ondo-tokenized-stock",
+          "symbol": "COINON",
+          "name": "Coinbase (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo"
+        },
+        {
+          "coinId": "coinbase-xstock",
+          "symbol": "COINX",
+          "name": "Coinbase xStock",
+          "issuer": "xstocks",
+          "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu"
+        }
+      ]
+    },
+    {
+      "entityId": "mara-holdings",
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "country": "US",
+      "figi": "BBG001K7WBT8",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 885170302,
+      "tokens": [
+        {
+          "coinId": "mara-holdings-ondo-tokenized-stock",
+          "symbol": "MARAON",
+          "name": "MARA Holdings (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "ETCJUmuhs5aY62xgEVWCZ5JR8KPdeXUaJz3LuC5ondo"
+        },
+        {
+          "coinId": "mara-xstock",
+          "symbol": "MARAX",
+          "name": "MARA xStock",
+          "issuer": "xstocks",
+          "mint": "XsguBZPkM9BDmxspmWe29EmrYZBv21ENcC27Pqh7grB"
+        }
+      ]
+    },
+    {
+      "entityId": "hut-8-mining-corp",
+      "ticker": "HUT",
+      "name": "Hut 8 Mining Corp",
+      "country": "US",
+      "figi": "BBG00390LHM8",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 593842393,
+      "tokens": [
+        {
+          "coinId": "hut-8-ondo-tokenized",
+          "symbol": "HUTON",
+          "name": "Hut 8 (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "f7iz4BQsnjw95EUyFiBKAnKgo7oBrycfzQdtmDwondo"
+        }
+      ]
+    },
+    {
+      "entityId": "cleanspark",
+      "ticker": "CLSK",
+      "name": "CleanSpark",
+      "country": "US",
+      "figi": "BBG001MB89V6",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 584043300,
+      "tokens": [
+        {
+          "coinId": "cleanspark-xstock",
+          "symbol": "CLSKX",
+          "name": "CleanSpark xStock",
+          "issuer": "xstocks",
+          "mint": "Xsn3H7ACEpSF2ULxeiD6kW4jRZXpurh8ZPttyfoS56W"
+        }
+      ]
+    },
+    {
+      "entityId": "tesla",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "country": "US",
+      "figi": "BBG000N9MNX3",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 499016655,
+      "tokens": [
+        {
+          "coinId": "tesla-backpack-securities",
+          "symbol": "TSLA",
+          "name": "Tesla (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S"
+        },
+        {
+          "coinId": "tesla-ondo-tokenized-stock",
+          "symbol": "TSLAON",
+          "name": "Tesla (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo"
+        },
+        {
+          "coinId": "tesla-securitize-tokenized-stock",
+          "symbol": "TSLA",
+          "name": "Tesla (Securitize Tokenized Stock)",
+          "issuer": "securitize",
+          "mint": "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv"
+        },
+        {
+          "coinId": "tesla-xstock",
+          "symbol": "TSLAX",
+          "name": "Tesla xStock",
+          "issuer": "xstocks",
+          "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+        }
+      ]
+    },
+    {
+      "entityId": "forward-industries",
+      "ticker": "FWDI",
+      "name": "Forward Industries",
+      "country": "US",
+      "figi": "BBG020WJG333",
+      "reserves": [
+        "solana"
+      ],
+      "treasuryUsd": 485783547,
+      "tokens": [
+        {
+          "coinId": "forward-industries-inc-backpack-securities",
+          "symbol": "FWDI",
+          "name": "Forward Industries, Inc. (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "FWDtiB5fXHdVAewPqvHPL2dh4aBC1C6GacQbePoQXKjz"
+        }
+      ]
+    },
+    {
+      "entityId": "trump-media-technology-group-corp",
+      "ticker": "DJT",
+      "name": "Trump Media & Technology Group Corp.",
+      "country": "US",
+      "figi": "BBG011744HH0",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 413736794,
+      "tokens": [
+        {
+          "coinId": "trump-media-technology-group-corp-common-stock-backpack-securities",
+          "symbol": "DJT",
+          "name": "Trump Media & Technology Group Corp. Common Stock (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF"
+        },
+        {
+          "coinId": "trump-media-technology-group-xstock",
+          "symbol": "DJTX",
+          "name": "Trump Media & Technology Group xStock",
+          "issuer": "xstocks",
+          "mint": "XscR1RVZydyrL6Wn7WqbW2k6EmkLuS8SqDzuyptwxoj"
+        }
+      ]
+    },
+    {
+      "entityId": "block",
+      "ticker": "XYZ",
+      "name": "Block",
+      "country": "US",
+      "figi": "BBG0018SLC07",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 400505417,
+      "tokens": [
+        {
+          "coinId": "block-ondo-tokenized-stocks",
+          "symbol": "XYZON",
+          "name": "Block (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "BWxe2FVciUbwrCUZQPUKiREBh5LmVa5AiUqNLAkondo"
+        },
+        {
+          "coinId": "block-xstock",
+          "symbol": "XYZX",
+          "name": "Block xStock",
+          "issuer": "xstocks",
+          "mint": "XsDP3d7dBNMVVZT6W5abD9jxZPGbrenPaj322sWn9Ct"
+        }
+      ]
+    },
+    {
+      "entityId": "gemini-space-station",
+      "ticker": "GEMI",
+      "name": "Gemini Space Station",
+      "country": "US",
+      "figi": "BBG01VZB6S81",
+      "reserves": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "treasuryUsd": 212906362,
+      "tokens": [
+        {
+          "coinId": "gemini-space-station-ondo-tokenized-stock",
+          "symbol": "GEMION",
+          "name": "Gemini Space Station (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "NrTdGMA3ujUvWXkwXyZKnhoByb32KTjRh5Vo47yondo"
+        }
+      ]
+    },
+    {
+      "entityId": "bitgo-holdings",
+      "ticker": "BTGO",
+      "name": "BitGo Holdings",
+      "country": "US",
+      "figi": "BBG01ZK5P6M2",
+      "reserves": [
+        "bitcoin",
+        "solana"
+      ],
+      "treasuryUsd": 184825647,
+      "tokens": [
+        {
+          "coinId": "bitgo-holdings-ondo-tokenized-stock",
+          "symbol": "BTGOON",
+          "name": "BitGo Holdings (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "bgJWGuQxyoyFeXwzYZKBmoujVdatGFYPNFnv1a6ondo"
+        },
+        {
+          "coinId": "bitgo-xstock",
+          "symbol": "BTGOX",
+          "name": "Bitgo xStock",
+          "issuer": "xstocks",
+          "mint": "XsvHMmbDcd14DHHW16PkxPGW7ks77ehxUv1E9Zmxgj4"
+        }
+      ]
+    },
+    {
+      "entityId": "bit-digital",
+      "ticker": "BTBT",
+      "name": "Bit Digital",
+      "country": "US",
+      "figi": "BBG00JM2HVP5",
+      "reserves": [
+        "ethereum",
+        "bitcoin"
+      ],
+      "treasuryUsd": 169749631,
+      "tokens": [
+        {
+          "coinId": "bit-digital-xstock",
+          "symbol": "BTBTX",
+          "name": "Bit Digital xStock",
+          "issuer": "xstocks",
+          "mint": "XsPLBFy59Q3hY59KLAJur8QyvziMF4xUxGTxXqXE7cT"
+        }
+      ]
+    },
+    {
+      "entityId": "defi-dev",
+      "ticker": "DFDV",
+      "name": "DeFi Development Corp.",
+      "country": "US",
+      "figi": "BBG01B2HGF49",
+      "reserves": [
+        "solana"
+      ],
+      "treasuryUsd": 144768795,
+      "tokens": [
+        {
+          "coinId": "dfdv-xstock",
+          "symbol": "DFDVX",
+          "name": "DFDV xStock",
+          "issuer": "xstocks",
+          "mint": "Xs2yquAgsHByNzx68WJC55WHjHBvG9JsMB7CWjTLyPy"
+        }
+      ]
+    },
+    {
+      "entityId": "solana-company",
+      "ticker": "HSDT",
+      "name": "Solana Company",
+      "country": "US",
+      "figi": "BBG006QSQYY6",
+      "reserves": [
+        "solana"
+      ],
+      "treasuryUsd": 114922172,
+      "tokens": [
+        {
+          "coinId": "helius-medical-technologies-xstock",
+          "symbol": "HSDTX",
+          "name": "Helius Medical Technologies xStock",
+          "issuer": "xstocks",
+          "mint": "XsicTFC7G68d74FaYDctWggkKDgkMx8LpNoFNr81TrF"
+        }
+      ]
+    },
+    {
+      "entityId": "riot-platforms",
+      "ticker": "RIOT",
+      "name": "Riot Platforms",
+      "country": "US",
+      "figi": "BBG000BQ4512",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 104841626,
+      "tokens": [
+        {
+          "coinId": "riot-platforms-ondo-tokenized-stock",
+          "symbol": "RIOTON",
+          "name": "Riot Platforms (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "i6f3DvZBuLpnGSqS8x6WPeStJ7jNe5KewD6afD5ondo"
+        },
+        {
+          "coinId": "riot-platforms-xstock",
+          "symbol": "RIOTX",
+          "name": "Riot Platforms xStock",
+          "issuer": "xstocks",
+          "mint": "Xs31mE5EiqjSHEaiX9QDKCN6NvSGCqpJ6f1FNq2wri5"
+        }
+      ]
+    },
+    {
+      "entityId": "bitfufu",
+      "ticker": "FUFU",
+      "name": "BITFUFU",
+      "country": "SG",
+      "figi": "BBG01GVHVGZ3",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 79346640,
+      "tokens": [
+        {
+          "coinId": "bitfufu-xstock",
+          "symbol": "FUFUX",
+          "name": "BitFuFu xStock",
+          "issuer": "xstocks",
+          "mint": "XsHt1AVPshZpfFWGGpooJ8tdeGknUQVJ9CwhvKrnZrw"
+        }
+      ]
+    },
+    {
+      "entityId": "cipher-mining",
+      "ticker": "CIFR",
+      "name": "Cipher Digital Inc (formerly Cipher Mining)",
+      "country": "US",
+      "figi": "BBG00XYHY0K2",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 65038229,
+      "tokens": [
+        {
+          "coinId": "cipher-mining-ondo-tokenized-stock",
+          "symbol": "CIFRON",
+          "name": "Cipher Mining (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "WNZBSkNBNP3Ct1pcFn6Fu4sZQFhnu48EsM9voCEondo"
+        }
+      ]
+    },
+    {
+      "entityId": "core-scientific",
+      "ticker": "CORZ",
+      "name": "Core Scientific",
+      "country": "US",
+      "figi": "BBG01L5GH011",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 36768279,
+      "tokens": [
+        {
+          "coinId": "core-scientific-ondo-tokenized",
+          "symbol": "CORZON",
+          "name": "Core Scientific (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "f4ucqqnktrkdDAnwqcAAiA9Lggz6NAHJ3zFwipnondo"
+        }
+      ]
+    },
+    {
+      "entityId": "figma",
+      "ticker": "FIG",
+      "name": "Figma",
+      "country": "US",
+      "figi": "BBG00BLZ2CD1",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 36534141,
+      "tokens": [
+        {
+          "coinId": "figma-ord-shs-ondo-tokenized-stock",
+          "symbol": "FIGON",
+          "name": "Figma Ord Shs (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "aLDdFsr3VTUQaHFK6yNvQxztvxQ8nxW4AMuSGC7ondo"
+        },
+        {
+          "coinId": "figma-xstock",
+          "symbol": "FIGX",
+          "name": "Figma xStock",
+          "issuer": "xstocks",
+          "mint": "XssfYT48PeXG2EmNdEaVtQcveNhxYnM42KTqdjmiBS9"
+        }
+      ]
+    },
+    {
+      "entityId": "exodus-movement",
+      "ticker": "EXOD",
+      "name": "Exodus Movement",
+      "country": "US",
+      "figi": "BBG010T8MWT3",
+      "reserves": [
+        "bitcoin",
+        "ethereum",
+        "solana"
+      ],
+      "treasuryUsd": 31483106,
+      "tokens": [
+        {
+          "coinId": "exodus-movement-ondo-tokenized",
+          "symbol": "EXODON",
+          "name": "Exodus Movement (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "CJRoTbu98waCCuLFfLuJ2kXawLk889fqW4UAAbwondo"
+        }
+      ]
+    },
+    {
+      "entityId": "figure-technology-solutions",
+      "ticker": "FIGR",
+      "name": "Figure Technology Solutions",
+      "country": "US",
+      "figi": "BBG01NGH78G1",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 22850098,
+      "tokens": [
+        {
+          "coinId": "figure-technology-solutions-ondo-tokenized-stock",
+          "symbol": "FIGRON",
+          "name": "Figure Technology Solutions (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "ZmHxc6Gt27RJKxD2ay6UL4n9yQ7mKAq4XZQUeVhondo"
+        }
+      ]
+    },
+    {
+      "entityId": "rumble",
+      "ticker": "RUM",
+      "name": "RUM Group Inc (formerly Rumble)",
+      "country": "CA",
+      "figi": "BBG00Z61CS80",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 9140039,
+      "tokens": [
+        {
+          "coinId": "rum-group-inc-backpack-securities",
+          "symbol": "RUM",
+          "name": "RUM Group Inc. (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "RUMsPfFZFnN1ZmGANwP7FNMJMjKH4m9RiMePrtVtLe7"
+        }
+      ]
+    },
+    {
+      "entityId": "hive-digital-technologies",
+      "ticker": "HIVE",
+      "name": "HIVE Digital Technologies",
+      "country": "CA",
+      "figi": "BBG000HSPX81",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 7197564,
+      "tokens": [
+        {
+          "coinId": "hive-digital-technologies-ondo-tokenized",
+          "symbol": "HIVEON",
+          "name": "HIVE Digital Technologies (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "kTMQKHhnWPTvZsfiZfcdeHdG6dMgZV27wXSiC3Yondo"
+        }
+      ]
+    },
+    {
+      "entityId": "circle-internet-group",
+      "ticker": "CRCL",
+      "name": "Circle Internet Group",
+      "country": "US",
+      "figi": "BBG01T61V2V3",
+      "reserves": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "treasuryUsd": 5507592,
+      "tokens": [
+        {
+          "coinId": "circle-internet-group-backpack-securities",
+          "symbol": "CRCL",
+          "name": "Circle Internet Group (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi"
+        },
+        {
+          "coinId": "circle-internet-group-ondo-tokenized-stock",
+          "symbol": "CRCLON",
+          "name": "Circle Internet Group (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo"
+        },
+        {
+          "coinId": "circle-internet-group-securitize-tokenized-stock",
+          "symbol": "CRCL",
+          "name": "Circle Internet Group (Securitize Tokenized Stock)",
+          "issuer": "securitize",
+          "mint": "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h"
+        },
+        {
+          "coinId": "circle-xstock",
+          "symbol": "CRCLX",
+          "name": "Circle xStock",
+          "issuer": "xstocks",
+          "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1"
+        }
+      ]
+    },
+    {
+      "entityId": "terawulf",
+      "ticker": "WULF",
+      "name": "TeraWulf",
+      "country": "US",
+      "figi": "BBG0122MC900",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 173435,
+      "tokens": [
+        {
+          "coinId": "terawulf-backpack-securities",
+          "symbol": "WULF",
+          "name": "TeraWulf (Backpack Securities)",
+          "issuer": "backpack",
+          "mint": "WULFeyfrj1VJKD9HhRTcW8R4g5HefUA11HDEdBv2WxD"
+        },
+        {
+          "coinId": "terawulf-ondo-tokenized",
+          "symbol": "WULFON",
+          "name": "Terawulf (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "exYfSJt6Fgfhfnp3bAD4roYy97hLF9npjYaLyEXondo"
+        },
+        {
+          "coinId": "terawulf-xstock",
+          "symbol": "WULFX",
+          "name": "TeraWulf xStock",
+          "issuer": "xstocks",
+          "mint": "XsuwUbQSzCJN2wZabD1Gxf1MER2Ypa7hMzVMYB2WawJ"
+        }
+      ]
+    },
+    {
+      "entityId": "gamestop-corp",
+      "ticker": "GME",
+      "name": "GameStop Corp.",
+      "country": "US",
+      "figi": "BBG000BB5BF6",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 43359,
+      "tokens": [
+        {
+          "coinId": "gamestop-ondo-tokenized-stock",
+          "symbol": "GMEON",
+          "name": "GameStop (Ondo Tokenized Stock)",
+          "issuer": "ondo",
+          "mint": "aznKt8v32CwYMEcTcB4bGTv8DXWStCpHrcCtyy7ondo"
+        },
+        {
+          "coinId": "gamestop-xstock",
+          "symbol": "GMEX",
+          "name": "Gamestop xStock",
+          "issuer": "xstocks",
+          "mint": "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc"
+        }
+      ]
+    },
+    {
+      "entityId": "bitfarms-ltd",
+      "ticker": "KEEL",
+      "name": "Keel Infrastructure (formerly Bitfarms)",
+      "country": "US",
+      "figi": "BBG021DN5TF5",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 0,
+      "tokens": [
+        {
+          "coinId": "keel-infrastructure-ondo-tokenized",
+          "symbol": "KEELON",
+          "name": "Keel Infrastructure (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "kSbeWEe64qpoVb1ZSVxgRnekZ1PwGNJkLyL5gJWondo"
+        }
+      ]
+    },
+    {
+      "entityId": "bitdeer-technologies-group",
+      "ticker": "BTDR",
+      "name": "Bitdeer Technologies Group",
+      "country": "SG",
+      "figi": "BBG0142Q8P97",
+      "reserves": [
+        "bitcoin"
+      ],
+      "treasuryUsd": 0,
+      "tokens": [
+        {
+          "coinId": "bitdeer-technologies-ondo-tokenized",
+          "symbol": "BTDRON",
+          "name": "Bitdeer Technologies (Ondo Tokenized)",
+          "issuer": "ondo",
+          "mint": "kBUAHgGHFthfnwarWxqYxHqVDnqqieJkXb6kvroondo"
+        }
+      ]
+    }
+  ]
+}
