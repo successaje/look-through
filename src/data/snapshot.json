@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:37:49.271Z",
+  "generatedAt": "2026-12-05T19:45:44.468Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -5522,6 +5522,63 @@
           "balance": 2858,
           "valueUsd": 300775.92,
           "sourceUrl": "https://defidevcorp.com/?tab=Purchases"
+        }
+      ]
+    },
+    "solana-company": {
+      "capturedAt": "2026-12-05T19:45:44.463Z",
+      "name": "Solana Company",
+      "symbol": "HSDT.US",
+      "website": "https://www.solanacompany.co/",
+      "twitter": "Solana_Company",
+      "mNav": null,
+      "treasuryPerShareUsd": 1.7692550548563608,
+      "holdings": [
+        {
+          "coinId": "solana",
+          "amount": 2064717,
+          "amountPerShare": 0.031716083436498975,
+          "shareOfSupplyPct": 0.348,
+          "entryValueUsd": 455149000,
+          "averageEntryUsd": 220.44134862065843
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1767139200000,
+          "coinId": "solana",
+          "type": "sell",
+          "change": -235283,
+          "balance": 2064717,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.solanacompany.co/static-files/2485a08c-807a-46c0-8c97-88e142ec24c3"
+        },
+        {
+          "date": 1761696000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 100000,
+          "balance": 2300000,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/10/29/3176511/0/en/Solana-Company-Announces-Updated-SOL-Holdings-and-Industry-Leading-Staking-Yield.html"
+        },
+        {
+          "date": 1759708800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1439810,
+          "balance": 2200000,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/10/06/3161658/0/en/Solana-Company-NASDAQ-HSDT-Formerly-Helius-Continues-Amassing-SOL-the-Native-Asset-of-Solana-Blockchain.html"
+        },
+        {
+          "date": 1758499200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 760190,
+          "balance": 760190,
+          "valueUsd": 175603890,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/09/22/3153779/0/en/Helius-NASDAQ-HSDT-Begins-Purchases-of-SOL-the-Native-Asset-of-Solana-Blockchain.html"
         }
       ]
     }
