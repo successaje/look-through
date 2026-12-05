@@ -28,7 +28,9 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
   const value = Math.max(0, Number(raw) || 0);
   const debounced = useDebounced(value, 450);
   const { data: quote, isFetching } = useQuote(debounced > 0 ? { mint: token.mint, side, amount: debounced, decimals: token.decimals } : null);
-  const impact = quote?.ok ? quote.impactPct : null;
+  // Measured against the mid price ourselves, so buys and sells read the same way: negative is worse for you.
+  const mid = token.price ?? 0;
+  const impact = quote?.ok && mid > 0 && quote.price > 0 ? (side === "buy" ? mid / quote.price - 1 : quote.price / mid - 1) * 100 : null;
   const heavy = impact !== null && impact < -3;
   const busy = phase.s === "building" || phase.s === "signing" || phase.s === "sending";
 
@@ -115,7 +117,7 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
           <dd className="num text-fg">{quote?.ok ? usd(quote.price, { precise: true }) : "—"}</dd>
         </div>
         <div className="flex justify-between">
-          <dt className="text-muted">Price impact</dt>
+          <dt className="text-muted">Against mid price</dt>
           <dd className={cn("num", impact === null ? "text-faint" : heavy ? "text-premium" : "text-muted")}>{impact === null ? "—" : pctPoints(impact, 2)}</dd>
         </div>
       </dl>

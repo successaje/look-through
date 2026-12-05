@@ -369,9 +369,11 @@ export async function getCompany(idOrTicker: string): Promise<CompanyDetail | nu
   const { entity } = await getEntity(co.entityId, true);
 
   const primary = row.tokens[row.primaryToken] ?? row.tokens[0];
+  // History and pools are enrichments. Give them a few seconds; if they are not
+  // ready, answer without them and let the next poll pick them up from cache.
   const [pools, history] = await Promise.all([
-    cgk.hasOnchainAccess ? loadPools(row.tokens.filter((t) => t.tradable).slice(0, 3)).catch(() => null) : Promise.resolve(null),
-    primary && row.reserves.length ? loadHistory(row, primary.coinId, entity?.transactions ?? []).catch(() => null) : Promise.resolve(null),
+    cgk.hasOnchainAccess ? within(loadPools(row.tokens.filter((t) => t.tradable).slice(0, 3)).catch(() => null), 5000) : Promise.resolve(null),
+    primary && row.reserves.length ? within(loadHistory(row, primary.coinId, entity?.transactions ?? []).catch(() => null), 5000) : Promise.resolve(null),
   ]);
 
   return {

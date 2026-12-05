@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:45:44.468Z",
+  "generatedAt": "2026-12-05T19:47:18.363Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -5579,6 +5579,450 @@
           "balance": 760190,
           "valueUsd": 175603890,
           "sourceUrl": "https://www.globenewswire.com/news-release/2025/09/22/3153779/0/en/Helius-NASDAQ-HSDT-Begins-Purchases-of-SOL-the-Native-Asset-of-Solana-Blockchain.html"
+        }
+      ]
+    },
+    "riot-platforms": {
+      "capturedAt": "2026-12-05T19:47:18.346Z",
+      "name": "Riot Platforms",
+      "symbol": "RIOT.US",
+      "website": "https://www.riotplatforms.com/",
+      "twitter": "RiotPlatforms",
+      "mNav": 72.24,
+      "treasuryPerShareUsd": 0.27665030255076645,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 2418,
+          "amountPerShare": 0.000006443532484144327,
+          "shareOfSupplyPct": 0.012,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1793750400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -8962,
+          "balance": 2418,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/"
+        },
+        {
+          "date": 1786320000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -4300,
+          "balance": 11380,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-platforms-reports-second-quarter-2026-financial-results-and-strategic-highlights/"
+        },
+        {
+          "date": 1775088000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -2325,
+          "balance": 15680,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-first-quarter-2026-production-and-operations-updates/"
+        },
+        {
+          "date": 1767657600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1363,
+          "balance": 18005,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-december-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1764806400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 44,
+          "balance": 19368,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-november-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1762214400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 37,
+          "balance": 19324,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-october-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1759449600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -22,
+          "balance": 19287,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-september-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1756857600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22,
+          "balance": 19309,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-august-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 14,
+          "balance": 19239,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-july-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1751500800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 48,
+          "balance": 19273,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-june-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1748649600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 14,
+          "balance": 19225,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-may-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1745971200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -12,
+          "balance": 19211,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-april-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1743638400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 531,
+          "balance": 19223,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-march-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1741564800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 471,
+          "balance": 18692,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-february-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1738713600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 499,
+          "balance": 18221,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-january-2025-production-and-operations-updates/"
+        },
+        {
+          "date": 1736208000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 293,
+          "balance": 17722,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-december-2024-production-and-operations-updates/"
+        },
+        {
+          "date": 1734307200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 701,
+          "balance": 17429,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/RiotPlatforms/status/1868658672835907769"
+        },
+        {
+          "date": 1733875200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 5303,
+          "balance": 16728,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/RiotPlatforms/status/1867570759704420356"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 497,
+          "balance": 11425,
+          "valueUsd": null,
+          "sourceUrl": "https://www.investing.com/news/company-news/riot-platforms-reports-495-bitcoin-mined-in-november-93CH-3751528"
+        },
+        {
+          "date": 1730678400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 501,
+          "balance": 10928,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-october-2024-production-and-operations-updates/"
+        },
+        {
+          "date": 1727913600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 408,
+          "balance": 10427,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-september-2024-production-and-operations-updates/"
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 0,
+          "balance": 10019,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 0,
+          "balance": 10019,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 315,
+          "balance": 10019,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1722384000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 370,
+          "balance": 9704,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 250,
+          "balance": 9334,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 212,
+          "balance": 9084,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1714435200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 382,
+          "balance": 8872,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-april-2024-production-and-operations-updates/"
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 423,
+          "balance": 8490,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1709164800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 419,
+          "balance": 8067,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1706745600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 286,
+          "balance": 7648,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-january-2024-production-and-operations-updates/"
+        },
+        {
+          "date": 1704067200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4,
+          "balance": 7362,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-december-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1701302400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 13,
+          "balance": 7358,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-november-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1698710400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18,
+          "balance": 7345,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-october-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1696032000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18,
+          "balance": 7327,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-september-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1693440000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 34,
+          "balance": 7309,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-august-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1690761600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 25,
+          "balance": 7275,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-july-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1688083200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 60,
+          "balance": 7250,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-june-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1685491200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 78,
+          "balance": 7190,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-may-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1682812800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 40,
+          "balance": 7112,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-april-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1680220800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 14,
+          "balance": 7072,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-march-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1677542400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 80,
+          "balance": 7058,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-february-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1675123200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4,
+          "balance": 6978,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/riot-announces-january-2023-production-and-operations-updates/"
+        },
+        {
+          "date": 1672444800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2090,
+          "balance": 6974,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/investors/sec-filings/all-sec-filings/content/0001558370-23-002704/0001558370-23-002704.pdf"
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3806,
+          "balance": 4884,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/investors/sec-filings/all-sec-filings/content/0001558370-23-002704/0001558370-23-002704.pdf"
+        },
+        {
+          "date": 1609372800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 564,
+          "balance": 1078,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/investors/sec-filings/all-sec-filings/content/0001558370-23-002704/0001558370-23-002704.pdf"
+        },
+        {
+          "date": 1577836800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 514,
+          "balance": 514,
+          "valueUsd": null,
+          "sourceUrl": "https://www.riotplatforms.com/investors/sec-filings/all-sec-filings/content/0001558370-23-002704/0001558370-23-002704.pdf"
         }
       ]
     }
