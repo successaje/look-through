@@ -73,18 +73,18 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
     <>
       {/* Desktop: a dense table */}
       <div className="hidden overflow-x-auto md:block">
-        <table className="w-full min-w-[1080px] border-collapse text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap">
+        <table className="w-full min-w-[1000px] border-collapse text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap">
           <thead>
             <tr className="eyebrow border-b border-line text-left">
               <th scope="col" className="py-3 pl-4 pr-3 font-normal">Company</th>
               {head("treasury", "Crypto held", "text-right")}
-              <th scope="col" className="px-3 py-3 font-normal">Token</th>
+              <th scope="col" className="px-2.5 py-3 font-normal">Token</th>
               {head("price", "Token price", "text-right")}
-              <th scope="col" className="px-3 py-3 text-right font-normal" title="Value of crypto behind one share, under the selected lens">
-                Backing / share
+              <th scope="col" className="px-2.5 py-3 text-right font-normal" title="Value of crypto behind one share, under the selected lens">
+                Backing
               </th>
-              {head("multiple", "You pay per $1.00", "w-[210px]", "Token price divided by backing per share. Below $1.00 is a discount.")}
-              {head("vsShare", "vs listed share", "text-right", "Token price against the last price of the listed share")}
+              {head("multiple", "You pay per $1.00", "w-[186px]", "Token price divided by backing per share. Below $1.00 is a discount.")}
+              {head("vsShare", "vs share", "text-right", "Token price against the last price of the listed share")}
               {head("liquidity", "Liquidity", "text-right", "On-chain liquidity across Solana pools")}
               <th scope="col" className="py-3 pl-3 pr-4 text-right font-normal">7 days</th>
             </tr>
@@ -127,7 +127,7 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
           <Monogram ticker={r.ticker} />
           <span className="min-w-0">
             <span className="flex items-center gap-2">
-              <span className="truncate font-medium text-fg">{r.name}</span>
+              <span className="max-w-[170px] truncate font-medium text-fg" title={r.name}>{r.name}</span>
               <ArrowUpRight className="size-3.5 shrink-0 text-faint opacity-0 transition-opacity group-hover:opacity-100" />
             </span>
             <span className="mt-0.5 flex items-center gap-2.5">
@@ -139,13 +139,13 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
           </span>
         </Link>
       </td>
-      <td className="px-3 py-3 text-right">
+      <td className="px-2.5 py-3 text-right">
         <Num value={r.cryptoValueUsd} format={usdCompact} className="text-fg" />
         <div className="num mt-0.5 text-xs text-faint">
           {amount(r.reserves[0].amount)} {r.reserves[0].symbol}
         </div>
       </td>
-      <td className="px-3 py-3">
+      <td className="px-2.5 py-3">
         {t ? (
           <span className="flex items-center gap-2">
             <span className="num text-fg">{t.symbol}</span>
@@ -156,18 +156,18 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
           <span className="text-xs text-faint">No live market</span>
         )}
       </td>
-      <td className="px-3 py-3 text-right">
+      <td className="px-2.5 py-3 text-right">
         <Num value={t?.price} format={(v) => usd(v, { precise: true })} className="text-fg" />
         {t?.change24h != null && <div className={cn("num mt-0.5 text-xs", t.change24h >= 0 ? "text-discount" : "text-premium")}>{pct(t.change24h / 100)}</div>}
       </td>
-      <td className="px-3 py-3 text-right">
+      <td className="px-2.5 py-3 text-right">
         <Num value={view && view.backingPerShare > 0 ? view.backingPerShare : null} format={(v) => usd(v, { precise: true })} className="text-fg" />
         <div className="mt-0.5 text-xs text-faint" title={fellBack ? "The selected lens has no data for this company; showing the strictest available." : LENS_COPY[used].blurb}>
           {LENS_COPY[used].short}
           {fellBack && " *"}
         </div>
       </td>
-      <td className="px-3 py-3">
+      <td className="px-2.5 py-3">
         {view && view.backingPerShare <= 0 ? (
           <Pill tone="premium" title="Debt and preferred stock exceed the value of the crypto. Nothing is left for common shareholders on this lens.">
             Nothing left after debt
@@ -179,20 +179,20 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
               format={perDollar}
               className={cn("w-[62px] shrink-0 text-right text-[15px]", view?.multiple == null ? "" : view.multiple < 1 ? "text-discount" : "text-premium")}
             />
-            {kind ? <Pill title="Most of this company's value is its business, not its crypto. The multiple is not a discount or premium in the usual sense.">{kind}</Pill> : <DollarMeter multiple={view?.multiple ?? null} size="sm" className="max-w-[110px]" />}
+            {kind ? <Pill title="Most of this company's value is its business, not its crypto. The multiple is not a discount or premium in the usual sense.">{kind}</Pill> : <DollarMeter multiple={view?.multiple ?? null} size="sm" className="max-w-[84px]" />}
           </div>
         )}
       </td>
-      <td className="px-3 py-3 text-right">
+      <td className="px-2.5 py-3 text-right">
         <span className={cn("num", t?.vsShare == null ? "text-faint" : Math.abs(t.vsShare) < 0.005 ? "text-muted" : t.vsShare < 0 ? "text-discount" : "text-premium")}>{pct(t?.vsShare)}</span>
         {!marketOpen && t?.vsShare != null && <div className="mt-0.5 text-xs text-faint">vs last close</div>}
       </td>
-      <td className="px-3 py-3 text-right">
+      <td className="px-2.5 py-3 text-right">
         <span className={cn("num", (t?.liquidityUsd ?? 0) < 25_000 ? "text-caution" : "text-fg")}>{usdCompact(t?.liquidityUsd)}</span>
         {t && (t.liquidityUsd ?? 0) < 25_000 && <div className="mt-0.5 text-xs text-faint">thin</div>}
       </td>
       <td className="py-3 pl-3 pr-4">
-        <Sparkline points={t?.sparkline ?? null} className="ml-auto" />
+        <Sparkline points={t?.sparkline ?? null} width={76} className="ml-auto" />
       </td>
     </motion.tr>
   );

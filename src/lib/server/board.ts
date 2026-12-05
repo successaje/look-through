@@ -204,7 +204,7 @@ function within<T>(p: Promise<T>, ms: number): Promise<T | null> {
 
 async function loadSpot(): Promise<cgk.CgSimplePrice> {
   try {
-    const fast = await within(cgk.simplePrice(RESERVE_IDS), 6000);
+    const fast = await within(cgk.simplePrice(RESERVE_IDS), 3500);
     if (!fast) throw new Error("CoinGecko spot price timed out");
     return fast;
   } catch (e) {
