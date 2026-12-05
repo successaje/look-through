@@ -1,0 +1,2102 @@
+{
+  "generatedAt": "2026-12-05T19:27:11.098Z",
+  "source": "CoinGecko API",
+  "entities": {
+    "strategy": {
+      "capturedAt": "2026-12-05T19:26:38.402Z",
+      "name": "Strategy",
+      "symbol": "MSTR.US",
+      "website": "https://www.strategy.com/",
+      "twitter": "Strategy",
+      "mNav": 0.97,
+      "treasuryPerShareUsd": 85.61237852168351,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 852500,
+          "amountPerShare": 0.001983803783771205,
+          "shareOfSupplyPct": 4.06,
+          "entryValueUsd": 64299007680,
+          "averageEntryUsd": 75424.05592961877
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1795996800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1195,
+          "balance": 852500,
+          "valueUsd": 71511190,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt364e95394d2f1fe0/6b0cf36560c81c7ac23f8b1b/form-8-k_11-30-2026.pdf"
+        },
+        {
+          "date": 1795392000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 457,
+          "balance": 851305,
+          "valueUsd": 29658386,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6abc406d0a4ce9f1/6b038bb11406634ee4c869cc/form-8-k_11-23-2026.pdf"
+        },
+        {
+          "date": 1794787200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 485,
+          "balance": 850848,
+          "valueUsd": 33410195,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt382e4a5b94c60511/6afa7dc0612ac04cb1908ad6/form-8-k_11-16-2026.pdf"
+        },
+        {
+          "date": 1794182400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1036,
+          "balance": 850363,
+          "valueUsd": 81856432,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt774a5e2dc289c575/6af103cd2b6f9e7c6d4d2d1e/form-8-k_11-09-2026.pdf"
+        },
+        {
+          "date": 1793577600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 811,
+          "balance": 849327,
+          "valueUsd": 65566106,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blte93fe0f1dbd00c0c/6ae80aa9f59c3f3fd5ce7aac/form-8-k_11-02-2026.pdf"
+        },
+        {
+          "date": 1792368000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 267,
+          "balance": 848517,
+          "valueUsd": 22134300,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt075438553ed3641e/6ad5860b04e8526be47d2cab/form-8-k_10-19-2026.pdf"
+        },
+        {
+          "date": 1791763200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 250,
+          "balance": 848250,
+          "valueUsd": 21548500,
+          "sourceUrl": "https://www.strategy.com/press/strategy-acquires-250-btc-and-repurchases-192-million-of-strc_10-12-2026"
+        },
+        {
+          "date": 1791158400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 334,
+          "balance": 847999,
+          "valueUsd": 28670226,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltd758420c2660e3e6/6ac33fb066fa969f48e8abe4/form-8-k_10-05-2026.pdf"
+        },
+        {
+          "date": 1790553600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1665,
+          "balance": 847665,
+          "valueUsd": 142658865,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blteecf6b3544e56dd2/6ab9b1c199bf529f43db8f1d/form-8-k_09-28-2026.pdf"
+        },
+        {
+          "date": 1789948800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 950,
+          "balance": 846000,
+          "valueUsd": 75686500,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt37ab84055ae3acc2/6ab0aa208517446da5020e0f/form-8-k_09-21-2026.pdf"
+        },
+        {
+          "date": 1788134400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4603,
+          "balance": 845050,
+          "valueUsd": 369703754,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt3276071079cd1642/6a9497da8814aaf69389c17b/form-8-k_08-31-2026.pdf"
+        },
+        {
+          "date": 1786320000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1690,
+          "balance": 840447,
+          "valueUsd": 108602780,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt5753b925d6f68e09/6a794ef9dcb43781cc2cf7c3/form-8-k_08-10-2026.pdf"
+        },
+        {
+          "date": 1785715200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1638,
+          "balance": 842137,
+          "valueUsd": 104761566,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt4e80364948bf437c/6a6ff89f0da6737125578aab/form-8-k_08-03-2026.pdf"
+        },
+        {
+          "date": 1783296000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -3588,
+          "balance": 843775,
+          "valueUsd": 215985853,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6b18e7bc25a68a8f/6a4b0be1a8ab282d09015d81/form-8-k_07-06-2026.pdf"
+        },
+        {
+          "date": 1782086400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 520,
+          "balance": 847363,
+          "valueUsd": 34875360,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt2e9f099c6f750e42/6a38b76f0bbfd04b0ded59bf/form-8-k_06-22-2026.pdf"
+        },
+        {
+          "date": 1781481600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1587,
+          "balance": 846843,
+          "valueUsd": 100019088,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltf6b2c0b2a24ad4f0/6a2f5b17ec6a5e1a1e77bb5f/form-8-k_06-15-2026.pdf"
+        },
+        {
+          "date": 1780876800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1550,
+          "balance": 845256,
+          "valueUsd": 101264600,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt0eb10e46a66647c3/6a26adab8355c350c5f649f2/form-8-k_06-08-2026.pdf"
+        },
+        {
+          "date": 1780272000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -32,
+          "balance": 843706,
+          "valueUsd": 2468320,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt01aedf36c9f1b5b3/6a1cdb95487e7818fe49dd85/form-8-k_06-01-2026.pdf"
+        },
+        {
+          "date": 1779062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 24869,
+          "balance": 843738,
+          "valueUsd": 2014015965,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltc0d0f9d2d325a368/6a0a710811de4f7e170ba045/form-8-k_05-18-2026.pdf"
+        },
+        {
+          "date": 1778457600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 535,
+          "balance": 818869,
+          "valueUsd": 42981900,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt7653ead16575975e/6a01462c750c63f12be32cf8/form-8-k_05-11-2026.pdf"
+        },
+        {
+          "date": 1777248000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3273,
+          "balance": 818334,
+          "valueUsd": 255000000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt295a412ea189e38b/69eecd67daf45c04794b181a/form-8-k_04-27-2026.pdf"
+        },
+        {
+          "date": 1776643200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 34164,
+          "balance": 815061,
+          "valueUsd": 2540000000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltef96f8fa042d2a1c/69e59e3c4a14ca473532c6ce/form-8-k_04-20-2026.pdf"
+        },
+        {
+          "date": 1776038400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 13927,
+          "balance": 780897,
+          "valueUsd": 1001379154,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt3d42b5dfaeefd97a/69dc6fdaa22d2281611ded4f/form-8-k_04-13-2026.pdf"
+        },
+        {
+          "date": 1775433600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4871,
+          "balance": 766970,
+          "valueUsd": 329854378,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltfccad63f1d04ff93/69d333062c747bee51577037/form-8-k_04-06-2026.pdf"
+        },
+        {
+          "date": 1774224000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1031,
+          "balance": 762099,
+          "valueUsd": 76630106,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltddc68ec67ae13dae/69c0a061e335e7ae80542071/form-8-k_03-23-2026_filing-1.pdf"
+        },
+        {
+          "date": 1773619200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22337,
+          "balance": 761068,
+          "valueUsd": 1263070836,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt8021396b97d4846e/69b7814667be9e856f70b020/form-8-k_03-16-2026.pdf"
+        },
+        {
+          "date": 1773014400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 17994,
+          "balance": 738731,
+          "valueUsd": 1276602324,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt2c86418156848741/69ae1f6acb63a70008936b50/form-8-k_03-09-2026.pdf"
+        },
+        {
+          "date": 1772409600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3015,
+          "balance": 720737,
+          "valueUsd": 204115500,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blta1e8189e6fc9fe35/69a51d14716ab880524425f1/form-8-k_03-02-2026.pdf"
+        },
+        {
+          "date": 1771804800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 592,
+          "balance": 717722,
+          "valueUsd": 39800000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blta1987f50a54e7448/699bcae73f35720008e049bd/form-8-k_02-23-2026.pdf"
+        },
+        {
+          "date": 1771372800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2486,
+          "balance": 717130,
+          "valueUsd": 168400000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1770595200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1142,
+          "balance": 714644,
+          "valueUsd": 90006730,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526041944/mstr-20260105.htm"
+        },
+        {
+          "date": 1769817600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 855,
+          "balance": 713502,
+          "valueUsd": 75217770,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blte7ee5418df528bb8/697ffb2f02f45c7e5618ccef/form-8-k_02-02-2026.pdf"
+        },
+        {
+          "date": 1769385600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2932,
+          "balance": 712647,
+          "valueUsd": 264100000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt38c73b77a3b1661a/6976b57244632962826a47eb/form-8-k_01-26-2026.pdf"
+        },
+        {
+          "date": 1768867200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22305,
+          "balance": 709715,
+          "valueUsd": 2125309620,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltc3f3c9ce5257e06b/696ee1992e942bec27271f03/form-8-k_01-20-2026.pdf"
+        },
+        {
+          "date": 1768176000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 13627,
+          "balance": 687410,
+          "valueUsd": 1247129413,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blta7da64f7ebf6312a/69645ea3818dc30008b31ebb/form-8-k_01-12-2026.pdf"
+        },
+        {
+          "date": 1767571200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1283,
+          "balance": 673783,
+          "valueUsd": 115971653,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltd1697ee0df7f31c7/695bb32419f3d4640d94619b/form-8-k_01-05-2026.pdf"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3,
+          "balance": 672500,
+          "valueUsd": 264630,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltd1697ee0df7f31c7/695bb32419f3d4640d94619b/form-8-k_01-05-2026.pdf"
+        },
+        {
+          "date": 1766966400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1229,
+          "balance": 672497,
+          "valueUsd": 108850072,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt50c67b947ebad326/6951a0c3a88d5c1ac5b336a8/form-8-k_12-29-2025.pdf"
+        },
+        {
+          "date": 1765756800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10645,
+          "balance": 671268,
+          "valueUsd": 980300000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt2f135136f7b10442/693f3b494fa905f93442a932/form-8-k_12-15-2025.pdf"
+        },
+        {
+          "date": 1765152000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10624,
+          "balance": 660624,
+          "valueUsd": 962693760,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltccd0f74978e08d27/69364a5cf27a3818eaf5806b/form-8-k_12-08-2025.pdf"
+        },
+        {
+          "date": 1764547200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 130,
+          "balance": 650000,
+          "valueUsd": 11694670,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt8dc48db96aa45630/692d2084b48b45d7143fc17d/form-8-k_12-01-2025.pdf"
+        },
+        {
+          "date": 1763337600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 8178,
+          "balance": 649870,
+          "valueUsd": 835554438,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt27517abcb8f459e3/691aaadfcd08266e2ec6fbe9/form-8-k_11-17-2025.pdf"
+        },
+        {
+          "date": 1762732800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 487,
+          "balance": 641692,
+          "valueUsd": 49945259,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltdba4fc803e019d1e/69114d2ecc0c83c2fa618ffc/form-8-k_11-10-2025.pdf"
+        },
+        {
+          "date": 1762128000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 397,
+          "balance": 641205,
+          "valueUsd": 45564087,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltafec8168d365fffa/690838c1531ab0abd528156b/form-8-k_11-03-2025.pdf"
+        },
+        {
+          "date": 1761523200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 390,
+          "balance": 640808,
+          "valueUsd": 43335630,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt5d53967701adc5e7/68fec8cf58694f22dc2c67b8/form-8-k_10-27-2025.pdf"
+        },
+        {
+          "date": 1760918400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 168,
+          "balance": 640418,
+          "valueUsd": 18800000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt2829fd4822c1bf78/68f599bf69003d69ba0d7492/form-8-k_10-20-2025.pdf"
+        },
+        {
+          "date": 1760313600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 220,
+          "balance": 640250,
+          "valueUsd": 27183420,
+          "sourceUrl": "https://www.strategy.com/press/strategy-acquires-220-btc-and-now-holds-640250-btc_10-13-2025"
+        },
+        {
+          "date": 1759104000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 196,
+          "balance": 640031,
+          "valueUsd": 22157408,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt56cdd8e554b9a963/68d9cab4497a9a9bc5c9ccda/form-8-k_09-29-2025.pdf"
+        },
+        {
+          "date": 1758499200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 850,
+          "balance": 639835,
+          "valueUsd": 100000000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt12ca664c19b20e77/68d0b6f8dfcdb6d68cb4f09d/form-8-k_09-22-2025.pdf"
+        },
+        {
+          "date": 1757894400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 525,
+          "balance": 638985,
+          "valueUsd": 60000000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt41a67df64437849b/68c785f54a2c2dadaf122ab2/form-8-k_09-15-2025.pdf"
+        },
+        {
+          "date": 1757289600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1955,
+          "balance": 638460,
+          "valueUsd": 217388180,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blte7bd2e4d75e01dd9/68be1d7f356bcf3354727a30/form-8-k_09-08-2025.pdf"
+        },
+        {
+          "date": 1756771200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4048,
+          "balance": 636505,
+          "valueUsd": 449000000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt63e9dde3c206cd4e/68b6172178db1009fff4b265/form-8-k_09-02-2025.pdf"
+        },
+        {
+          "date": 1756080000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3081,
+          "balance": 632457,
+          "valueUsd": 356869149,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1755475200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 430,
+          "balance": 629376,
+          "valueUsd": 51000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1754870400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 155,
+          "balance": 628946,
+          "valueUsd": 18276341,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1753747200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 21021,
+          "balance": 628791,
+          "valueUsd": 2464773987,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1753056000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 6220,
+          "balance": 607770,
+          "valueUsd": 739238195,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1752451200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4225,
+          "balance": 601550,
+          "valueUsd": 472500000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4980,
+          "balance": 597325,
+          "valueUsd": 531868980,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1750550400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 245,
+          "balance": 592345,
+          "valueUsd": 27536945,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1750032000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10100,
+          "balance": 592100,
+          "valueUsd": 1049948000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1749340800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1045,
+          "balance": 582000,
+          "valueUsd": 109840035,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1748736000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 705,
+          "balance": 580955,
+          "valueUsd": 74897215,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1748131200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4020,
+          "balance": 580250,
+          "valueUsd": 427101770,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1747612800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 7390,
+          "balance": 576230,
+          "valueUsd": 764995900,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1746921600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 13390,
+          "balance": 568840,
+          "valueUsd": 1337119580,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1746144000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1895,
+          "balance": 555450,
+          "valueUsd": 186097500,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1745712000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 15355,
+          "balance": 553555,
+          "valueUsd": 1420000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1745107200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 6556,
+          "balance": 538200,
+          "valueUsd": 839613652,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1744588800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3459,
+          "balance": 531644,
+          "valueUsd": 285775662,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22048,
+          "balance": 528185,
+          "valueUsd": 1894668440,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1742774400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 6911,
+          "balance": 506137,
+          "valueUsd": 584000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1742169600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 130,
+          "balance": 499226,
+          "valueUsd": 10787530,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1740355200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 20356,
+          "balance": 499096,
+          "valueUsd": 1984994984,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1739145600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 7633,
+          "balance": 478740,
+          "valueUsd": 742347415,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1737936000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10107,
+          "balance": 471107,
+          "valueUsd": 1100000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1737417600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 11000,
+          "balance": 461000,
+          "valueUsd": 1113260000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1736726400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2530,
+          "balance": 450000,
+          "valueUsd": 240950000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1736121600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1070,
+          "balance": 447470,
+          "valueUsd": 100584280,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1735516800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2138,
+          "balance": 446400,
+          "valueUsd": 200000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1734912000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 5262,
+          "balance": 444262,
+          "valueUsd": 602759670,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1734220800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 15350,
+          "balance": 439000,
+          "valueUsd": 1540925100,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1733616000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 21550,
+          "balance": 423650,
+          "valueUsd": 2128773650,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1733097600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 15400,
+          "balance": 402100,
+          "valueUsd": 1478030400,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1732406400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 55500,
+          "balance": 386700,
+          "valueUsd": 5431341000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1731801600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 51780,
+          "balance": 331200,
+          "valueUsd": 4589106060,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1731283200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 27200,
+          "balance": 279420,
+          "valueUsd": 2025393600,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1726790400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 7420,
+          "balance": 252220,
+          "valueUsd": 453670520,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1726185600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18300,
+          "balance": 244800,
+          "valueUsd": 1109000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1722470400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 169,
+          "balance": 226500,
+          "valueUsd": 11000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1718841600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 11931,
+          "balance": 226331,
+          "valueUsd": 787408000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1714348800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 122,
+          "balance": 214400,
+          "valueUsd": 7592000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 32,
+          "balance": 214278,
+          "valueUsd": 2000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1710806400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 9246,
+          "balance": 214246,
+          "valueUsd": 623000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1710028800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 12000,
+          "balance": 205000,
+          "valueUsd": 822008000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1708905600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3000,
+          "balance": 193000,
+          "valueUsd": 157992000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1707177600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 850,
+          "balance": 190000,
+          "valueUsd": 35000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1703548800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 14620,
+          "balance": 189150,
+          "valueUsd": 615000000,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1701216000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 16130,
+          "balance": 174530,
+          "valueUsd": 593577600,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        },
+        {
+          "date": 1698710400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 155,
+          "balance": 158400,
+          "valueUsd": 5218810,
+          "sourceUrl": "https://www.strategy.com/purchases"
+        }
+      ]
+    },
+    "bitmine": {
+      "capturedAt": "2026-12-05T19:26:54.865Z",
+      "name": "BitMine Immersion",
+      "symbol": "BMNR.US",
+      "website": "https://www.bitminetech.io/",
+      "twitter": "BitMNR",
+      "mNav": 0.92,
+      "treasuryPerShareUsd": 13.336860211541316,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 198,
+          "amountPerShare": 3.282330122838718e-7,
+          "shareOfSupplyPct": 0.001,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 6093204,
+          "amountPerShare": 0.01010096314838453,
+          "shareOfSupplyPct": 4.983,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1795996800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7640,
+          "balance": 6093204,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-09-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-9-billion-302952312.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1795392000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7819,
+          "balance": 6085564,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-09-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-11-1-billion-302947714.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1794787200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7653,
+          "balance": 6077745,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-08-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-11-8-billion-302940035.html"
+        },
+        {
+          "date": 1794182400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 9586,
+          "balance": 6070092,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-07-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-14-3-billion-302932890.html"
+        },
+        {
+          "date": 1793577600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 8573,
+          "balance": 6060506,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-06-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-14-5-billion-302926341.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1792972800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 10452,
+          "balance": 6051933,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-05-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-15-billion-302919304.html"
+        },
+        {
+          "date": 1792368000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 12575,
+          "balance": 6041481,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-04-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-15-1-billion-302912118.html"
+        },
+        {
+          "date": 1791763200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 12501,
+          "balance": 6028906,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-03-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-16-2-billion-302905339.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1791158400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 15112,
+          "balance": 6016414,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-02-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-17-4-billion-302897949.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1790553600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 17362,
+          "balance": 6001302,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-over-6-million-tokens-with-total-crypto-cash--marketable-securities-holdings-of-17-2-billion-302891056.html"
+        },
+        {
+          "date": 1789948800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 27562,
+          "balance": 5983940,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-98-million-tokens-and-total-crypto-and-total-cash-holdings-of-17-1-billion-302884434.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1789344000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 27180,
+          "balance": 5956378,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-96-million-tokens-and-total-crypto-and-total-cash-holdings-of-15-8-billion-302877149.html"
+        },
+        {
+          "date": 1788825600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 28086,
+          "balance": 5929198,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-93-million-tokens-and-total-crypto-and-total-cash-holdings-of-15-7-billion-302871960.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1788134400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 53501,
+          "balance": 5901112,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-90-million-tokens-and-total-crypto-and-total-cash-holdings-of-15-6-billion-302864579.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1787529600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 32447,
+          "balance": 5847611,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-85-million-tokens-and-total-crypto-and-total-cash-holdings-of-14-9-billion-302857967.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1786838400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 9926,
+          "balance": 5815164,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-82-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-4-billion-302852583.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1786320000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7425,
+          "balance": 5805238,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-81-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-6-billion-302846858.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1785715200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 10399,
+          "balance": 5797813,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-8-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-3-billion-302840749.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1785110400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 9946,
+          "balance": 5787414,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-79-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-8-billion-302834876.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1784505600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7430,
+          "balance": 5777468,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-78-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-5-billion-302829332.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1783900800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 27801,
+          "balance": 5770038,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-77-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-3-billion-302823523.html"
+        },
+        {
+          "date": 1783296000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 42197,
+          "balance": 5742237,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-74-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-1-billion-302818093.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1782691200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 27084,
+          "balance": 5700040,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-70-million-tokens-and-total-crypto-and-total-cash-holdings-of-9-8-billion-302812787.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1782086400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 52207,
+          "balance": 5672956,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-67-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-7-billion-302805995.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1781481600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 76881,
+          "balance": 5620749,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-62-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-4-billion-302799963.html"
+        },
+        {
+          "date": 1780876800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 126967,
+          "balance": 5543872,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-54-million-tokens-and-total-crypto-and-total-cash-holdings-of-9-6-billion-302793756.html"
+        },
+        {
+          "date": 1780272000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 26497,
+          "balance": 5416901,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-42-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-6-billion-302786720.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1779753600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 111942,
+          "balance": 5390404,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-39-million-tokens-and-total-crypto-and-total-cash-holdings-of-12-3-billion-302781471.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1779062400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 71672,
+          "balance": 5278462,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-28-million-tokens-and-total-crypto-and-total-cash-holdings-of-12-6-billion-302774396.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1778457600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 26659,
+          "balance": 5206790,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-21-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-4-billion-302767816.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1777852800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 101745,
+          "balance": 5180131,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-5-18-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-1-billion-302760926.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1777248000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 101901,
+          "balance": 5078386,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-unprecedented-world-record-of-5-078-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-3-billion-302753891.html"
+        },
+        {
+          "date": 1776643200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 101627,
+          "balance": 4976485,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-976-million-tokens-and-total-crypto-and-total-cash-holdings-of-12-9-billion-302746944.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1776038400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 71524,
+          "balance": 4874858,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-875-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-8-billion-302740122.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1775433600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 198,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-803-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-4-billion-302734414.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1775433600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 71252,
+          "balance": 4803334,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-803-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-4-billion-302734414.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1774828800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 71179,
+          "balance": 4732082,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-732-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-7-billion-302728176.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1774828800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 197,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-732-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-7-billion-302728176.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1774224000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 65341,
+          "balance": 4660903,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-661-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-0-billion-302721764.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1773619200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 60999,
+          "balance": 4595562,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-596-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-5-billion-302714219.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1773532800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 196,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-596-million-tokens-and-total-crypto-and-total-cash-holdings-of-11-5-billion-302714219.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1773014400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 60976,
+          "balance": 4534563,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-535-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-3-billion-302708118.html"
+        },
+        {
+          "date": 1772409600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 50928,
+          "balance": 4473587,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-474-million-tokens-and-total-crypto-and-total-cash-holdings-of-9-9-billion-302700582.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1772323200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2,
+          "balance": 195,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-474-million-tokens-and-total-crypto-and-total-cash-holdings-of-9-9-billion-302700582.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1771804800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 51162,
+          "balance": 4422659,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-423-million-tokens-and-total-crypto-and-total-cash-holdings-of-9-6-billion-302694282.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1771286400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 45759,
+          "balance": 4371497,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-371-million-tokens-and-total-crypto-and-total-cash-holdings-of-9-6-billion-302689296.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1770595200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 40613,
+          "balance": 4325738,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-326-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-0-billion-302682272.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1769990400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 41788,
+          "balance": 4285126,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-285-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-7-billion-302676048.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1769385600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 40302,
+          "balance": 4243338,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-243-million-tokens-and-total-crypto-and-total-cash-holdings-of-12-8-billion-302669744.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1768867200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 35268,
+          "balance": 4203036,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-203-million-tokens-and-total-crypto-and-total-cash-holdings-of-14-5-billion-302665064.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1768176000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 24266,
+          "balance": 4167768,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-168-million-tokens-and-total-crypto-and-total-cash-holdings-of-14-0-billion-302658171.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1767571200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 32977,
+          "balance": 4143502,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-144-million-tokens-and-total-crypto-and-total-cash-holdings-of-14-2-billion-302652341.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1766966400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 44463,
+          "balance": 4110525,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-4-11-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-2-billion-302650000.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1766361600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 98852,
+          "balance": 4066062,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-4-066-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-2-billion-302647727.html"
+        },
+        {
+          "date": 1765756800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 102259,
+          "balance": 3967210,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-3-97-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-3-billion-302641888.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1765152000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 138452,
+          "balance": 3864951,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-exceed-3-86-million-tokens-and-total-crypto-and-total-cash-holdings-of-13-2-billion-302635031.html"
+        },
+        {
+          "date": 1764460800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 96798,
+          "balance": 3726499,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-3-73-million-tokens-and-total-crypto-and-cash-holdings-of-12-1-billion-302628921.html"
+        },
+        {
+          "date": 1764460800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 193,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226002084/form10-q.htm"
+        },
+        {
+          "date": 1764460800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 0,
+          "balance": 3737140,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226002084/form10-q.htm"
+        },
+        {
+          "date": 1763942400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 69822,
+          "balance": 3629701,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-3-63-million-tokens-and-total-crypto-and-cash-holdings-of-11-2-billion-302624262.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1763337600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 54156,
+          "balance": 3559879,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reaching-3-6-million-tokens-and-release-of-november-chairmans-message-302617138.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1762732800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 110288,
+          "balance": 3505723,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reaching-3-5-million-tokens-and-total-crypto-and-cash-holdings-of-13-2-billion-302609944.html"
+        },
+        {
+          "date": 1762128000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 82353,
+          "balance": 3395422,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reaching-3-4-million-tokens-and-total-crypto-and-cash-holdings-of-13-7-billion-302602189.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1761523200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 77055,
+          "balance": 3313069,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-exceeding-3-31-million-tokens-and-total-crypto-and-cash-holdings-of-14-2-billion-302594857.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1760918400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 203826,
+          "balance": 3236014,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reaching-3-24-million-tokens-and-total-crypto-and-cash-holdings-of-13-4-billion-302588585.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1760313600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 202037,
+          "balance": 3032188,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-exceeding-3-03-million-tokens-and-total-crypto-and-cash-holdings-of-12-9-billion-302581550.html"
+        },
+        {
+          "date": 1759708800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 179251,
+          "balance": 2830151,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-exceeding-2-83-million-tokens-and-total-crypto-and-cash-holdings-of-13-4-billion-302575490.html"
+        },
+        {
+          "date": 1759104000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 234846,
+          "balance": 2650900,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-exceeding-2-65-million-tokens-and-total-crypto-and-cash-holdings-of-11-6-billion-302569157.html"
+        },
+        {
+          "date": 1758499200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 264378,
+          "balance": 2416054,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-exceed-2-of-ethereum-network-with-eth-holdings-exceeding-2-4-million-tokens-and-total-crypto-and-cash-holdings-of-11-4-billion-302562794.html"
+        },
+        {
+          "date": 1757894400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 82233,
+          "balance": 2151676,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-crypto-and-cash-holdings-of-10-8-billion-eth-holdings-exceeding-2-151-million-302556218.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1757289600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 202469,
+          "balance": 2069443,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-eth-holdings-exceed-2-069-million-reigning-as-the-1-eth-treasury-in-the-world-2nd-largest-crypto-treasury-globally-302548699.html"
+        },
+        {
+          "date": 1756771200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 153075,
+          "balance": 1866974,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-release-of-august-investor-presentation-and-latest-video-message-from-tom-lee-chairman-302543446.html"
+        },
+        {
+          "date": 1756080000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 190526,
+          "balance": 1713899,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-reigns-as-the-1-eth-treasury-in-the-world-2nd-largest-crypto-treasury-globally-and-the-20th-most-liquid-us-stock-trading-2-8-billion-per-day-on-average-302537388.html?tc=eml_cleartime"
+        },
+        {
+          "date": 1755475200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 38,
+          "balance": 192,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-is-the-1-eth-treasury-in-the-world-now-2nd-largest-crypto-treasury-globally-and-the-10th-most-liquid-us-stock-trading-6-4-billion-per-day-on-average-302531968.html"
+        },
+        {
+          "date": 1755475200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 373110,
+          "balance": 1523373,
+          "valueUsd": 1700000000,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-is-the-1-eth-treasury-in-the-world-now-2nd-largest-crypto-treasury-globally-and-the-10th-most-liquid-us-stock-trading-6-4-billion-per-day-on-average-302531968.html"
+        },
+        {
+          "date": 1754870400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 317126,
+          "balance": 1150263,
+          "valueUsd": 1087453814.44,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-eth-holdings-exceed-1-15-million-tokens-valued-in-excess-of-4-96-billion-and-largest-eth-treasury-in-world-302526216.html"
+        },
+        {
+          "date": 1753315200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 266119,
+          "balance": 566776,
+          "valueUsd": 912546185.57,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-eth-holdings-exceed-2-billion-of-ethereum-to-advance-its-ethereum-treasury-strategy-302513073.html"
+        },
+        {
+          "date": 1752710400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 137515,
+          "balance": 300657,
+          "valueUsd": 476061803.35,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-now-holds-approximately-1-billion-of-ethereum1-to-advance-its-ethereum-treasury-strategy-302507907.html"
+        },
+        {
+          "date": 1752451200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 163142,
+          "balance": 163142,
+          "valueUsd": 501281529.14,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000164117225018905/ex99-1.htm"
+        },
+        {
+          "date": 1750118400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 54.17,
+          "balance": 154.167,
+          "valueUsd": 5743490,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/06/17/3101083/0/en/BitMine-Immersion-Technologies-Inc-Completes-Bitcoin-Purchases-from-Proceeds-of-Offering-Now-Owns-154-167-Total-BTC.html"
+        },
+        {
+          "date": 1749427200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 100,
+          "balance": 100,
+          "valueUsd": 10603300,
+          "sourceUrl": "https://www.investing.com/news/company-news/bitmine-expands-bitcoin-holdings-with-new-acquisition-93CH-4086689"
+        }
+      ]
+    },
+    "strive": {
+      "capturedAt": "2026-12-05T19:27:11.098Z",
+      "name": "Strive",
+      "symbol": "ASST.US",
+      "website": "https://strive.com/",
+      "twitter": "strive",
+      "mNav": null,
+      "treasuryPerShareUsd": 14.7360775876093,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 43452,
+          "amountPerShare": 0.00034125500667556743,
+          "shareOfSupplyPct": 0.207,
+          "entryValueUsd": 3810255144,
+          "averageEntryUsd": 87688.83236674951
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1795737600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 48,
+          "balance": 43452,
+          "valueUsd": 2988336,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026076123/asst-20261130.htm"
+        },
+        {
+          "date": 1794528000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 251,
+          "balance": 43404,
+          "valueUsd": 17533103,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026074004/asst-20261116.htm"
+        },
+        {
+          "date": 1793923200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 29,
+          "balance": 43153,
+          "valueUsd": 2195909,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026071888/asst-20261109.htm"
+        },
+        {
+          "date": 1793318400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 124,
+          "balance": 43124,
+          "valueUsd": 9985224,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026068660/asst-20261102.htm"
+        },
+        {
+          "date": 1792713600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 6182,
+          "balance": 43000,
+          "valueUsd": 511449224,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026067141/asst-20261026.htm"
+        },
+        {
+          "date": 1792108800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1223,
+          "balance": 36818,
+          "valueUsd": 99960682,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026066222/asst-20261019.htm"
+        },
+        {
+          "date": 1791849600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2822,
+          "balance": 35595,
+          "valueUsd": 234976652,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026065816/asst-20261014.htm"
+        },
+        {
+          "date": 1791504000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3311,
+          "balance": 32773,
+          "valueUsd": 279779500,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026065595/asst-20261013.htm"
+        },
+        {
+          "date": 1790899200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1462,
+          "balance": 29462,
+          "valueUsd": 123828476,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026064753/asst-20261005.htm"
+        },
+        {
+          "date": 1790726400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 539,
+          "balance": 28000,
+          "valueUsd": 45099747,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026064753/asst-20261005.htm"
+        },
+        {
+          "date": 1790294400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1107,
+          "balance": 27461.45,
+          "valueUsd": 94533372,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026063653/asst-20260928.htm"
+        },
+        {
+          "date": 1789689600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1355,
+          "balance": 26354.45,
+          "valueUsd": 107688625,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026062806/asst-20260921.htm"
+        },
+        {
+          "date": 1789084800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 469,
+          "balance": 24999.45,
+          "valueUsd": 36560426,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026061682/asst-20260914.htm"
+        },
+        {
+          "date": 1788480000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1375,
+          "balance": 24530.45,
+          "valueUsd": 109011375,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001920406/01e6b5a4-299e-4e14-bf0b-b2c33c3e087c.pdf"
+        },
+        {
+          "date": 1787875200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1800,
+          "balance": 23155.45,
+          "valueUsd": 142975800,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026059468/asst-20260831.htm"
+        },
+        {
+          "date": 1787270400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1110,
+          "balance": 21355.45,
+          "valueUsd": 81483990,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026058518/asst-20260824.htm"
+        },
+        {
+          "date": 1786665600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 79,
+          "balance": 20245.45,
+          "valueUsd": 4995249,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026057224/asst-20260817.htm"
+        },
+        {
+          "date": 1786060800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 147,
+          "balance": 20166.45,
+          "valueUsd": 9527364,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026054983/asst-20260810.htm"
+        },
+        {
+          "date": 1785456000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 20,
+          "balance": 20019.45,
+          "valueUsd": 1273700,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026051539/asst-20260803.htm"
+        },
+        {
+          "date": 1784851200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 79,
+          "balance": 19999.45,
+          "valueUsd": 5192117,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026049666/asst-20260727.htm"
+        },
+        {
+          "date": 1784246400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 21,
+          "balance": 19920.45,
+          "valueUsd": 1327641,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026048764/asst-20260720.htm"
+        },
+        {
+          "date": 1783641600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18,
+          "balance": 19899.45,
+          "valueUsd": 1152504,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026047938/asst-20260713.htm"
+        },
+        {
+          "date": 1782950400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 17.76,
+          "balance": 19881.45,
+          "valueUsd": 1062936,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026047102/asst-20260706.htm"
+        },
+        {
+          "date": 1781740800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 758.55,
+          "balance": 19863.690000000002,
+          "valueUsd": 49950517.5,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026044484/asst-20260622.htm"
+        },
+        {
+          "date": 1781222400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 73.06,
+          "balance": 19105.140000000003,
+          "valueUsd": 4649976.76,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026043032/asst-20260615.htm"
+        },
+        {
+          "date": 1780617600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 32.08,
+          "balance": 19032.08,
+          "valueUsd": 2050264.88,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026041386/asst-20260608.htm"
+        },
+        {
+          "date": 1780272000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2500,
+          "balance": 19000,
+          "valueUsd": 185230000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001920406/eae397ed-cffb-4907-9c34-0acaccf938da.pdf"
+        },
+        {
+          "date": 1779408000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1110,
+          "balance": 16500,
+          "valueUsd": 85457790,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026037925/asst-20260526.htm"
+        },
+        {
+          "date": 1778976000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 382,
+          "balance": 15391,
+          "valueUsd": 30310936,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026036139/asst-20260519.htm"
+        },
+        {
+          "date": 1778544000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 9,
+          "balance": 15009,
+          "valueUsd": 720378,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026034804/asst-20260514.htm"
+        },
+        {
+          "date": 1777593600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 444,
+          "balance": 15000,
+          "valueUsd": 33880308,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026029526/asst-20260504.htm"
+        },
+        {
+          "date": 1777248000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 789,
+          "balance": 14556.9,
+          "valueUsd": 61455210,
+          "sourceUrl": "https://investors.strive.com/news-events/news-releases/news-details/2026/Strive-Announces-Bitcoin-Buys--True-North-Bitcoin-for-Business-Summit-In-Lake-Oswego/default.aspx"
+        },
+        {
+          "date": 1776211200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 27,
+          "balance": 13767.9,
+          "valueUsd": 1952910,
+          "sourceUrl": "https://investors.strive.com/news-events/news-releases/news-details/2026/Strive-Announces-Increase-to-SATA-Perpetual-Preferred-Stock-Dividend-Rate-to-13-00-and-Bitcoin-Buy/default.aspx"
+        },
+        {
+          "date": 1775088000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 113.01,
+          "balance": 13740.9,
+          "valueUsd": 7749886.77,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026023784/asst-20260406.htm"
+        },
+        {
+          "date": 1773705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 317,
+          "balance": 13627.97,
+          "valueUsd": 22999935,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026019636/strive-exx991.htm"
+        },
+        {
+          "date": 1773273600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 179.18,
+          "balance": 13310.97,
+          "valueUsd": 13000350.48,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/03/11/3253725/0/en/Strive-Announces-SATA-Enhancements-and-Purchase-of-Bitcoin-STRC.html"
+        },
+        {
+          "date": 1769558400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 333.89,
+          "balance": 13131.79,
+          "valueUsd": 30000350.39,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/01/28/3227628/0/en/Strive-Announces-Closing-of-Upsized-Oversubscribed-Follow-On-Offering-of-SATA-Stock-and-Concurrent-Exchange-of-Semler-Notes.html"
+        },
+        {
+          "date": 1768521600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 5048,
+          "balance": 12797.9,
+          "valueUsd": 482205152,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/01/16/3220332/0/en/Strive-Announces-the-Completion-of-Semler-Scientific-Acquisition.html"
+        },
+        {
+          "date": 1768262400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 123,
+          "balance": 7750,
+          "valueUsd": 11262003,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026001928/asst-20260113.htm"
+        },
+        {
+          "date": 1767571200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 101.8,
+          "balance": 7626.8,
+          "valueUsd": 9622645,
+          "sourceUrl": "https://x.com/strive/status/2008176936112304156?s=20"
+        },
+        {
+          "date": 1762732800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1567,
+          "balance": 7525,
+          "valueUsd": 161894605,
+          "sourceUrl": "https://strive.com/article/strive_announces_nasdaq_listing_of_sata_and_closing_of_oversubscribed__upsized_ipo"
+        },
+        {
+          "date": 1761609600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 72.3,
+          "balance": 5957.9,
+          "valueUsd": 8259999,
+          "sourceUrl": "https://assetentities.gcs-web.com/node/10021/html"
+        },
+        {
+          "date": 1758499200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 5816,
+          "balance": 5886,
+          "valueUsd": 675000000,
+          "sourceUrl": "https://investors.strive.com/news-releases/news-release-details/strive-inc-nasdaq-asst-and-semler-scientific-inc-nasdaq-smlr"
+        },
+        {
+          "date": 1757894400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 69,
+          "balance": 69,
+          "valueUsd": 8045679,
+          "sourceUrl": "https://investors.strive.com/news-releases/news-release-details/strive-announces-board-directors-and-initial-bitcoin-strategy"
+        }
+      ]
+    }
+  }
+}
