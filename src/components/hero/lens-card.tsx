@@ -98,28 +98,24 @@ export function LensCard({ row, token, className }: { row: CompanyRow | null; to
       <motion.div className="absolute inset-0 bg-sunken" style={{ clipPath: clip }}>
         <div className="absolute inset-0 opacity-70" style={{ background: "radial-gradient(120% 90% at 50% 40%, var(--lens-soft), transparent 70%)" }} />
         <div className="absolute inset-0 bg-[linear-gradient(var(--line)_1px,transparent_1px),linear-gradient(90deg,var(--line)_1px,transparent_1px)] bg-[size:22px_22px] opacity-60" />
-        <div className="relative flex h-full flex-col justify-between p-9 sm:p-11">
-          <div>
-            <p className="eyebrow !text-lens">Inside one share</p>
-            <p className="num mt-3 text-[2.1rem] leading-none text-fg sm:text-[2.7rem]">
-              {lead?.perShare ? amount(lead.perShare, lead.perShare < 0.01 ? 6 : 4) : "0.0000"}
-              <span className="ml-2 text-base text-lens sm:text-xl">{lead?.symbol ?? "SOL"}</span>
-            </p>
-            <p className="num mt-1.5 text-sm text-muted">worth {basic ? usd(basic.backingPerShare) : "—"} at today&apos;s price</p>
-          </div>
-          <dl className="space-y-1.5 text-[13px]">
-            {liabilitiesPerShare !== null && liabilitiesPerShare > 0 && (
-              <Line label="Debt ranking ahead of you" value={`−${usd(liabilitiesPerShare)}`} />
-            )}
-            {cap?.dilutedShares && cap.commonShares && (
-              <Line label="Shares still to be issued" value={`+${(((cap.dilutedShares - cap.commonShares) / cap.commonShares) * 100).toFixed(0)}%`} />
-            )}
-            <div className="flex items-baseline justify-between border-t border-line-strong pt-2">
-              <dt className="text-muted">You pay, per $1.00 of backing</dt>
-              <dd className={cn("num text-xl", strict?.multiple && strict.multiple < 1 ? "text-discount" : "text-premium")}>{perDollar(strict?.multiple ?? null)}</dd>
-            </div>
-          </dl>
-        </div>
+        {/* The readout travels with the lens, so wherever it sits it has something to show. */}
+        <motion.div
+          className="absolute left-0 top-0 flex flex-col items-center justify-center text-center"
+          style={{ width: R * 2, height: R * 2, x: sx, y: sy, translateX: "-50%", translateY: "-50%" }}
+        >
+          <p className="eyebrow !text-lens">Inside one share</p>
+          <p className="num mt-2 text-[1.75rem] leading-none text-fg">
+            {lead?.perShare ? amount(lead.perShare, lead.perShare < 0.01 ? 5 : 4) : "0.0000"}
+            <span className="ml-1.5 text-sm text-lens">{lead?.symbol ?? "SOL"}</span>
+          </p>
+          <p className="num mt-1.5 text-[11px] text-muted">worth {basic ? usd(basic.backingPerShare) : "—"}</p>
+          <div className="mt-3 h-px w-24 bg-line-strong" />
+          <p className="mt-3 text-[11px] text-muted">{liabilitiesPerShare !== null && liabilitiesPerShare > 0 ? "after debt and dilution, you pay" : "you pay"}</p>
+          <p className={cn("num mt-1 text-[1.35rem] leading-none", strict?.multiple && strict.multiple < 1 ? "text-discount" : "text-premium")}>
+            {strict && strict.backingPerShare <= 0 ? "n/a" : perDollar(strict?.multiple ?? null)}
+            <span className="ml-1.5 text-[11px] text-muted">per $1.00</span>
+          </p>
+        </motion.div>
       </motion.div>
 
       {/* The lens rim */}
@@ -142,15 +138,6 @@ export function LensCard({ row, token, className }: { row: CompanyRow | null; to
         </p>
       )}
       <span className="sr-only">Basic multiple {multipleX(basic?.multiple ?? null)}</span>
-    </div>
-  );
-}
-
-function Line({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="flex items-baseline justify-between">
-      <dt className="text-muted">{label}</dt>
-      <dd className="num text-fg">{value}</dd>
     </div>
   );
 }

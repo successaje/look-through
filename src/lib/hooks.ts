@@ -13,11 +13,22 @@ async function getJson<T>(url: string): Promise<T> {
   return body as T;
 }
 
+/**
+ * Live data is never part of the server-rendered shell. If a cached answer is
+ * already in memory when a page hydrates, using it on the first render would
+ * disagree with the server's markup, so every query reports "loading" until
+ * hydration is done and only then reveals what it has.
+ */
+function useHydrated<T extends { data: unknown; isLoading: boolean }>(q: T): T {
+  const mounted = useMounted();
+  return mounted ? q : { ...q, data: undefined, isLoading: true };
+}
+
 export const useBoard = () =>
-  useQuery({ queryKey: ["board"], queryFn: () => getJson<Board>("/api/board"), refetchInterval: 20_000, staleTime: 15_000 });
+  useHydrated(useQuery({ queryKey: ["board"], queryFn: () => getJson<Board>("/api/board"), refetchInterval: 20_000, staleTime: 15_000 }));
 
 export const useCompany = (id: string) =>
-  useQuery({ queryKey: ["company", id], queryFn: () => getJson<CompanyDetail>(`/api/company/${id}`), refetchInterval: 30_000 });
+  useHydrated(useQuery({ queryKey: ["company", id], queryFn: () => getJson<CompanyDetail>(`/api/company/${id}`), refetchInterval: 30_000 }));
 
 export function useQuote(params: { mint: string; side: "sell" | "buy"; amount: number; decimals: number | null } | null) {
   return useQuery({
@@ -46,13 +57,36 @@ export function pickLens(choice: LensChoice, row: CompanyRow, token: TokenView |
   return { lens: row.bestLens, view: set[row.bestLens], fellBack: true };
 }
 
-export function useNow(intervalMs = 1000): number {
-  const [now, setNow] = useState(() => Date.now());
-  useEffect(() => {
-    const id = setInterval(() => setNow(Date.now()), intervalMs);
-    return () => clearInterval(id);
-  }, [intervalMs]);
-  return now;
+/* One shared wall clock. Zero on the server and during hydration, so relative times stay hidden until the client takes over. */
+let clockNow = 0;
+let clockTimer: ReturnType<typeof setInterval> | null = null;
+const clockListeners = new Set<() => void>();
+
+function subscribeClock(onChange: () => void) {
+  clockListeners.add(onChange);
+  if (clockTimer === null) {
+    clockNow = Date.now();
+    clockTimer = setInterval(() => {
+      clockNow = Date.now();
+      clockListeners.forEach((l) => l());
+    }, 1000);
+  }
+  return () => {
+    clockListeners.delete(onChange);
+    if (clockListeners.size === 0 && clockTimer !== null) {
+      clearInterval(clockTimer);
+      clockTimer = null;
+    }
+  };
+}
+
+/** Current time in ms, ticking once a second; 0 until the client has hydrated. */
+export function useNow(): number {
+  return useSyncExternalStore(
+    subscribeClock,
+    () => clockNow,
+    () => 0,
+  );
 }
 
 export function useDebounced<T>(value: T, ms: number): T {

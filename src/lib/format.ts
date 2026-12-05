@@ -55,7 +55,7 @@ export function pctPoints(v: number | null | undefined, digits = 1): string {
 /** Look-through multiple as cents on the dollar: 0.57 -> "$0.57". */
 export function perDollar(multiple: number | null | undefined): string {
   if (multiple === null || multiple === undefined || !Number.isFinite(multiple)) return DASH;
-  return multiple >= 100 ? `$${multiple.toFixed(0)}` : `$${multiple.toFixed(2)}`;
+  return multiple >= 100 ? `$${Math.round(multiple).toLocaleString("en-US")}` : `$${multiple.toFixed(2)}`;
 }
 
 export function multipleX(multiple: number | null | undefined): string {

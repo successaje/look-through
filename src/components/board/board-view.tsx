@@ -19,7 +19,7 @@ const RESERVES = [
 
 export function BoardView() {
   const { data, error, isLoading } = useBoard();
-  const now = useNow(5000);
+  const now = useNow();
   const [reserve, setReserve] = useState<(typeof RESERVES)[number]["id"]>("all");
   const [pureOnly, setPureOnly] = useState(false);
   const [q, setQ] = useState("");
@@ -58,7 +58,7 @@ export function BoardView() {
         </div>
         <div className="flex flex-col items-start gap-2 lg:items-end">
           <MarketClockPill />
-          {data && (
+          {data && now > 0 && (
             <p className="text-xs text-faint">
               Prices <span className="num">{timeAgo(data.freshness.prices, now)}</span> · Holdings checked <span className="num">{timeAgo(data.freshness.holdings, now)}</span>
             </p>

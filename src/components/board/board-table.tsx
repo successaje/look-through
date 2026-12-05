@@ -73,7 +73,7 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
     <>
       {/* Desktop: a dense table */}
       <div className="hidden overflow-x-auto md:block">
-        <table className="w-full min-w-[980px] border-collapse text-sm">
+        <table className="w-full min-w-[1080px] border-collapse text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap">
           <thead>
             <tr className="eyebrow border-b border-line text-left">
               <th scope="col" className="py-3 pl-4 pr-3 font-normal">Company</th>
