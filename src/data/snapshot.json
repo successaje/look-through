@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:31:23.846Z",
+  "generatedAt": "2026-12-05T19:33:30.538Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -3960,6 +3960,492 @@
           "balance": 62,
           "valueUsd": null,
           "sourceUrl": "https://hut8mining.com/wp-content/uploads/2021/08/Q1-2018-Interim-Financial-Statements.pdf"
+        }
+      ]
+    },
+    "cleanspark": {
+      "capturedAt": "2026-12-05T19:31:41.136Z",
+      "name": "CleanSpark",
+      "symbol": "CLSK.US",
+      "website": "https://www.cleanspark.com/",
+      "twitter": "CleanSpark_Inc",
+      "mNav": 3.54,
+      "treasuryPerShareUsd": 2.265470990413732,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 13470,
+          "amountPerShare": 0.000052449186200451676,
+          "shareOfSupplyPct": 0.064,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1780531200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 17,
+          "balance": 13470,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-May-2026-Operational-Update/default.aspx"
+        },
+        {
+          "date": 1778025600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -108,
+          "balance": 13453,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-April-2026-Operational-Update/default.aspx"
+        },
+        {
+          "date": 1775520000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 198,
+          "balance": 13561,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-March-2026-Operational-Update/default.aspx"
+        },
+        {
+          "date": 1772668800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 264,
+          "balance": 13363,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/cleanspark-releases-february-2026-operational-update-302704910.html"
+        },
+        {
+          "date": 1767657600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 45,
+          "balance": 13099,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-December-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1764720000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 21,
+          "balance": 13054,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-November-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1762214400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22,
+          "balance": 13033,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-October-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1759449600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 184,
+          "balance": 13011,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-September-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1756857600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 124,
+          "balance": 12827,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-August-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 95,
+          "balance": 12703,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-July-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 106,
+          "balance": 12608,
+          "valueUsd": null,
+          "sourceUrl": "https://bitcoinmagazine.com/news/cleanspark-announces-mining-685-bitcoin-worth-over-74-million-in-june"
+        },
+        {
+          "date": 1748649600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 401,
+          "balance": 12502,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-May-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1745971200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 232,
+          "balance": 12101,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-April-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 692,
+          "balance": 11869,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/CleanSpark_Inc/status/1908147099234889989"
+        },
+        {
+          "date": 1740700800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 621,
+          "balance": 11177,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/HODL15Caphttps://x.com/CleanSpark_Inc/status/1897289643793477837"
+        },
+        {
+          "date": 1738713600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 459,
+          "balance": 10556,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-January-2025-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1736380800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 145,
+          "balance": 10097,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Achieves-More-Than-10000-Bitcoin-Held/default.aspx"
+        },
+        {
+          "date": 1736121600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 655,
+          "balance": 9952,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-December-2024-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 596,
+          "balance": 9297,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2024/CleanSpark-Releases-November-2024-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1730678400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 652,
+          "balance": 8701,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2024/CleanSpark-Releases-October-2024-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 491,
+          "balance": 8049,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 0,
+          "balance": 7558,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 476,
+          "balance": 7558,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1722384000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 491,
+          "balance": 7082,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 437,
+          "balance": 6591,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 415,
+          "balance": 6154,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1714435200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 718,
+          "balance": 5739,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 803,
+          "balance": 5021,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1709251200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 645,
+          "balance": 4218,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2024/CleanSpark-Releases-February-2024-Bitcoin-Mining-Update/default.aspx"
+        },
+        {
+          "date": 1706832000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1262,
+          "balance": 3573,
+          "valueUsd": null,
+          "sourceUrl": "https://www.cleanspark.com/blog/cleanspark-releases-january-2024-bitcoin-mining-update"
+        },
+        {
+          "date": 1698883200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2168,
+          "balance": 2311,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2023/CleanSpark-Releases-October-2023-Bitcoin-Mining-Update-2023-_50Bd5BLR9/default.aspx"
+        },
+        {
+          "date": 1663113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 143,
+          "balance": 143,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1663113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 0,
+          "balance": 143,
+          "valueUsd": null,
+          "sourceUrl": null
+        }
+      ]
+    },
+    "tesla": {
+      "capturedAt": "2026-12-05T19:33:14.802Z",
+      "name": "Tesla",
+      "symbol": "TSLA.US",
+      "website": "https://www.tesla.com/",
+      "twitter": "Tesla",
+      "mNav": 3231.31,
+      "treasuryPerShareUsd": 0.12623700386490438,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 11509,
+          "amountPerShare": 0.0000029116364261933433,
+          "shareOfSupplyPct": 0.055,
+          "entryValueUsd": 386000000,
+          "averageEntryUsd": 33538.96950212877
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1735603200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1789,
+          "balance": 11509,
+          "valueUsd": 48500000,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+        },
+        {
+          "date": 1656547200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -29160,
+          "balance": 9720,
+          "valueUsd": 1012500000,
+          "sourceUrl": "https://tesla-cdn.thron.com/static/EIUQEC_2022_Q2_Quarterly_Update_Deck_J8VLIK.pdf?xseo=&response-content-disposition=inline%3Bfilename%3D%22_022-Q2-Quarterly-Update-Deck.pdf%22"
+        },
+        {
+          "date": 1617148800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -4320,
+          "balance": 38880,
+          "valueUsd": 150000000,
+          "sourceUrl": "https://www.coindesk.com/business/2021/04/26/elon-musks-tesla-sold-bitcoin-in-q1-for-proceeds-of-272m/"
+        },
+        {
+          "date": 1612742400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 43200,
+          "balance": 43200,
+          "valueUsd": 1500000000,
+          "sourceUrl": "https://www.cnbc.com/2021/02/08/tesla-buys-1point5-billion-in-bitcoin.html"
+        }
+      ]
+    },
+    "forward-industries": {
+      "capturedAt": "2026-12-05T19:33:30.538Z",
+      "name": "Forward Industries",
+      "symbol": "FWDI.US",
+      "website": "https://forwardindustries.com/investors/press-releases/",
+      "twitter": "FWDind",
+      "mNav": 0.51,
+      "treasuryPerShareUsd": 6.403611088108341,
+      "holdings": [
+        {
+          "coinId": "solana",
+          "amount": 8727694,
+          "amountPerShare": 0.11440154672958448,
+          "shareOfSupplyPct": 1.472,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1794268800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 226396,
+          "balance": 8727694,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/10/3400206/0/en/forward-industries-grows-sol-holdings-to-approximately-8-7-million-sol-increasing-sol-per-share-to-0-0824.html"
+        },
+        {
+          "date": 1790812800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 337298,
+          "balance": 8501298,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/10/01/3373414/0/en/forward-industries-grows-sol-holdings-by-949k-to-8-5-million-sol-in-fiscal-fourth-quarter-increasing-sol-per-share-to-0-0806.html"
+        },
+        {
+          "date": 1789948800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 356978,
+          "balance": 8164000,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/09/21/3365847/0/en/forward-industries-sol-holdings-rise-to-approximately-8-16-million-sol.html"
+        },
+        {
+          "date": 1785715200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 254324,
+          "balance": 7807022,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/08/12/3344072/0/en/forward-industries-reports-fiscal-third-quarter-2026-financial-and-operating-results.html"
+        },
+        {
+          "date": 1782777600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 508618,
+          "balance": 7552698,
+          "valueUsd": 39500000,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/07/01/3320680/0/en/forward-industries-expands-solana-treasury-by-over-500k-sol-in-fiscal-q3-2026-now-holds-over-7-5m-sol.html"
+        },
+        {
+          "date": 1773705600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 51035,
+          "balance": 7013536,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/38264/000168316826001997/forward_ex9901.htm"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 51933,
+          "balance": 6962501,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/38264/000168316826001997/forward_ex9901.htm"
+        },
+        {
+          "date": 1763251200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 38969,
+          "balance": 6910568,
+          "valueUsd": null,
+          "sourceUrl": "https://www.businesswire.com/news/home/20251117292229/en/Forward-Industries-Total-Holdings-Rise-to-6.9-Million-SOL-as-of-November-15-2025"
+        },
+        {
+          "date": 1760486400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 49599.06,
+          "balance": 6871599.06,
+          "valueUsd": 3448143.2,
+          "sourceUrl": "https://otp.tools.investis.com/clients/us/forward_industries1/usn/usnews-story.aspx?cid=565&newsid=102731"
+        },
+        {
+          "date": 1757894400000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 6822000,
+          "balance": 6822000,
+          "valueUsd": 1582704000,
+          "sourceUrl": "https://www.businesswire.com/news/home/20250914533324/en/Forward-Industries-Now-Holds-More-Than-6.8-Million-SOL-Tokens-as-It-Commences-Solana-Treasury-Strategy"
         }
       ]
     }

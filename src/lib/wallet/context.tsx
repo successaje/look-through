@@ -1,0 +1,101 @@
+"use client";
+
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { connect as stdConnect, disconnect as stdDisconnect, onAccountChange, signTransaction, watchWallets, type StandardAccount, type StandardWallet } from "./standard";
+
+interface WalletState {
+  wallets: StandardWallet[];
+  wallet: StandardWallet | null;
+  address: string | null;
+  connecting: boolean;
+  error: string | null;
+  connect: (wallet: StandardWallet) => Promise<void>;
+  disconnect: () => Promise<void>;
+  sign: (transaction: Uint8Array) => Promise<Uint8Array>;
+}
+
+const Ctx = createContext<WalletState | null>(null);
+const LAST = "lt.wallet";
+
+export function WalletProvider({ children }: { children: React.ReactNode }) {
+  const [wallets, setWallets] = useState<StandardWallet[]>([]);
+  const [wallet, setWallet] = useState<StandardWallet | null>(null);
+  const [account, setAccount] = useState<StandardAccount | null>(null);
+  const [connecting, setConnecting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const triedSilent = useRef(false);
+
+  useEffect(() => watchWallets(setWallets), []);
+
+  // Reconnect quietly to the wallet used last time, if it still trusts this site.
+  useEffect(() => {
+    if (triedSilent.current || wallet || wallets.length === 0) return;
+    let last: string | null = null;
+    try {
+      last = localStorage.getItem(LAST);
+    } catch {}
+    const w = wallets.find((x) => x.name === last);
+    if (!w) return;
+    triedSilent.current = true;
+    stdConnect(w, true)
+      .then((a) => {
+        if (a) {
+          setWallet(w);
+          setAccount(a);
+        }
+      })
+      .catch(() => {});
+  }, [wallets, wallet]);
+
+  useEffect(() => {
+    if (!wallet) return;
+    return onAccountChange(wallet, (a) => setAccount(a));
+  }, [wallet]);
+
+  const connect = useCallback(async (w: StandardWallet) => {
+    setConnecting(true);
+    setError(null);
+    try {
+      const a = await stdConnect(w);
+      if (!a) throw new Error("The wallet did not share an account.");
+      setWallet(w);
+      setAccount(a);
+      try {
+        localStorage.setItem(LAST, w.name);
+      } catch {}
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Could not connect.");
+    } finally {
+      setConnecting(false);
+    }
+  }, []);
+
+  const disconnect = useCallback(async () => {
+    if (wallet) await stdDisconnect(wallet);
+    setWallet(null);
+    setAccount(null);
+    try {
+      localStorage.removeItem(LAST);
+    } catch {}
+  }, [wallet]);
+
+  const sign = useCallback(
+    async (tx: Uint8Array) => {
+      if (!wallet || !account) throw new Error("Connect a wallet first.");
+      return signTransaction(wallet, account, tx);
+    },
+    [wallet, account],
+  );
+
+  const value = useMemo<WalletState>(
+    () => ({ wallets, wallet, address: account?.address ?? null, connecting, error, connect, disconnect, sign }),
+    [wallets, wallet, account, connecting, error, connect, disconnect, sign],
+  );
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
+
+export function useWallet(): WalletState {
+  const v = useContext(Ctx);
+  if (!v) throw new Error("useWallet must be used inside WalletProvider");
+  return v;
+}
