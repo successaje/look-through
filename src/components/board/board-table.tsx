@@ -13,6 +13,8 @@ import { DollarMeter } from "@/components/lens/dollar-meter";
 import { IssuerBadge, Monogram, Pill, ReserveChip } from "@/components/ui/bits";
 import { Num } from "@/components/ui/num";
 import { Sparkline } from "@/components/ui/sparkline";
+import { Hint } from "@/components/ui/tooltip";
+import { GLOSSARY } from "@/lib/glossary";
 
 type SortKey = "treasury" | "multiple" | "liquidity" | "price" | "vsShare";
 
@@ -52,19 +54,19 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
     return limit ? all.slice(0, limit) : all;
   }, [rows, sort, lens, limit]);
 
-  const head = (key: SortKey, label: string, className?: string, title?: string) => {
+  const head = (key: SortKey, label: string, className?: string, hint?: React.ReactNode) => {
     const active = sort.key === key;
     return (
       <th scope="col" className={cn("px-3 py-3 font-normal", className)} aria-sort={active ? (sort.dir === 1 ? "ascending" : "descending") : "none"}>
         <button
           type="button"
-          title={title}
           onClick={() => setSort((s) => ({ key, dir: s.key === key ? (s.dir === 1 ? -1 : 1) : key === "multiple" ? 1 : -1 }))}
           className={cn("inline-flex items-center gap-1 transition-colors hover:text-fg", active && "text-fg")}
         >
           {label}
           {active && (sort.dir === 1 ? <ArrowUp className="size-3" /> : <ArrowDown className="size-3" />)}
         </button>
+        {hint && <Hint className="ml-1.5 translate-y-0.5">{hint}</Hint>}
       </th>
     );
   };
@@ -77,15 +79,16 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
           <thead>
             <tr className="eyebrow border-b border-line text-left">
               <th scope="col" className="py-3 pl-4 pr-3 font-normal">Company</th>
-              {head("treasury", "Crypto held", "text-right")}
+              {head("treasury", "Crypto held", "text-right", GLOSSARY.cryptoHeld)}
               <th scope="col" className="px-2.5 py-3 font-normal">Token</th>
               {head("price", "Token price", "text-right")}
-              <th scope="col" className="px-2.5 py-3 text-right font-normal" title="Value of crypto behind one share, under the selected lens">
+              <th scope="col" className="px-2.5 py-3 text-right font-normal">
                 Backing
+                <Hint className="ml-1.5 translate-y-0.5">{GLOSSARY.backing}</Hint>
               </th>
-              {head("multiple", "You pay per $1.00", "w-[186px]", "Token price divided by backing per share. Below $1.00 is a discount.")}
-              {head("vsShare", "vs share", "text-right", "Token price against the last price of the listed share")}
-              {head("liquidity", "Liquidity", "text-right", "On-chain liquidity across Solana pools")}
+              {head("multiple", "You pay per $1.00", "w-[196px]", GLOSSARY.youPay)}
+              {head("vsShare", "vs share", "text-right", GLOSSARY.vsShare)}
+              {head("liquidity", "Liquidity", "text-right", GLOSSARY.liquidity)}
               <th scope="col" className="py-3 pl-3 pr-4 text-right font-normal">7 days</th>
             </tr>
           </thead>

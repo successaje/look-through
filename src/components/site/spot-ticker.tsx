@@ -3,6 +3,7 @@
 import { useBoard } from "@/lib/hooks";
 import { pctPoints, usd } from "@/lib/format";
 import { cn } from "@/lib/cn";
+import { Tooltip } from "@/components/ui/tooltip";
 
 const ORDER: [string, string][] = [
   ["solana", "SOL"],
@@ -41,12 +42,11 @@ export function MarketClockPill({ className }: { className?: string }) {
   if (!data) return <span className={cn("skeleton inline-block h-6 w-40 rounded-full", className)} />;
   const { open, label } = data.clock;
   return (
-    <span
-      className={cn("inline-flex items-center gap-2 rounded-full border border-line px-2.5 py-1 text-[11px] text-muted", className)}
-      title={open ? "Listed shares are trading. Token and share prices can be compared directly." : "Listed shares are not trading. Share prices are the last close; tokens keep trading."}
-    >
-      <span className={cn("size-1.5 rounded-full", open ? "animate-pulse-dot bg-discount text-discount" : "bg-caution")} />
-      {label}
-    </span>
+    <Tooltip content={open ? "Listed shares are trading now, so token and share prices can be compared directly." : "Listed shares are not trading. Share prices shown are the last close; the tokens keep trading around the clock."}>
+      <span className={cn("inline-flex items-center gap-2 rounded-full border border-line px-2.5 py-1 text-[11px] text-muted", className)}>
+        <span className={cn("size-1.5 rounded-full", open ? "animate-pulse-dot bg-discount text-discount" : "bg-caution")} />
+        {label}
+      </span>
+    </Tooltip>
   );
 }

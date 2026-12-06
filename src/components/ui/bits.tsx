@@ -1,5 +1,6 @@
 import { cn } from "@/lib/cn";
 import type { IssuerId } from "@/lib/types";
+import { Tooltip } from "./tooltip";
 
 export const ISSUER: Record<IssuerId, { label: string; short: string; kind: string }> = {
   xstocks: { label: "xStocks", short: "xStocks", kind: "Tracker token backed 1:1 by shares held in custody. No shareholder rights." },
@@ -27,9 +28,15 @@ export function Monogram({ ticker, className }: { ticker: string; className?: st
 
 export function IssuerBadge({ issuer, className }: { issuer: IssuerId; className?: string }) {
   return (
-    <span title={ISSUER[issuer].kind} className={cn("inline-flex items-center rounded-full border border-line px-2 py-0.5 text-[10.5px] leading-none text-muted", className)}>
-      {ISSUER[issuer].short}
-    </span>
+    <Tooltip
+      content={
+        <>
+          <strong className="text-fg">{ISSUER[issuer].label}.</strong> {ISSUER[issuer].kind}
+        </>
+      }
+    >
+      <span className={cn("inline-flex items-center rounded-full border border-line px-2 py-0.5 text-[10.5px] leading-none text-muted", className)}>{ISSUER[issuer].short}</span>
+    </Tooltip>
   );
 }
 
@@ -55,11 +62,8 @@ export function Pill({ tone = "neutral", children, className, title }: { tone?: 
     caution: "border-transparent bg-caution-soft text-caution",
     lens: "border-transparent bg-lens-soft text-lens",
   } as const;
-  return (
-    <span title={title} className={cn("inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] leading-5", tones[tone], className)}>
-      {children}
-    </span>
-  );
+  const pill = <span className={cn("inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] leading-5", tones[tone], className)}>{children}</span>;
+  return title ? <Tooltip content={title}>{pill}</Tooltip> : pill;
 }
 
 export function SourceLink({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) {
