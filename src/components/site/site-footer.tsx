@@ -6,6 +6,7 @@ const COLUMNS = [
     title: "Product",
     links: [
       { href: "/board", label: "Board" },
+      { href: "/compare", label: "Compare" },
       { href: "/exit", label: "Exit check" },
       { href: "/methodology", label: "Methodology" },
     ],

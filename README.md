@@ -28,6 +28,7 @@ The headline figure everywhere is **what you pay per $1.00 of backing**. Each co
 
 - **Board.** Every treasury company with a tokenized share on Solana: crypto held, token price, backing per share, look-through multiple, gap to the listed share, on-chain liquidity. Sort, filter by reserve asset, switch lens.
 - **Company page.** The bridge from crypto held to what is left per share, the three lenses side by side, 180 days of history, every disclosed purchase with its source, and a risk column built from that company's own numbers.
+- **Compare.** Any two companies side by side on the same lens, with a shared dollar scale, live exit quotes for each, and a shareable link for the pair.
 - **Exit check.** A real routed Jupiter quote for selling 25%, 50% and all of a position, restated as a look-through multiple at the price you would actually get. Connect a wallet to check what you already hold.
 - **Trade.** Buy or sell through Jupiter from your own wallet. Orders are built unsigned on the server and signed only in the wallet.
 - **Methodology.** Every formula, source, date and limitation.

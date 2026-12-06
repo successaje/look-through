@@ -14,6 +14,7 @@ import { CommandPalette } from "./command-palette";
 
 const NAV = [
   { href: "/board", label: "Board" },
+  { href: "/compare", label: "Compare" },
   { href: "/exit", label: "Exit check" },
   { href: "/methodology", label: "Methodology" },
 ];
@@ -48,7 +49,7 @@ export function SiteHeader() {
               <Link
                 key={n.href}
                 href={n.href}
-                className={cn("relative rounded-full px-3 py-1.5 text-sm transition-colors", active ? "text-fg" : "text-muted hover:text-fg")}
+                className={cn("relative whitespace-nowrap rounded-full px-3 py-1.5 text-sm transition-colors", active ? "text-fg" : "text-muted hover:text-fg")}
               >
                 {active && <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-fg/[0.07]" transition={{ type: "spring", stiffness: 500, damping: 38 }} />}
                 <span className="relative">{n.label}</span>

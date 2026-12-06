@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, ArrowUpRight, Check, Copy } from "lucide-react";
+import { ArrowLeft, ArrowLeftRight, ArrowUpRight, Check, Copy } from "lucide-react";
 import { useCompany, pickLens } from "@/lib/hooks";
 import { LENS_COPY, useLens } from "@/lib/lens-context";
 import { impliedAssetPrice } from "@/lib/lookthrough";
@@ -91,7 +91,13 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
             </p>
           </div>
         </div>
-        <MarketClockPill />
+        <div className="flex flex-wrap items-center gap-2.5">
+          <Link href={`/compare?a=${row.ticker.toLowerCase()}`} className="inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1 text-[12px] text-muted transition-colors hover:border-line-strong hover:text-fg">
+            <ArrowLeftRight className="size-3.5" />
+            Compare
+          </Link>
+          <MarketClockPill />
+        </div>
       </header>
 
       {/* The answer */}

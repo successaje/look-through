@@ -5,7 +5,7 @@ import { useTheme } from "next-themes";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "motion/react";
-import { BookOpen, CornerDownLeft, Glasses, LayoutList, LogOut, Moon, Search, Sun } from "lucide-react";
+import { ArrowLeftRight, BookOpen, CornerDownLeft, Glasses, LayoutList, LogOut, Moon, Search, Sun } from "lucide-react";
 import universe from "@/data/universe.json";
 import { LENS_COPY, useLens, type LensChoice } from "@/lib/lens-context";
 import { useBoard, useMounted } from "@/lib/hooks";
@@ -53,7 +53,7 @@ export function CommandPalette() {
         className="hidden h-9 items-center gap-2 rounded-full border border-line pl-3 pr-2 text-[13px] text-faint transition-colors hover:border-line-strong hover:text-muted sm:inline-flex"
       >
         <Search className="size-3.5" />
-        <span className="hidden lg:inline">Search</span>
+        <span className="hidden 2xl:inline">Search</span>
         <kbd className="num rounded-md border border-line px-1.5 py-0.5 text-[10px] leading-none">⌘K</kbd>
       </button>
       <button type="button" onClick={() => setOpen(true)} aria-label="Search" className="grid size-9 place-items-center rounded-full border border-line text-muted sm:hidden">
@@ -102,6 +102,7 @@ function Palette({ onClose }: { onClose: () => void }) {
     });
     const pages: Item[] = [
       { id: "p:board", group: "Pages", label: "Board", hint: "Every treasury share on Solana", keywords: "board table list all companies", icon: <LayoutList className="size-4" />, run: () => go("/board") },
+      { id: "p:compare", group: "Pages", label: "Compare", hint: "Two companies side by side", keywords: "compare versus vs side by side head to head", icon: <ArrowLeftRight className="size-4" />, run: () => go("/compare") },
       { id: "p:exit", group: "Pages", label: "Exit check", hint: "What a position would really sell for", keywords: "exit check sell liquidity wallet quote", icon: <LogOut className="size-4" />, run: () => go("/exit") },
       { id: "p:method", group: "Pages", label: "Methodology", hint: "Formulas, sources and limits", keywords: "methodology how calculated docs sources risks", icon: <BookOpen className="size-4" />, run: () => go("/methodology") },
     ];
