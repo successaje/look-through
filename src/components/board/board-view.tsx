@@ -1,13 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Search } from "lucide-react";
+import { ChartScatter, Rows3, Search } from "lucide-react";
 import { useBoard, useNow } from "@/lib/hooks";
 import { timeAgo, usdCompact } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import { LensSwitch } from "@/components/lens/lens-switch";
 import { MarketClockPill } from "@/components/site/spot-ticker";
 import { BoardSkeleton, BoardTable } from "./board-table";
+import { BoardMap } from "./board-map";
 import { DataNotice } from "@/components/ui/data-notice";
 
 const RESERVES = [
@@ -23,6 +24,7 @@ export function BoardView() {
   const [reserve, setReserve] = useState<(typeof RESERVES)[number]["id"]>("all");
   const [pureOnly, setPureOnly] = useState(false);
   const [q, setQ] = useState("");
+  const [view, setView] = useState<"table" | "map">("table");
 
   const rows = useMemo(() => {
     if (!data) return [];
@@ -69,6 +71,25 @@ export function BoardView() {
       <div className="mt-9 flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
         <LensSwitch showBlurb />
         <div className="flex flex-wrap items-center gap-2.5">
+          <div role="tablist" aria-label="View" className="inline-flex rounded-full border border-line p-1">
+            {(
+              [
+                ["table", "Table", Rows3],
+                ["map", "Map", ChartScatter],
+              ] as const
+            ).map(([id, label, Icon]) => (
+              <button
+                key={id}
+                role="tab"
+                aria-selected={view === id}
+                onClick={() => setView(id)}
+                className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] transition-colors", view === id ? "bg-fg text-bg" : "text-muted hover:text-fg")}
+              >
+                <Icon className="size-3.5" />
+                {label}
+              </button>
+            ))}
+          </div>
           <div role="tablist" aria-label="Reserve asset" className="inline-flex rounded-full border border-line p-1">
             {RESERVES.map((r) => (
               <button
@@ -106,6 +127,10 @@ export function BoardView() {
           <BoardSkeleton rows={10} />
         ) : rows.length === 0 ? (
           <DataNotice title="Nothing matches those filters" body="Clear the search or switch the reserve asset back to All." />
+        ) : view === "map" ? (
+          <div className="card p-4 sm:p-6">
+            <BoardMap rows={rows} />
+          </div>
         ) : (
           <BoardTable board={data} rows={rows} />
         )}
