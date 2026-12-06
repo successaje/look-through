@@ -208,7 +208,7 @@ function Palette({ onClose }: { onClose: () => void }) {
               setCursor(0);
             }}
             placeholder="Search a company, ticker or token…"
-            className="h-[52px] w-full bg-transparent text-[15px] text-fg outline-none placeholder:text-faint"
+            className="h-[52px] w-full bg-transparent text-[15px] text-fg !outline-none placeholder:text-faint"
             role="combobox"
             aria-expanded="true"
             aria-controls="palette-list"

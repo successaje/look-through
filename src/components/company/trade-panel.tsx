@@ -98,7 +98,7 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
               setRaw(e.target.value.replace(/[^0-9.]/g, ""));
               setPhase({ s: "idle" });
             }}
-            className="num h-12 w-full bg-transparent text-xl text-fg outline-none"
+            className="num h-12 w-full bg-transparent text-xl text-fg !outline-none"
             aria-label={side === "buy" ? "Amount in USDC" : `Amount in ${token.symbol}`}
           />
           <span className="num text-sm text-muted">{side === "buy" ? "USDC" : token.symbol}</span>

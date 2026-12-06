@@ -114,7 +114,7 @@ export function BoardView() {
               value={q}
               onChange={(e) => setQ(e.target.value)}
               placeholder="Search"
-              className="h-[34px] w-40 rounded-full border border-line bg-transparent pl-8 pr-3 text-[13px] text-fg placeholder:text-faint focus:border-line-strong"
+              className="h-[34px] w-40 rounded-full border border-line bg-transparent pl-8 pr-3 text-[13px] text-fg placeholder:text-faint !outline-none focus:border-lens"
             />
           </label>
         </div>

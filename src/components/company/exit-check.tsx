@@ -33,7 +33,7 @@ export function ExitCheck({ row, token, view, initialTokens }: { row: CompanyRow
               inputMode="decimal"
               value={Number.isFinite(usdSize) ? usdSize : ""}
               onChange={(e) => setUsdSize(Math.max(0, Number(e.target.value.replace(/[^0-9.]/g, "")) || 0))}
-              className="num h-11 w-36 bg-transparent px-2 text-lg text-fg outline-none"
+              className="num h-11 w-36 bg-transparent px-2 text-lg text-fg !outline-none"
               aria-label="Position size in US dollars"
             />
             <span className="num text-xs text-faint">≈ {amount(tokens, tokens < 100 ? 2 : 0)} {token.symbol}</span>
