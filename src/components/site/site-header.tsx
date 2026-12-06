@@ -57,7 +57,7 @@ export function SiteHeader() {
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-3">
+        <div className="ml-auto flex items-center gap-2 sm:gap-3">
           <SpotTicker className="hidden xl:flex" />
           <span className="hidden h-5 w-px bg-line xl:block" />
           <CommandPalette />

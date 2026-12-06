@@ -40,9 +40,10 @@ export function WalletButton({ className }: { className?: string }) {
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-haspopup="menu"
+        aria-label={address ? "Wallet menu" : "Connect a wallet"}
         aria-expanded={open}
         className={cn(
-          "inline-flex h-9 items-center gap-2 rounded-full px-3.5 text-sm font-medium transition-colors",
+          "inline-flex h-9 items-center gap-2 rounded-full px-2.5 text-sm font-medium transition-colors sm:px-3.5",
           address ? "border border-line text-fg hover:border-line-strong" : "bg-fg text-bg hover:opacity-90",
         )}
       >
@@ -55,7 +56,7 @@ export function WalletButton({ className }: { className?: string }) {
         ) : (
           <>
             <Wallet className="size-4" />
-            <span>{connecting ? "Connecting…" : "Connect"}</span>
+            <span className="hidden sm:inline">{connecting ? "Connecting…" : "Connect"}</span>
           </>
         )}
       </button>
