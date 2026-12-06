@@ -10,6 +10,7 @@ import { Logo } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
 import { SpotTicker } from "./spot-ticker";
 import { WalletButton } from "@/components/wallet/wallet-button";
+import { CommandPalette } from "./command-palette";
 
 const NAV = [
   { href: "/board", label: "Board" },
@@ -59,6 +60,7 @@ export function SiteHeader() {
         <div className="ml-auto flex items-center gap-3">
           <SpotTicker className="hidden xl:flex" />
           <span className="hidden h-5 w-px bg-line xl:block" />
+          <CommandPalette />
           <ThemeToggle />
           <WalletButton />
           <button

@@ -36,7 +36,7 @@ export function Tooltip({ content, children, className, width = 260 }: { content
     <>
       <span
         ref={ref}
-        className={cn("inline-flex cursor-help items-center", className)}
+        className={cn("relative z-[1] inline-flex cursor-help items-center", className)}
         onPointerEnter={open}
         onPointerLeave={close}
         onFocus={open}
