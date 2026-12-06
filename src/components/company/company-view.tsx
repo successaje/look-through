@@ -21,6 +21,7 @@ import { ExitCheck } from "./exit-check";
 import { HistoryChart } from "./history-chart";
 import { LensLadder } from "./lens-ladder";
 import { TradePanel } from "./trade-panel";
+import { SectionNav, type SectionLink } from "./section-nav";
 
 export function CompanyView({ id, fallbackName, ticker }: { id: string; fallbackName: string; ticker: string }) {
   const { data, error, isLoading } = useCompany(id);
@@ -56,6 +57,15 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
   const implied = single ? impliedAssetPrice(view?.multiple ?? null, lead.spotUsd) : null;
   const empty = !!view && view.backingPerShare <= 0;
   const discount = view?.multiple != null && view.multiple < 1;
+  const sections: SectionLink[] = [
+    { id: "bridge", label: "Bridge" },
+    { id: "lenses", label: "Lenses" },
+    ...(hasMarket ? [{ id: "exit", label: "Exit check" }] : []),
+    ...(detail.history ? [{ id: "history", label: "Over time" }] : []),
+    { id: "risks", label: "Risks" },
+    ...(detail.transactions.length > 0 ? [{ id: "purchases", label: "Purchases" }] : []),
+    { id: "markets", label: "Markets" },
+  ];
 
   return (
     <>
@@ -132,7 +142,7 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
           <div className="card p-6">
             <p className="eyebrow">{hasMarket ? "Token price on Solana" : "Listed share, last price"}</p>
             <p className="mt-3 text-[2.2rem] leading-none text-fg">
-              <Num value={price} format={(v) => usd(v, { precise: true })} />
+              <Num value={price} format={(v) => usd(v, { precise: true })} flash />
             </p>
             {hasMarket && token!.change24h != null && <p className={cn("num mt-2 text-sm", token!.change24h >= 0 ? "text-discount" : "text-premium")}>{pct(token!.change24h / 100)} today</p>}
             {hasMarket && token!.vsShare != null && row.share.price && (
@@ -186,41 +196,43 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
         </div>
       )}
 
-      <div className="mt-14 grid gap-x-12 gap-y-14 lg:grid-cols-[1fr_360px]">
+      <SectionNav sections={sections} />
+
+      <div className="mt-12 grid gap-x-12 gap-y-14 lg:grid-cols-[1fr_360px]">
         <div className="min-w-0 space-y-16">
-          <Block eyebrow="The bridge" title="From the crypto to your share">
+          <Block id="bridge" eyebrow="The bridge" title="From the crypto to your share">
             <Bridge row={row} price={price} />
           </Block>
 
-          <Block eyebrow="Three lenses" title="How much each assumption costs" aside="Select a row to use that lens everywhere.">
+          <Block id="lenses" eyebrow="Three lenses" title="How much each assumption costs" aside="Select a row to use that lens everywhere.">
             <LensLadder row={row} lenses={lenses} />
             {row.capital ? <CapitalSource row={row} /> : null}
           </Block>
 
           {hasMarket && (
-            <Block eyebrow="Exit check" title="What you could actually sell for">
+            <Block id="exit" eyebrow="Exit check" title="What you could actually sell for">
               <ExitCheck row={row} token={token!} view={view} />
             </Block>
           )}
 
           {detail.history && (
-            <Block eyebrow="Over time" title="How the multiple has moved" aside="Basic lens, 180 days">
+            <Block id="history" eyebrow="Over time" title="How the multiple has moved" aside="Basic lens, 180 days">
               <HistoryChart points={detail.history} symbol={token?.symbol ?? row.ticker} />
               {detail.historyNote && <p className="mt-3 text-xs leading-relaxed text-faint">{detail.historyNote}</p>}
             </Block>
           )}
 
-          <Block eyebrow="The risk column" title="Why this number might deserve to be what it is">
+          <Block id="risks" eyebrow="The risk column" title="Why this number might deserve to be what it is">
             <Risks row={row} token={token} />
           </Block>
 
           {detail.transactions.length > 0 && (
-            <Block eyebrow="Disclosed purchases" title={`Every change to the ${lead.symbol} balance`}>
+            <Block id="purchases" eyebrow="Disclosed purchases" title={`Every change to the ${lead.symbol} balance`}>
               <Purchases detail={detail} />
             </Block>
           )}
 
-          <Block eyebrow="Markets" title="Where this share trades on Solana">
+          <Block id="markets" eyebrow="Markets" title="Where this share trades on Solana">
             <Venues detail={detail} />
           </Block>
         </div>
@@ -246,10 +258,10 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
   );
 }
 
-function Block({ eyebrow, title, aside, children }: { eyebrow: string; title: string; aside?: string; children: React.ReactNode }) {
+function Block({ id, eyebrow, title, aside, children }: { id: string; eyebrow: string; title: string; aside?: string; children: React.ReactNode }) {
   return (
     <Reveal>
-      <section>
+      <section id={id} className="scroll-mt-32">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-2">
           <div>
             <p className="eyebrow">{eyebrow}</p>

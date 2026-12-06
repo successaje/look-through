@@ -193,3 +193,16 @@ input:focus-visible,
 .theme-transition, .theme-transition * {
   transition: background-color 0.35s var(--ease-out-quint), border-color 0.35s var(--ease-out-quint), color 0.2s linear !important;
 }
+
+/* Entrance for above-the-fold content. Pure CSS, so it still plays if scripts are slow or the tab was opened in the background. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+.rise {
+  animation: rise 0.9s var(--ease-out-quint) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

@@ -160,7 +160,7 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
         )}
       </td>
       <td className="px-2.5 py-3 text-right">
-        <Num value={t?.price} format={(v) => usd(v, { precise: true })} className="text-fg" />
+        <Num value={t?.price} format={(v) => usd(v, { precise: true })} className="text-fg" flash />
         {t?.change24h != null && <div className={cn("num mt-0.5 text-xs", t.change24h >= 0 ? "text-discount" : "text-premium")}>{pct(t.change24h / 100)}</div>}
       </td>
       <td className="px-2.5 py-3 text-right">

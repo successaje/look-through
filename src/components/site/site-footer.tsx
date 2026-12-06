@@ -82,6 +82,10 @@ export function SiteFooter() {
           <p className="mt-4">© 2026 Look-Through. Built for Long Tail, the CoinGecko API hackathon on Solana.</p>
         </div>
       </div>
+      {/* Oversized wordmark, cropped by the bottom edge of the page. */}
+      <div className="pointer-events-none select-none overflow-hidden" aria-hidden>
+        <p className="display -mb-[0.22em] whitespace-nowrap text-center text-[clamp(5rem,19vw,17rem)] leading-none text-fg/[0.045]">Look-Through</p>
+      </div>
     </footer>
   );
 }
