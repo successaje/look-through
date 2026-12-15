@@ -8,7 +8,7 @@ import { shortAddress } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
 export function WalletButton({ className }: { className?: string }) {
-  const { wallets, wallet, address, connecting, error, connect, disconnect } = useWallet();
+  const { wallet, address, connecting, openPicker, disconnect } = useWallet();
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -38,8 +38,8 @@ export function WalletButton({ className }: { className?: string }) {
     <div ref={ref} className={cn("relative", className)}>
       <button
         type="button"
-        onClick={() => setOpen((o) => !o)}
-        aria-haspopup="menu"
+        onClick={() => (address ? setOpen((o) => !o) : openPicker())}
+        aria-haspopup={address ? "menu" : "dialog"}
         aria-label={address ? "Wallet menu" : "Connect a wallet"}
         aria-expanded={open}
         className={cn("btn", address ? "btn-secondary" : "btn-primary", "px-3 sm:px-4")}
@@ -59,7 +59,7 @@ export function WalletButton({ className }: { className?: string }) {
       </button>
 
       <AnimatePresence>
-        {open && (
+        {open && address && wallet && (
           <motion.div
             role="menu"
             initial={{ opacity: 0, y: -6, scale: 0.98 }}
@@ -68,8 +68,6 @@ export function WalletButton({ className }: { className?: string }) {
             transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
             className="absolute right-0 top-12 z-50 w-72 origin-top-right rounded-xl border border-line bg-raised p-2 shadow-pop"
           >
-            {address && wallet ? (
-              <>
                 <div className="px-3 pb-2 pt-2.5">
                   <p className="label">Connected with {wallet.name}</p>
                   <p className="num mt-1.5 break-all text-xs text-muted">{address}</p>
@@ -89,36 +87,6 @@ export function WalletButton({ className }: { className?: string }) {
                   <LogOut className="size-4 text-muted" />
                   Disconnect
                 </button>
-              </>
-            ) : (
-              <>
-                <p className="label px-3 pb-2 pt-2.5">Choose a Solana wallet</p>
-                {wallets.length === 0 && (
-                  <p className="px-3 pb-3 text-sm leading-relaxed text-muted">
-                    No Solana wallet found in this browser. Install Phantom, Solflare or Backpack, then reload. You can still explore everything without one.
-                  </p>
-                )}
-                {wallets.map((w) => (
-                  <button
-                    key={w.name}
-                    role="menuitem"
-                    onClick={async () => {
-                      await connect(w);
-                      setOpen(false);
-                    }}
-                    className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-fg hover:bg-sunken"
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={w.icon} alt="" className="size-6 rounded-md" />
-                    {w.name}
-                  </button>
-                ))}
-                {error && <p className="px-3 pb-2 pt-1 text-xs text-premium">{error}</p>}
-                <p className="border-t border-line px-3 pb-1.5 pt-2.5 text-xs leading-relaxed text-faint">
-                  Connecting only shares your public address. Nothing moves until you approve a transaction in your wallet.
-                </p>
-              </>
-            )}
           </motion.div>
         )}
       </AnimatePresence>

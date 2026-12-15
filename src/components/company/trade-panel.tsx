@@ -19,7 +19,7 @@ type Phase = { s: "idle" } | { s: "building" } | { s: "signing" } | { s: "sendin
  * it; only the user's signature makes it real. Look-Through never holds funds.
  */
 export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }) {
-  const { address, sign, wallets, connect, connecting } = useWallet();
+  const { address, sign, openPicker, connecting } = useWallet();
   const [side, setSide] = useState<Side>("buy");
   const [raw, setRaw] = useState("250");
   const [ack, setAck] = useState(false);
@@ -135,13 +135,9 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
 
       <div className="mt-4">
         {!address ? (
-          wallets.length > 0 ? (
-            <button type="button" disabled={connecting} onClick={() => connect(wallets[0])} className="btn btn-lg btn-primary w-full">
-              {connecting ? "Connecting…" : `Connect ${wallets[0].name}`}
-            </button>
-          ) : (
-            <p className="rounded-lg border border-dashed border-line-strong py-3 text-center text-sm text-muted">Install a Solana wallet to trade</p>
-          )
+          <button type="button" disabled={connecting} onClick={openPicker} className="btn btn-lg btn-primary w-full">
+            {connecting ? "Connecting…" : "Connect a wallet to trade"}
+          </button>
         ) : (
           <button
             type="button"

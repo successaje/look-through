@@ -68,10 +68,15 @@ export function watchWallets(onChange: (wallets: StandardWallet[]) => void): () 
   return () => window.removeEventListener("wallet-standard:register-wallet", onRegister);
 }
 
+const isSolanaAccount = (a: StandardAccount) => a.chains.some((c) => c.startsWith("solana:"));
+
 export async function connect(wallet: StandardWallet, silent = false): Promise<StandardAccount | null> {
   const feature = wallet.features["standard:connect"] as ConnectFeature;
-  const { accounts } = await feature.connect(silent ? { silent: true } : undefined);
-  return accounts.find((a) => a.chains.some((c) => c.startsWith("solana:"))) ?? accounts[0] ?? null;
+  const result = await feature.connect(silent ? { silent: true } : undefined);
+  // Some wallets answer with an empty list and expose the approved accounts on the wallet itself,
+  // and wallets that serve several chains can list a non-Solana account first.
+  const accounts = [...(result?.accounts ?? []), ...wallet.accounts];
+  return accounts.find(isSolanaAccount) ?? null;
 }
 
 export async function disconnect(wallet: StandardWallet): Promise<void> {
@@ -83,7 +88,7 @@ export function onAccountChange(wallet: StandardWallet, listener: (account: Stan
   const feature = wallet.features["standard:events"] as EventsFeature | undefined;
   if (!feature) return () => {};
   return feature.on("change", ({ accounts }) => {
-    if (accounts) listener(accounts[0] ?? null);
+    if (accounts) listener(accounts.find(isSolanaAccount) ?? null);
   });
 }
 
@@ -100,3 +105,20 @@ export const toBase64 = (bytes: Uint8Array): string => {
   for (let i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);
   return btoa(s);
 };
+
+/** Wallets worth offering even when they are not installed, most used first. */
+export const KNOWN_WALLETS: { name: string; color: string; install: string; deepLink?: (url: string, origin: string) => string }[] = [
+  { name: "Phantom", color: "#ab9ff2", install: "https://phantom.com/download", deepLink: (url, origin) => `https://phantom.app/ul/browse/${encodeURIComponent(url)}?ref=${encodeURIComponent(origin)}` },
+  { name: "Solflare", color: "#fc7227", install: "https://solflare.com/download", deepLink: (url, origin) => `https://solflare.com/ul/v1/browse/${encodeURIComponent(url)}?ref=${encodeURIComponent(origin)}` },
+  { name: "Backpack", color: "#e33e3f", install: "https://backpack.app/download" },
+];
+
+/** Turn whatever a wallet threw into one plain sentence. */
+export function connectError(e: unknown, walletName: string): string {
+  const raw = e instanceof Error ? e.message : typeof e === "object" && e && "message" in e ? String((e as { message: unknown }).message) : "";
+  const code = typeof e === "object" && e && "code" in e ? (e as { code: unknown }).code : null;
+  if (code === 4001 || /reject|denied|declin|cancel|closed/i.test(raw)) return `The request was declined in ${walletName}.`;
+  if (/locked|unlock/i.test(raw)) return `${walletName} is locked. Unlock it and try again.`;
+  if (/no (solana )?account/i.test(raw)) return raw;
+  return raw ? `${walletName} could not connect: ${raw}` : `${walletName} could not connect. Open the wallet, unlock it and try again.`;
+}

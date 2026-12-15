@@ -5,6 +5,7 @@ import { ThemeProvider } from "next-themes";
 import { useState } from "react";
 import { LensProvider } from "@/lib/lens-context";
 import { WalletProvider } from "@/lib/wallet/context";
+import { WalletModal } from "@/components/wallet/wallet-modal";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   const [client] = useState(
@@ -19,7 +20,10 @@ export function Providers({ children }: { children: React.ReactNode }) {
     <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false} disableTransitionOnChange={false}>
       <QueryClientProvider client={client}>
         <LensProvider>
-          <WalletProvider>{children}</WalletProvider>
+          <WalletProvider>
+            {children}
+            <WalletModal />
+          </WalletProvider>
         </LensProvider>
       </QueryClientProvider>
     </ThemeProvider>

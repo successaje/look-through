@@ -24,7 +24,7 @@ interface Holding {
 
 export function ExitView() {
   const { data: board, isLoading } = useBoard();
-  const { address, wallets, connect, connecting } = useWallet();
+  const { address, openPicker, connecting } = useWallet();
   const { lens } = useLens();
   const [selected, setSelected] = useState<string | null>(null);
 
@@ -76,14 +76,10 @@ export function ExitView() {
       <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
         <LensSwitch />
         {!address ? (
-          wallets.length > 0 ? (
-            <button type="button" disabled={connecting} onClick={() => connect(wallets[0])} className="btn btn-secondary">
-              <Wallet className="size-4" />
-              {connecting ? "Connecting…" : "Check my wallet"}
-            </button>
-          ) : (
-            <p className="text-xs text-faint">Install a Solana wallet to check your own holdings. Read-only; only your public address is used.</p>
-          )
+          <button type="button" disabled={connecting} onClick={openPicker} className="btn btn-secondary">
+            <Wallet className="size-4" />
+            {connecting ? "Connecting…" : "Check my wallet"}
+          </button>
         ) : balances.isLoading ? (
           <span className="skeleton h-5 w-48" />
         ) : balances.error ? (

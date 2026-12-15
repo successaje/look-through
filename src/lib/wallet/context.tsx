@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { connect as stdConnect, disconnect as stdDisconnect, onAccountChange, signTransaction, watchWallets, type StandardAccount, type StandardWallet } from "./standard";
+import { connectError, connect as stdConnect, disconnect as stdDisconnect, onAccountChange, signTransaction, watchWallets, type StandardAccount, type StandardWallet } from "./standard";
 
 interface WalletState {
   wallets: StandardWallet[];
@@ -9,7 +9,13 @@ interface WalletState {
   address: string | null;
   connecting: boolean;
   error: string | null;
-  connect: (wallet: StandardWallet) => Promise<void>;
+  /** Resolves true once an account is connected. */
+  connect: (wallet: StandardWallet) => Promise<boolean>;
+  clearError: () => void;
+  /** The wallet picker dialog. */
+  pickerOpen: boolean;
+  openPicker: () => void;
+  closePicker: () => void;
   disconnect: () => Promise<void>;
   sign: (transaction: Uint8Array) => Promise<Uint8Array>;
 }
@@ -24,6 +30,12 @@ export function WalletProvider({ children }: { children: React.ReactNode }) {
   const [connecting, setConnecting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const triedSilent = useRef(false);
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const openPicker = useCallback(() => {
+    setError(null);
+    setPickerOpen(true);
+  }, []);
+  const closePicker = useCallback(() => setPickerOpen(false), []);
 
   useEffect(() => watchWallets(setWallets), []);
 
@@ -57,18 +69,22 @@ export function WalletProvider({ children }: { children: React.ReactNode }) {
     setError(null);
     try {
       const a = await stdConnect(w);
-      if (!a) throw new Error("The wallet did not share an account.");
+      if (!a) throw new Error(`No Solana account was shared. In ${w.name}, add or enable a Solana account and try again.`);
       setWallet(w);
       setAccount(a);
       try {
         localStorage.setItem(LAST, w.name);
       } catch {}
+      return true;
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Could not connect.");
+      setError(connectError(e, w.name));
+      return false;
     } finally {
       setConnecting(false);
     }
   }, []);
+
+  const clearError = useCallback(() => setError(null), []);
 
   const disconnect = useCallback(async () => {
     if (wallet) await stdDisconnect(wallet);
@@ -88,8 +104,8 @@ export function WalletProvider({ children }: { children: React.ReactNode }) {
   );
 
   const value = useMemo<WalletState>(
-    () => ({ wallets, wallet, address: account?.address ?? null, connecting, error, connect, disconnect, sign }),
-    [wallets, wallet, account, connecting, error, connect, disconnect, sign],
+    () => ({ wallets, wallet, address: account?.address ?? null, connecting, error, connect, clearError, pickerOpen, openPicker, closePicker, disconnect, sign }),
+    [wallets, wallet, account, connecting, error, connect, clearError, pickerOpen, openPicker, closePicker, disconnect, sign],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
