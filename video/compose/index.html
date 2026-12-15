@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Look-Through demo film</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  body { font-family: "Geist", system-ui, sans-serif; -webkit-font-smoothing: antialiased; color: #fff; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; perspective: 2400px; }
+  #bg, #bg > div { position: absolute; inset: 0; }
+  #dots { background-image: radial-gradient(currentColor 1.4px, transparent 1.4px); background-size: 34px 34px; mask-image: radial-gradient(70% 70% at 50% 45%, #000 0%, transparent 80%); -webkit-mask-image: radial-gradient(70% 70% at 50% 45%, #000 0%, transparent 80%); }
+  .scene { position: absolute; inset: 0; display: none; }
+  .abs { position: absolute; will-change: transform, opacity; }
+  .center { left: 0; right: 0; text-align: center; }
+  .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+  .display { font-weight: 600; letter-spacing: -0.04em; line-height: 1.04; }
+  .kicker { font-size: 26px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+
+  /* Browser window */
+  .winwrap { position: absolute; inset: 0; z-index: 2; transform-style: preserve-3d; will-change: transform, opacity; display: none; }
+  .win { position: absolute; left: 0; top: 0; width: 1440px; transform-origin: 0 0; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 60px 120px -30px rgba(5, 10, 30, 0.55), 0 0 0 1px rgba(15, 23, 42, 0.14); will-change: transform; }
+  .bar { height: 44px; display: flex; align-items: center; gap: 9px; padding: 0 18px; background: #eceef2; border-bottom: 1px solid #d9dde4; }
+  .bar i { width: 13px; height: 13px; border-radius: 50%; display: block; }
+  .bar .url { margin: 0 auto; transform: translateX(-30px); height: 28px; min-width: 520px; padding: 0 16px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 8px; background: #fff; border: 1px solid #d9dde4; color: #475467; font-size: 14px; font-weight: 500; }
+  .vp { width: 1440px; height: 900px; overflow: hidden; background: #fff; }
+  .vp img { display: block; width: 1440px; height: 900px; }
+
+  /* Phone */
+  .phone { position: absolute; width: 418px; height: 872px; border-radius: 66px; background: #0b0d12; padding: 14px; box-shadow: 0 60px 120px -30px rgba(0, 0, 0, 0.7), 0 0 0 2px #2a2f3a, inset 0 0 0 2px #3a4150; will-change: transform, opacity; display: none; }
+  .phone .screen { width: 390px; height: 844px; border-radius: 52px; overflow: hidden; background: #fff; position: relative; }
+  .phone img { display: block; width: 390px; height: 844px; }
+  .phone .island { position: absolute; left: 50%; top: 12px; width: 118px; height: 34px; margin-left: -59px; border-radius: 20px; background: #000; }
+
+  /* Caption */
+  #caption { z-index: 5; position: absolute; left: 0; right: 0; bottom: 54px; display: flex; justify-content: center; will-change: transform, opacity; }
+  #caption span.pill { display: inline-block; padding: 20px 38px 22px; border-radius: 22px; background: rgba(9, 12, 20, 0.92); box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.09); font-size: 40px; font-weight: 600; letter-spacing: -0.02em; color: #fff; white-space: nowrap; }
+  #caption b { font-weight: 600; color: #7fb0ff; }
+  #caption em { font-style: normal; color: #4ade80; }
+  #caption u { text-decoration: none; color: #ff8a80; }
+
+  #mark { position: absolute; left: 56px; top: 40px; display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; }
+  #site { position: absolute; right: 56px; top: 44px; font-size: 22px; font-weight: 500; }
+
+  .chip { display: inline-flex; align-items: center; gap: 12px; height: 62px; padding: 0 26px 0 14px; border-radius: 999px; font-size: 26px; font-weight: 500; background: #fff; color: #0c111d; box-shadow: 0 10px 30px -10px rgba(16, 24, 40, 0.25), 0 0 0 1px rgba(16, 24, 40, 0.08); }
+  .chip img { width: 38px; height: 38px; border-radius: 50%; }
+  .tag { display: inline-flex; align-items: center; height: 58px; padding: 0 26px; border-radius: 16px; font-size: 28px; font-weight: 600; }
+
+  .card { position: absolute; width: 540px; height: 500px; padding: 44px; border-radius: 32px; background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); will-change: transform, opacity; }
+  .card img { width: 92px; height: 92px; border-radius: 24px; display: block; }
+  .card h3 { margin-top: 30px; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; }
+  .card li { list-style: none; margin-top: 15px; padding-left: 30px; position: relative; font-size: 25px; line-height: 1.3; color: #b9c2d3; }
+  .card li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 12px; height: 12px; border-radius: 50%; background: #6ea0ff; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"><div id="bgBase"></div><div id="bgA"></div><div id="bgB"></div><div id="dots"></div></div>
+
+  <!-- Opening: one number, three answers -->
+  <div class="scene" id="sOpen">
+    <div class="abs center kicker" id="oKick" style="top:150px;color:#7fb0ff">A crypto treasury stock on Solana</div>
+    <div class="abs center display num" id="oFig" style="top:230px;font-size:330px">$0.39</div>
+    <div class="abs" id="oMeter" style="left:460px;top:640px;width:1000px;height:22px;border-radius:11px;background:rgba(255,255,255,.1)">
+      <div id="oFill" style="height:100%;border-radius:11px;width:0"></div>
+      <div style="position:absolute;left:50%;top:-14px;width:3px;height:50px;margin-left:-1px;background:rgba(255,255,255,.7)"></div>
+      <div class="num" style="position:absolute;left:0;top:40px;font-size:24px;color:#8793a8">$0</div>
+      <div class="num" style="position:absolute;left:50%;top:40px;transform:translateX(-50%);font-size:24px;color:#c9d1de;white-space:nowrap">$1.00 · price equals backing</div>
+      <div class="num" style="position:absolute;right:0;top:40px;font-size:24px;color:#8793a8">$2.00</div>
+    </div>
+    <div class="abs center" id="oSub1" style="top:780px;font-size:52px;font-weight:500;letter-spacing:-0.02em;color:#dfe5ee">is what you pay for every <b style="color:#fff;font-weight:600">$1.00 of SOL</b> it holds.</div>
+    <div class="abs center" id="oSub2" style="top:780px;font-size:52px;font-weight:500;letter-spacing:-0.02em;color:#dfe5ee">A 61% discount. <b style="color:#4ade80;font-weight:600">Free money?</b></div>
+    <div class="abs center" id="oSub3" style="top:780px;font-size:52px;font-weight:500;letter-spacing:-0.02em;color:#dfe5ee">Count the <b style="color:#ffc46b;font-weight:600">shares still to come.</b></div>
+    <div class="abs center" id="oSub4" style="top:780px;font-size:52px;font-weight:500;letter-spacing:-0.02em;color:#dfe5ee">Pay back the <b style="color:#ff8a80;font-weight:600">lenders, who rank ahead of you.</b></div>
+    <div class="abs center" id="oSub5" style="top:780px;font-size:52px;font-weight:500;letter-spacing:-0.02em;color:#dfe5ee">Same share. Same day. <b style="color:#fff;font-weight:600">Twice the price.</b></div>
+    <div class="abs" id="oLens" style="left:0;right:0;top:920px;display:flex;justify-content:center;gap:18px">
+      <span class="tag" id="oT1">Basic</span><span class="tag" id="oT2">Fully diluted</span><span class="tag" id="oT3">After debt</span>
+    </div>
+    <div class="abs center display" id="oLine" style="top:380px;font-size:108px;padding:0 200px">A discount is only as real<br>as <span style="color:#7fb0ff">what you count.</span></div>
+  </div>
+
+  <!-- Title -->
+  <div class="scene" id="sTitle">
+    <div class="abs" id="tLogo" style="left:0;right:0;top:300px;display:flex;justify-content:center;align-items:center;gap:36px">
+      <svg id="tMark" viewBox="0 0 24 24" width="150" height="150" fill="none"><rect width="24" height="24" rx="6" fill="#0c111d"/><circle id="tRing" cx="12" cy="12" r="6.25" stroke="#fff" stroke-width="1.6" stroke-dasharray="39.3" stroke-dashoffset="39.3" transform="rotate(-90 12 12)"/><circle id="tDot" cx="13.3" cy="10.7" r="2.6" fill="#1f5eff"/></svg>
+      <span id="tWord" class="display" style="font-size:150px;color:#0c111d">Look-Through</span>
+    </div>
+    <div class="abs center" id="tTag" style="top:520px;font-size:58px;font-weight:500;letter-spacing:-0.025em;color:#344054">What a crypto treasury share is <span style="color:#1f5eff;font-weight:600">really worth.</span></div>
+    <div class="abs" id="tChips" style="left:0;right:0;top:680px;display:flex;justify-content:center;gap:22px">
+      <span class="chip" id="tC1"><img src="../assets/solana.png" alt="">Live on Solana</span>
+      <span class="chip" id="tC2"><img src="../assets/coingecko-mark.png" alt="">Data by CoinGecko API</span>
+      <span class="chip" id="tC3"><img src="../assets/jupiter.png" alt="">Quotes by Jupiter</span>
+    </div>
+  </div>
+
+  <!-- Product footage -->
+  <div class="winwrap" id="wrapA"><div class="win" id="winA"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><div class="url"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#98a2b3" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span id="urlA"></span></div></div><div class="vp"><img id="imgA" alt=""></div></div></div>
+  <div class="winwrap" id="wrapB"><div class="win" id="winB"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><div class="url"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#98a2b3" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span id="urlB"></span></div></div><div class="vp"><img id="imgB" alt=""></div></div></div>
+
+  <!-- Phones -->
+  <div class="scene" id="sPhone">
+    <div class="abs kicker" id="pKick" style="left:150px;top:300px;color:#9ad7c3">On mobile</div>
+    <div class="abs display" id="pHead" style="left:150px;top:360px;font-size:92px;width:860px">The same answer, in your pocket.</div>
+    <div class="abs" id="pBody" style="left:150px;top:600px;width:760px;font-size:38px;line-height:1.4;font-weight:500;color:#c8d2e2">Every page is built for a phone screen, and opens inside your Solana wallet's browser.</div>
+  </div>
+  <div class="phone" id="phA"><div class="screen"><img id="imgPA" alt=""><div class="island"></div></div></div>
+  <div class="phone" id="phB"><div class="screen"><img id="imgPB" alt=""><div class="island"></div></div></div>
+
+  <!-- Built with -->
+  <div class="scene" id="sBuilt">
+    <div class="abs center kicker" id="bKick" style="top:120px;color:#7fb0ff">Built with</div>
+    <div class="abs center display" id="bHead" style="top:176px;font-size:84px">Real data. Real markets. Real quotes.</div>
+    <div class="card" id="bC1" style="left:110px;top:400px"><img src="../assets/coingecko-mark.png" alt=""><h3>CoinGecko API</h3><ul><li>Treasury holdings and every disclosed purchase</li><li>Token prices, volume and 180-day history</li><li>On-chain pools and liquidity</li></ul></div>
+    <div class="card" id="bC2" style="left:690px;top:400px"><img src="../assets/solana.png" alt="" style="background:#fff"><h3>Solana</h3><ul><li>Tokenized shares, trading around the clock</li><li>Phantom, Solflare, Backpack and more</li><li>Balances read from your own wallet</li></ul></div>
+    <div class="card" id="bC3" style="left:1270px;top:400px"><img src="../assets/jupiter.png" alt=""><h3>Jupiter</h3><ul><li>Routed quotes across every venue</li><li>The exit check, at your real size</li><li>Swaps signed in your own wallet</li></ul></div>
+  </div>
+
+  <!-- End card -->
+  <div class="scene" id="sEnd">
+    <div class="abs" id="eLogo" style="left:0;right:0;top:250px;display:flex;justify-content:center;align-items:center;gap:26px">
+      <svg viewBox="0 0 24 24" width="96" height="96" fill="none"><rect width="24" height="24" rx="6" fill="#fff"/><circle cx="12" cy="12" r="6.25" stroke="#0b0d12" stroke-width="1.6"/><circle cx="13.3" cy="10.7" r="2.6" fill="#1f5eff"/></svg>
+      <span class="display" style="font-size:92px">Look-Through</span>
+    </div>
+    <div class="abs center display" id="eHead" style="top:420px;font-size:170px">Look before you buy.</div>
+    <div class="abs" id="eUrl" style="left:0;right:0;top:690px;display:flex;justify-content:center"><span style="display:inline-flex;align-items:center;height:92px;padding:0 48px;border-radius:999px;background:#fff;color:#0c111d;font-size:42px;font-weight:600;letter-spacing:-0.01em">look-through-psi.vercel.app</span></div>
+    <div class="abs center" id="eFoot" style="top:860px;font-size:30px;font-weight:500;color:#9aa6ba">Built for Long Tail · the CoinGecko API hackathon on Solana · Trading &amp; Financial Markets</div>
+  </div>
+
+  <div id="mark"><svg viewBox="0 0 24 24" width="40" height="40" fill="none"><rect id="mkBg" width="24" height="24" rx="6"/><circle id="mkRing" cx="12" cy="12" r="6.25" stroke-width="1.6"/><circle cx="13.3" cy="10.7" r="2.6" fill="#1f5eff"/></svg><span id="mkWord">Look-Through</span></div>
+  <div id="site">look-through-psi.vercel.app</div>
+  <div id="caption"><span class="pill" id="capText"></span></div>
+</div>
+
+<script>
+const FPS = 30;
+const $ = (id) => document.getElementById(id);
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const mix = (a, b, p) => a + (b - a) * p;
+const outCubic = (p) => 1 - Math.pow(1 - p, 3);
+const outQuint = (p) => 1 - Math.pow(1 - p, 5);
+const inCubic = (p) => p * p * p;
+const inOut = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+const outBack = (p) => { const c = 1.6; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+
+/* ---------- timeline (seconds) ---------- */
+const T = { open: 0, title: 15.6, board: 20.8, company: 40.8, exit: 58.8, story: 69.8, compare: 78.8, dark: 83.8, phone: 89.3, built: 98.8, end: 107.3, total: 114 };
+window.TOTAL_FRAMES = Math.round(T.total * FPS);
+
+/* ---------- backgrounds ---------- */
+const PAL = {
+  night: { base: [6, 9, 18], a: [31, 94, 255, 0.34], b: [16, 185, 129, 0.16], dots: [255, 255, 255, 0.10] },
+  day: { base: [244, 246, 251], a: [31, 94, 255, 0.20], b: [124, 92, 255, 0.14], dots: [15, 23, 42, 0.11] },
+  sky: { base: [226, 235, 255], a: [31, 94, 255, 0.34], b: [56, 189, 248, 0.26], dots: [15, 23, 42, 0.10] },
+  ember: { base: [16, 10, 14], a: [239, 68, 68, 0.30], b: [245, 158, 11, 0.18], dots: [255, 255, 255, 0.09] },
+  mint: { base: [232, 246, 240], a: [16, 185, 129, 0.30], b: [31, 94, 255, 0.18], dots: [15, 23, 42, 0.10] },
+  violet: { base: [14, 10, 32], a: [153, 69, 255, 0.42], b: [20, 241, 149, 0.22], dots: [255, 255, 255, 0.10] },
+  ink: { base: [8, 11, 22], a: [31, 94, 255, 0.40], b: [124, 92, 255, 0.22], dots: [255, 255, 255, 0.10] },
+};
+const BG = [ [0, "night"], [T.title - 0.5, "day"], [T.board - 0.2, "sky"], [T.company - 0.3, "day"], [T.exit - 0.4, "ember"], [T.story - 0.4, "mint"], [T.compare - 0.4, "sky"], [T.dark - 0.3, "ink"], [T.phone - 0.4, "violet"], [T.built - 0.4, "ink"], [T.end - 0.4, "night"] ];
+const mixArr = (x, y, p) => x.map((v, i) => mix(v, y[i], p));
+function paintBg(t) {
+  let i = 0;
+  while (i + 1 < BG.length && BG[i + 1][0] <= t) i++;
+  const cur = PAL[BG[i][1]];
+  const prev = PAL[BG[Math.max(i - 1, 0)][1]];
+  const p = inOut(prog(t, BG[i][0], BG[i][0] + 0.9));
+  const c = { base: mixArr(prev.base, cur.base, p), a: mixArr(prev.a, cur.a, p), b: mixArr(prev.b, cur.b, p), dots: mixArr(prev.dots, cur.dots, p) };
+  const rgb = (v) => `rgb(${v[0] | 0},${v[1] | 0},${v[2] | 0})`;
+  const rgba = (v) => `rgba(${v[0] | 0},${v[1] | 0},${v[2] | 0},${v[3].toFixed(3)})`;
+  $("bgBase").style.background = rgb(c.base);
+  const ax = 30 + 16 * Math.sin(t * 0.21), ay = 22 + 12 * Math.cos(t * 0.17);
+  const bx = 74 + 14 * Math.cos(t * 0.19 + 1), by = 78 + 12 * Math.sin(t * 0.23 + 2);
+  $("bgA").style.background = `radial-gradient(52% 62% at ${ax}% ${ay}%, ${rgba(c.a)}, transparent 70%)`;
+  $("bgB").style.background = `radial-gradient(48% 58% at ${bx}% ${by}%, ${rgba(c.b)}, transparent 70%)`;
+  $("dots").style.color = rgba(c.dots);
+  $("dots").style.backgroundPosition = `${(t * 6) % 34}px ${(t * 4) % 34}px`;
+  return (c.base[0] + c.base[1] + c.base[2]) / 3 > 128; // light?
+}
+
+/* ---------- helpers ---------- */
+/** Text that rises in, holds, and lifts away. */
+function line(el, t, inAt, outAt, opt = {}) {
+  const pi = outQuint(prog(t, inAt, inAt + (opt.din ?? 0.7)));
+  const po = inCubic(prog(t, outAt - (opt.dout ?? 0.4), outAt));
+  const o = pi * (1 - po);
+  el.style.opacity = o;
+  el.style.transform = `translate3d(0,${(1 - pi) * (opt.y ?? 46) - po * 30}px,0) scale(${opt.pop ? mix(0.94, 1, pi) : 1})`;
+  el.style.filter = o < 0.999 && !opt.noblur ? `blur(${((1 - pi) * 14 + po * 8).toFixed(2)}px)` : "";
+  el.style.visibility = o <= 0.001 ? "hidden" : "visible";
+}
+
+const pending = [];
+const lastSrc = new Map();
+function frame(img, clip, index) {
+  const src = `../frames/${clip}/${String(Math.max(0, Math.round(index))).padStart(5, "0")}.jpg`;
+  if (lastSrc.get(img) === src) return;
+  lastSrc.set(img, src);
+  img.src = src;
+  pending.push(img.decode().catch(() => {}));
+}
+
+/** Piecewise eased keyframes: [[time, value...], ...] */
+function key(kfs, t) {
+  if (t <= kfs[0][0]) return kfs[0].slice(1);
+  for (let i = 0; i + 1 < kfs.length; i++) {
+    const a = kfs[i], b = kfs[i + 1];
+    if (t <= b[0]) { const p = inOut(prog(t, a[0], b[0])); return a.slice(1).map((v, k) => mix(v, b[k + 1], p)); }
+  }
+  return kfs[kfs.length - 1].slice(1);
+}
+
+const BASE = 0.86;
+/** Place a browser window so the camera looks at (fx, fy) of the page at zoom z. */
+function camera(win, z, fx, fy) {
+  const S = BASE * z;
+  const cy = Math.min(486 + (z - 1) * 60, 540);
+  win.style.transform = `translate3d(${960 - fx * S}px,${cy - (fy + 44) * S}px,0) scale(${S})`;
+}
+/** Window entrance and exit. kind: rise | flipIn | flipOut | lift */
+function wrap(el, t, inAt, outAt, kindIn = "rise", kindOut = "lift") {
+  const on = t >= inAt && t < outAt;
+  el.style.display = on ? "block" : "none";
+  if (!on) return false;
+  const pi = outQuint(prog(t, inAt, inAt + (kindIn === "flip" ? 0.55 : 1.0)));
+  const po = inCubic(prog(t, outAt - (kindOut === "flip" ? 0.45 : 0.55), outAt));
+  let tr = "", o = 1;
+  if (kindIn === "rise") { tr += `translate3d(0,${(1 - pi) * 150}px,0) rotateX(${(1 - pi) * 18}deg) scale(${mix(0.9, 1, pi)})`; o *= clamp(pi * 1.6); }
+  if (kindIn === "flip") { tr += `rotateY(${(1 - pi) * 92}deg) scale(${mix(0.94, 1, pi)})`; o *= pi > 0.02 ? 1 : 0; }
+  if (kindIn === "cut") { tr += `scale(${mix(1.03, 1, pi)})`; }
+  if (kindOut === "lift") { tr += ` translate3d(0,${-po * 110}px,0) scale(${mix(1, 0.94, po)})`; o *= 1 - po; }
+  if (kindOut === "flip") { tr += ` rotateY(${-po * 92}deg) scale(${mix(1, 0.94, po)})`; o *= po < 0.98 ? 1 : 0; }
+  el.style.transform = tr;
+  el.style.opacity = o;
+  return true;
+}
+
+let capNow = "";
+function caption(t, cues) {
+  const el = $("caption"), text = $("capText");
+  for (const [a, b, html] of cues) {
+    if (t >= a && t < b) {
+      if (capNow !== html) { text.innerHTML = html; capNow = html; }
+      const pi = outQuint(prog(t, a, a + 0.5)), po = inCubic(prog(t, b - 0.3, b));
+      el.style.opacity = pi * (1 - po);
+      el.style.transform = `translate3d(0,${(1 - pi) * 34 + po * 16}px,0) scale(${mix(0.96, 1, pi)})`;
+      return;
+    }
+  }
+  el.style.opacity = 0;
+}
+
+const money = (v) => "$" + v.toFixed(2);
+
+/* ---------- scenes ---------- */
+function open(t) {
+  const on = t < T.title + 0.2;
+  $("sOpen").style.display = on ? "block" : "none";
+  if (!on) return;
+  const groupOut = 11.9;
+  line($("oKick"), t, 0.25, groupOut);
+  // The figure: 1.00 falls to 0.39, then climbs as each claim is counted.
+  let v = mix(1, 0.39, outQuint(prog(t, 0.7, 2.3)));
+  v = mix(v, 0.54, inOut(prog(t, 6.3, 7.3)));
+  v = mix(v, 0.79, inOut(prog(t, 8.5, 9.5)));
+  const fig = $("oFig");
+  fig.textContent = money(v);
+  line(fig, t, 0.5, groupOut, { y: 70, pop: true });
+  fig.style.color = t < 0.9 ? "#fff" : "#4ade80";
+  line($("oMeter"), t, 1.0, groupOut, { noblur: true });
+  $("oFill").style.width = (clamp(v / 2) * 100).toFixed(2) + "%";
+  $("oFill").style.background = "#4ade80";
+  line($("oSub1"), t, 1.5, 3.9);
+  line($("oSub2"), t, 3.9, 6.1);
+  line($("oSub3"), t, 6.1, 8.3);
+  line($("oSub4"), t, 8.3, 10.2);
+  line($("oSub5"), t, 10.2, groupOut);
+  // Lens tags light up as each one is applied.
+  const tags = [["oT1", 1.2, 6.2], ["oT2", 6.2, 8.4], ["oT3", 8.4, 99]];
+  line($("oLens"), t, 1.4, groupOut, { noblur: true });
+  for (const [id, a, b] of tags) {
+    const active = t >= a && t < b;
+    const e = $(id);
+    e.style.background = active ? "#1f5eff" : "rgba(255,255,255,.08)";
+    e.style.color = active ? "#fff" : "#8793a8";
+    e.style.boxShadow = active ? "0 12px 40px -8px rgba(31,94,255,.8)" : "inset 0 0 0 1px rgba(255,255,255,.12)";
+  }
+  line($("oLine"), t, 12.1, T.title - 0.1, { y: 60, din: 0.9 });
+}
+
+function title(t) {
+  const a = T.title, b = T.board + 0.25;
+  const on = t >= a - 0.1 && t < b;
+  $("sTitle").style.display = on ? "block" : "none";
+  if (!on) return;
+  const lt = t - a;
+  const pm = outBack(prog(lt, 0.2, 1.0));
+  $("tMark").style.transform = `scale(${pm}) rotate(${(1 - pm) * -40}deg)`;
+  $("tMark").style.opacity = prog(lt, 0.2, 0.5);
+  $("tRing").setAttribute("stroke-dashoffset", (39.3 * (1 - inOut(prog(lt, 0.6, 1.5)))).toFixed(2));
+  const pd = outBack(prog(lt, 1.2, 1.8));
+  $("tDot").setAttribute("r", (2.6 * pd).toFixed(2));
+  const pw = outQuint(prog(lt, 0.6, 1.5));
+  $("tWord").style.opacity = pw;
+  $("tWord").style.transform = `translate3d(${(1 - pw) * -60}px,0,0)`;
+  $("tWord").style.filter = pw < 1 ? `blur(${(1 - pw) * 16}px)` : "";
+  const out = b;
+  line($("tLogo"), t, a - 1, out, { noblur: true, y: 0 });
+  line($("tTag"), t, a + 1.5, out);
+  ["tC1", "tC2", "tC3"].forEach((id, i) => {
+    const p = outBack(prog(lt, 2.3 + i * 0.16, 2.9 + i * 0.16));
+    $(id).style.transform = `translate3d(0,${(1 - p) * 40}px,0) scale(${mix(0.8, 1, p)})`;
+    $(id).style.opacity = clamp(p * 1.5);
+  });
+  line($("tChips"), t, a, out, { noblur: true, y: 0 });
+}
+
+function footage(t) {
+  const A = $("wrapA"), B = $("wrapB");
+  const url = "look-through-psi.vercel.app";
+
+  /* Window A: the board and the company page it opens, then later the lens story and compare. */
+  if (t < T.exit + 0.02) {
+    wrap(A, t, T.board, T.exit + 0.02, "rise", "flip");
+    if (t < T.company) {
+      const lt = t - T.board;
+      $("urlA").textContent = url + (lt < 17.2 ? "/board" : "/c/fwdi");
+      frame($("imgA"), "board", 15 + clamp(lt - 0.6, 0, 18.9) * 36.47);
+      const [z, fx, fy] = key([[0, 1, 720, 428], [6.0, 1, 720, 428], [7.2, 1.62, 700, 640], [12.6, 1.62, 700, 640], [13.8, 1, 720, 428], [17.0, 1, 720, 428], [18.4, 1.25, 600, 380], [20, 1.25, 600, 380]], lt);
+      camera($("winA"), z, fx, fy);
+    } else {
+      const lt = t - T.company;
+      $("urlA").textContent = url + "/c/fwdi";
+      frame($("imgA"), "company", 80 + clamp(lt, 0, 17.3) * 33);
+      const [z, fx, fy] = key([[0, 1.25, 600, 380], [1.0, 1.95, 500, 410], [5.2, 1.95, 500, 410], [6.6, 1, 720, 428], [7.4, 1, 720, 428], [8.6, 1.78, 720, 420], [14.0, 1.78, 720, 420], [15.4, 1, 720, 428], [18, 1, 720, 428]], lt);
+      camera($("winA"), z, fx, fy);
+    }
+  } else if (t >= T.story - 0.02) {
+    wrap(A, t, T.story - 0.02, T.dark + 0.02, "flip", "flip");
+    if (t < T.compare) {
+      const lt = t - T.story;
+      $("urlA").textContent = url;
+      frame($("imgA"), "landing", 290 + clamp(lt - 0.2, 0, 8.6) * 48);
+      const [z, fx, fy] = key([[0, 1, 720, 428], [1.2, 1.22, 720, 450], [9, 1.22, 720, 450]], lt);
+      camera($("winA"), z, fx, fy);
+    } else {
+      const lt = t - T.compare;
+      $("urlA").textContent = url + "/compare";
+      frame($("imgA"), "compare", 20 + clamp(lt, 0, 5) * 44);
+      const [z, fx, fy] = key([[0, 1.22, 720, 450], [0.9, 1.12, 720, 440], [5, 1.2, 720, 440]], lt);
+      camera($("winA"), z, fx, fy);
+    }
+  } else A.style.display = "none";
+
+  /* Window B: the exit check, then later the dark theme. */
+  if (t >= T.exit - 0.02 && t < T.story + 0.02) {
+    wrap(B, t, T.exit - 0.02, T.story + 0.02, "flip", "flip");
+    const lt = t - T.exit;
+    $("urlB").textContent = url + "/c/fwdi";
+    frame($("imgB"), "exit", 95 + clamp(lt - 0.3, 0, 10.6) * 31);
+    const [z, fx, fy] = key([[0, 1, 720, 428], [1.4, 1, 720, 428], [2.6, 1.6, 650, 600], [10.0, 1.6, 650, 600], [11, 1.2, 700, 500]], lt);
+    camera($("winB"), z, fx, fy);
+  } else if (t >= T.dark - 0.02) {
+    wrap(B, t, T.dark - 0.02, T.phone + 0.1, "flip", "lift");
+    const lt = t - T.dark;
+    $("urlB").textContent = url + "/c/mstr";
+    frame($("imgB"), "dark", 15 + clamp(lt - 0.2, 0, 5.2) * 56);
+    const [z, fx, fy] = key([[0, 1.12, 720, 440], [1.2, 1.3, 640, 420], [5.5, 1.3, 640, 420]], lt);
+    camera($("winB"), z, fx, fy);
+  } else B.style.display = "none";
+
+  caption(t, [
+    [T.board + 1.0, T.board + 6.0, "Every treasury company with a <b>tokenized share on Solana</b>"],
+    [T.board + 6.6, T.board + 12.9, "One switch. <b>Three lenses</b>, each stricter than the last."],
+    [T.board + 13.6, T.board + 19.7, "Open any company for the full breakdown"],
+    [T.company + 0.7, T.company + 5.6, "A verdict in <b>plain English</b>, on every lens"],
+    [T.company + 7.0, T.company + 11.4, "Try it with <b>your own money</b>"],
+    [T.company + 11.8, T.company + 17.7, "$5,000 in. <u>$3,735 back.</u> A live quote from Jupiter."],
+    [T.exit + 0.9, T.exit + 5.2, "The <b>exit check</b>: what a sale would really fetch"],
+    [T.exit + 5.7, T.exit + 10.7, "A $25,000 position would sell for <u>$3,692.</u> See it before you buy."],
+    [T.story + 0.8, T.story + 8.7, "<em>$0.39</em> becomes <em>$0.79</em> once shares and debt are counted"],
+    [T.compare + 0.6, T.compare + 4.8, "<b>Compare</b> any two companies on one scale"],
+    [T.dark + 0.7, T.dark + 5.3, "Light or dark. Live prices throughout."],
+  ]);
+}
+
+function phones(t) {
+  const a = T.phone, b = T.built + 0.2;
+  const on = t >= a - 0.05 && t < b;
+  $("sPhone").style.display = on ? "block" : "none";
+  for (const id of ["phA", "phB"]) $(id).style.display = on ? "block" : "none";
+  if (!on) return;
+  const lt = t - a;
+  line($("pKick"), t, a + 0.15, b - 0.2);
+  line($("pHead"), t, a + 0.3, b - 0.2, { y: 60 });
+  line($("pBody"), t, a + 0.8, b - 0.2);
+  frame($("imgPA"), "phoneHome", 20 + clamp(lt - 0.6, 0, 8.6) * 39);
+  frame($("imgPB"), "phoneCompany", 20 + clamp(lt - 0.9, 0, 8.4) * 38);
+  const po = inCubic(prog(t, b - 0.6, b));
+  [["phA", 1010, 150, 0.05, -5], ["phB", 1420, 70, 0.28, 4]].forEach(([id, x, y, d, rot]) => {
+    const p = outQuint(prog(lt, d, d + 1.1));
+    const bob = Math.sin((lt + d * 4) * 0.9) * 8;
+    $(id).style.transform = `translate3d(${x}px,${y + (1 - p) * 520 + bob - po * 140}px,0) rotateZ(${rot * p}deg) rotateY(${(1 - p) * -30}deg) scale(${mix(0.86, 1, p)})`;
+    $(id).style.opacity = clamp(p * 2) * (1 - po);
+  });
+}
+
+function built(t) {
+  const a = T.built, b = T.end + 0.2;
+  const on = t >= a - 0.05 && t < b;
+  $("sBuilt").style.display = on ? "block" : "none";
+  if (!on) return;
+  line($("bKick"), t, a + 0.3, b - 0.1);
+  line($("bHead"), t, a + 0.5, b - 0.1, { y: 60 });
+  const po = inCubic(prog(t, b - 0.55, b - 0.1));
+  ["bC1", "bC2", "bC3"].forEach((id, i) => {
+    const p = outQuint(prog(t - a, 1.0 + i * 0.22, 2.0 + i * 0.22));
+    $(id).style.transform = `translate3d(0,${(1 - p) * 120 - po * 60}px,0) rotateX(${(1 - p) * 24}deg) scale(${mix(0.92, 1, p)})`;
+    $(id).style.opacity = clamp(p * 1.6) * (1 - po);
+  });
+}
+
+function end(t) {
+  const a = T.end;
+  const on = t >= a - 0.05;
+  $("sEnd").style.display = on ? "block" : "none";
+  if (!on) return;
+  const out = T.total + 5;
+  line($("eLogo"), t, a + 0.3, out);
+  line($("eHead"), t, a + 0.7, out, { y: 80, din: 1.0, pop: true });
+  line($("eUrl"), t, a + 1.6, out);
+  line($("eFoot"), t, a + 2.2, out);
+  const fade = prog(t, T.total - 0.7, T.total);
+  $("stage").style.opacity = 1 - fade;
+}
+
+function chrome(t, light) {
+  const show = outCubic(prog(t, T.phone + 0.6, T.phone + 1.4)) * (1 - inCubic(prog(t, T.end - 0.5, T.end)));
+  const ink = light ? "#0c111d" : "#fff";
+  $("mark").style.opacity = show;
+  $("site").style.opacity = 0;
+  $("mark").style.color = ink;
+  $("site").style.color = ink;
+  $("mkBg").setAttribute("fill", ink);
+  $("mkRing").setAttribute("stroke", light ? "#fff" : "#0b0d12");
+}
+
+window.renderFrame = async (f) => {
+  const t = f / FPS;
+  const light = paintBg(t);
+  $("wrapA").style.display = "none";
+  $("wrapB").style.display = "none";
+  open(t);
+  title(t);
+  if (t >= T.board - 0.1 && t < T.phone + 0.2) footage(t); else $("caption").style.opacity = 0;
+  phones(t);
+  built(t);
+  end(t);
+  chrome(t, light);
+  await Promise.all(pending.splice(0));
+  return true;
+};
+window.ready = document.fonts.ready.then(() => true);
+</script>
+</body>
+</html>
