@@ -13,9 +13,9 @@ export function LensSwitch({ className, showBlurb = false }: { className?: strin
   const id = useId();
   return (
     <div className={className}>
-      <div className="flex items-center gap-2.5">
-        <span className="text-sm text-muted">Lens</span>
-        <div role="radiogroup" aria-label="Look-through lens" className="seg">
+      <div className="flex min-w-0 items-center gap-2.5">
+        <span className="hidden text-sm text-muted sm:inline">Lens</span>
+        <div role="radiogroup" aria-label="Look-through lens" className="seg no-scrollbar max-w-full overflow-x-auto">
           {ORDER.map((l) => {
             const active = lens === l;
             return (

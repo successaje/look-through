@@ -19,7 +19,7 @@ import { multipleTone } from "@/lib/tone";
 
 const EXIT_USD = 5_000;
 const A_COLOR = "var(--lens)";
-const B_COLOR = "var(--caution)";
+const B_COLOR = "var(--over)";
 
 interface Side {
   row: CompanyRow;
