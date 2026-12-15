@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:49:14.697Z",
+  "generatedAt": "2026-12-15T04:52:01.717Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -6638,6 +6638,385 @@
           "balance": 842.6,
           "valueUsd": 55000000,
           "sourceUrl": ""
+        }
+      ]
+    },
+    "exodus-movement": {
+      "capturedAt": "2026-12-15T04:52:01.717Z",
+      "name": "Exodus Movement",
+      "symbol": "EXOD.US",
+      "website": "https://www.exodus.com/",
+      "twitter": "exodus",
+      "mNav": null,
+      "treasuryPerShareUsd": 1.0722250601298025,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 656,
+          "amountPerShare": 0.000021721854304635762,
+          "shareOfSupplyPct": 0.003,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 1433,
+          "amountPerShare": 0.000047450331125827815,
+          "shareOfSupplyPct": 0.001,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        },
+        {
+          "coinId": "solana",
+          "amount": 20673,
+          "amountPerShare": 0.0006845364238410596,
+          "shareOfSupplyPct": 0.003,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1780185600000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -439,
+          "balance": 1433,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/118/exodus-movement-inc-may-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1780185600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 27,
+          "balance": 656,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/118/exodus-movement-inc-may-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1780185600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1439,
+          "balance": 20673,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/118/exodus-movement-inc-may-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1777507200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 15,
+          "balance": 1872,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/114/exodus-movement-inc-april-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1777507200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 629,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/114/exodus-movement-inc-april-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1777507200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1693,
+          "balance": 19234,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/114/exodus-movement-inc-april-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18,
+          "balance": 628,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/101/exodus-movement-inc-march-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1847,
+          "balance": 17541,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/101/exodus-movement-inc-march-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1774915200000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 17,
+          "balance": 1857,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/101/exodus-movement-inc-march-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1772236800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1084,
+          "balance": 610,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/101/exodus-movement-inc-march-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1772236800000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -47,
+          "balance": 1840,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/101/exodus-movement-inc-march-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1772236800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1887,
+          "balance": 15694,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/101/exodus-movement-inc-march-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1769817600000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -11,
+          "balance": 1887,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/97/exodus-movement-inc-january-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1769817600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 1334,
+          "balance": 13807,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/97/exodus-movement-inc-january-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1769817600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -10,
+          "balance": 1694,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/97/exodus-movement-inc-january-2026-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -198,
+          "balance": 1704,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/96/exodus-movement-inc-december-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "solana",
+          "type": "sell",
+          "change": -18577,
+          "balance": 12473,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/96/exodus-movement-inc-december-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "ethereum",
+          "type": "sell",
+          "change": -904,
+          "balance": 1898,
+          "valueUsd": null,
+          "sourceUrl": "Exodus Movement, Inc. December 2025 Treasury Update and Monthly Metrics"
+        },
+        {
+          "date": 1764460800000,
+          "coinId": "solana",
+          "type": "sell",
+          "change": -18517,
+          "balance": 31050,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/94/update----exodus-movement-inc-november-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1764460800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -245,
+          "balance": 1902,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/94/update----exodus-movement-inc-november-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1764460800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 18,
+          "balance": 2802,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/94/update----exodus-movement-inc-november-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1761868800000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 2065,
+          "balance": 49567,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/88/exodus-movement-inc-october-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1761868800000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 14,
+          "balance": 2784,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/88/exodus-movement-inc-october-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1761868800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 24,
+          "balance": 2147,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/88/exodus-movement-inc-october-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1759968000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 7,
+          "balance": 2123,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/85/exodus-movement-inc-september-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1759968000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 3764,
+          "balance": 47502,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/85/exodus-movement-inc-september-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1759968000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 14,
+          "balance": 2770,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/85/exodus-movement-inc-september-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1757289600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 29,
+          "balance": 2116,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/84/exodus-movement-inc-august-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1757289600000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 9160,
+          "balance": 43738,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/84/exodus-movement-inc-august-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1757289600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 14,
+          "balance": 2756,
+          "valueUsd": null,
+          "sourceUrl": "https://www.exodus.com/investors/news-events/press-releases/detail/84/exodus-movement-inc-august-2025-treasury-update-and-monthly-metrics"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 49,
+          "balance": 2087,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/05/3127219/0/en/Exodus-Movement-Inc-July-2025-Treasury-Update-and-Monthly-Metrics.html"
+        },
+        {
+          "date": 1753920000000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 2742,
+          "balance": 2742,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/05/3127219/0/en/Exodus-Movement-Inc-July-2025-Treasury-Update-and-Monthly-Metrics.html"
+        },
+        {
+          "date": 1753920000000,
+          "coinId": "solana",
+          "type": "buy",
+          "change": 34578,
+          "balance": 34578,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/05/3127219/0/en/Exodus-Movement-Inc-July-2025-Treasury-Update-and-Monthly-Metrics.html"
+        },
+        {
+          "date": 1749513600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 27,
+          "balance": 2038,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/btcNLNico/status/1932398832102355174"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 111,
+          "balance": 2011,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821534/000095017025069184/exod-ex99_1.htm"
+        },
+        {
+          "date": 1733961600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 100,
+          "balance": 1900,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2024/12/12/2996009/0/en/Exodus-Movement-Inc-Announces-Bitcoin-Holdings-increased-to-over-1-900-Provides-Swap-Volume-Update.html"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 13,
+          "balance": 1800,
+          "valueUsd": 53194000,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1821534/000095017024125820/exod-20240930.htm"
+        },
+        {
+          "date": 1703980800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1787,
+          "balance": 1787,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821534/000114036124010148/ny20022043x1_1012g.htm#tFS"
         }
       ]
     }

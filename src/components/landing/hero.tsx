@@ -33,7 +33,7 @@ export function Hero() {
             the share.
           </h1>
           <p className="rise mt-6 max-w-xl text-[17px] leading-relaxed text-muted" style={rise(2).style}>
-            Public companies hold millions of SOL, BTC and ETH, and their shares now trade on Solana as tokens, around the clock. Look-Through shows what each share is backed by, what ranks ahead of you, and what you could actually sell it for.
+            Public companies hold billions in SOL, BTC and ETH, and their shares now trade on Solana around the clock. Before you buy one, see what it is backed by, what ranks ahead of you, and what you could really sell it for.
           </p>
           <div className="rise mt-9 flex flex-wrap items-center gap-3" style={rise(3).style}>
             <Link href="/board" className="group inline-flex h-12 items-center gap-2 rounded-full bg-fg px-6 text-[15px] font-medium text-bg transition-transform hover:scale-[1.02] active:scale-[0.99]">

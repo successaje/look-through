@@ -25,7 +25,7 @@ export function ThreeLenses() {
   const lead = f?.row.reserves[0];
 
   return (
-    <section className="border-t border-line">
+    <section>
       <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:py-28">
         <Reveal className="max-w-2xl">
           <p className="eyebrow">One share, three answers</p>

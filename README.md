@@ -6,6 +6,14 @@ Public companies hold millions of SOL, BTC and ETH, and their shares now trade o
 
 Built for [Long Tail](https://superteam.fun/earn/hackathon/long-tail/), the CoinGecko API hackathon on Solana (Trading & Financial Markets track).
 
+![Landing page: a share certificate with a lens revealing the SOL behind it](docs/screenshots/landing.png)
+
+| Board | Company |
+|---|---|
+| ![The board: every treasury share on Solana with its look-through price](docs/screenshots/board.png) | ![Company page: headline figure, four stats and tabs](docs/screenshots/company.png) |
+
+![Compare: two companies on one shared dollar scale](docs/screenshots/compare.png)
+
 ## The idea
 
 A treasury company trading below the value of its crypto looks like a way to buy SOL at a discount. Sometimes it is. Usually the discount shrinks, or disappears, once you count what most trackers leave out:
@@ -123,6 +131,10 @@ Two decisions worth knowing about:
 - **Access is restricted.** Most issuers do not offer these tokens to US persons, and several exclude other jurisdictions. Look-Through does not check eligibility. Anyone can use the board, lenses and exit check without trading.
 - **A discount is not a forecast.** A share cannot be redeemed for the company's crypto, and nothing forces a discount to close.
 - Not investment advice. Not an offer of securities.
+
+## Built during the hackathon
+
+Everything in this repository was written between 5 and 15 December 2026 for Long Tail. The commit history is the record.
 
 ## License
 

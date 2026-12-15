@@ -77,7 +77,7 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
       <div className="hidden overflow-x-auto md:block">
         <table className="w-full min-w-[1000px] border-collapse text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap">
           <thead>
-            <tr className="eyebrow border-b border-line text-left">
+            <tr className="border-b border-line text-left text-xs text-faint">
               <th scope="col" className="py-3 pl-4 pr-3 font-normal">Company</th>
               {head("treasury", "Crypto held", "text-right", GLOSSARY.cryptoHeld)}
               <th scope="col" className="px-2.5 py-3 font-normal">Token</th>

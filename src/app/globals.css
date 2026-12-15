@@ -210,3 +210,12 @@ input:focus-visible,
 
 .no-scrollbar { scrollbar-width: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Ticker tape: two identical halves scrolling by exactly one half-width, so the loop has no seam. */
+@keyframes tape {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.tape { animation: tape 60s linear infinite; }
+.tape-wrap:hover .tape { animation-play-state: paused; }
+.fade-x { mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); }
