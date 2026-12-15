@@ -82,7 +82,7 @@ export function LensCard({ row, token, className }: { row: CompanyRow | null; to
           <div className="flex items-start justify-between">
             <div>
               <p className="eyebrow">Share certificate · Tokenized on Solana</p>
-              <p className="display mt-3 text-[2.6rem] sm:text-[3.4rem]">{row?.ticker ?? "····"}</p>
+              <p className="display mt-3 text-[2.2rem] sm:text-[2.85rem]">{row?.ticker ?? "····"}</p>
               <p className="mt-1 text-sm text-muted">{row ? `One share of ${row.name}` : "Loading a live example"}</p>
             </div>
             <Seal />

@@ -45,7 +45,7 @@ export function BoardView() {
       <header className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl">
           <p className="eyebrow">The board</p>
-          <h1 className="display mt-3 text-[2.6rem] sm:text-[3.4rem]">
+          <h1 className="display mt-3 text-[2.2rem] sm:text-[2.85rem]">
             Every treasury share on Solana, <em className="text-lens">seen through.</em>
           </h1>
           <p className="mt-4 text-[15px] leading-relaxed text-muted">

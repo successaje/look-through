@@ -39,10 +39,18 @@ async function get(path, attempt = 0) {
 
 async function main() {
   const { companies } = JSON.parse(await readFile(UNIVERSE, "utf8"));
-  const out = {};
+  // Resume: keep what an earlier run captured unless --fresh is passed, so an
+  // interrupted keyless run never has to start over.
+  let out = {};
+  if (!process.argv.includes("--fresh")) {
+    try {
+      out = JSON.parse(await readFile(OUT, "utf8")).entities ?? {};
+    } catch {}
+  }
   let n = 0;
   for (const c of companies) {
     n++;
+    if (out[c.entityId]) continue;
     console.error(`${n}/${companies.length} ${c.ticker}`);
     const detail = await get(`/public_treasury/${c.entityId}`);
     if (!detail) continue;

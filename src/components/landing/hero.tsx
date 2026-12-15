@@ -27,7 +27,7 @@ export function Hero() {
           <div {...rise(0)}>
             <MarketClockPill />
           </div>
-          <h1 className="rise display mt-6 text-[3.25rem] sm:text-[4.5rem] lg:text-[5.25rem]" style={rise(1).style}>
+          <h1 className="rise display mt-6 text-[2.75rem] sm:text-[3.75rem] lg:text-[4.4rem]" style={rise(1).style}>
             See what&apos;s <em className="text-lens">inside</em>
             <br />
             the share.

@@ -34,7 +34,9 @@ export function SiteHeader() {
     <header
       className={cn(
         "sticky top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-300",
-        scrolled || open ? "border-line bg-bg/80 backdrop-blur-xl" : "border-transparent bg-transparent",
+        // Always opaque enough to read over: a sticky header that is transparent until a scroll event fires can end up with page content showing through it.
+        "bg-bg/80 backdrop-blur-xl",
+        scrolled || open ? "border-line" : "border-transparent",
       )}
     >
       <div className="mx-auto flex h-14 max-w-[1280px] items-center gap-6 px-4 sm:px-6">

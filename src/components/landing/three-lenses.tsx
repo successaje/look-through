@@ -29,7 +29,7 @@ export function ThreeLenses() {
       <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:py-28">
         <Reveal className="max-w-2xl">
           <p className="eyebrow">One share, three answers</p>
-          <h2 className="display mt-3 text-[2.4rem] sm:text-[3.2rem]">A discount is only as real as the lens you measure it with.</h2>
+          <h2 className="display mt-3 text-[2.05rem] sm:text-[2.7rem]">A discount is only as real as the lens you measure it with.</h2>
           <p className="mt-5 text-[16px] leading-relaxed text-muted">
             {f && lead ? (
               <>

@@ -76,7 +76,6 @@
 
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", monospace;
-  --font-display: var(--font-display), "Iowan Old Style", "Palatino Linotype", Georgia, serif;
 
   --shadow-card: var(--shadow-card);
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
@@ -112,25 +111,30 @@ body {
 
 ::selection { background: color-mix(in oklch, var(--lens) 30%, transparent); }
 
-/* Every figure in the product lines up in columns. */
+/* Figures: the same typeface as the text, with fixed-width digits so columns line up. */
 .num {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums slashed-zero;
-  font-feature-settings: "zero", "ss02";
-  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum", "ss01";
+  letter-spacing: -0.015em;
 }
 
+/* Headlines: tight, confident, never italic. Emphasis is carried by colour. */
 .display {
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: -0.02em;
-  line-height: 0.98;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.038em;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+.display em {
+  font-style: normal;
+  color: var(--lens);
 }
 
 .eyebrow {
-  font-family: var(--font-mono);
   font-size: 0.6875rem;
-  letter-spacing: 0.12em;
+  font-weight: 500;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--fg-faint);
 }

@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import { ArrowLeft, ArrowLeftRight, ArrowUpRight, Check, Copy } from "lucide-react";
 import { useCompany, pickLens } from "@/lib/hooks";
 import { LENS_COPY, useLens } from "@/lib/lens-context";
+import { GLOSSARY } from "@/lib/glossary";
 import { impliedAssetPrice } from "@/lib/lookthrough";
 import type { CompanyDetail, CompanyRow, TokenView } from "@/lib/types";
 import { amount, pct, perDollar, shortAddress, shortDate, usd, usdCompact } from "@/lib/format";
@@ -15,19 +17,18 @@ import { MarketClockPill } from "@/components/site/spot-ticker";
 import { ISSUER, IssuerBadge, Monogram, Pill, ReserveChip, SourceLink } from "@/components/ui/bits";
 import { DataNotice } from "@/components/ui/data-notice";
 import { Num } from "@/components/ui/num";
-import { Reveal } from "@/components/ui/reveal";
+import { Hint } from "@/components/ui/tooltip";
 import { Bridge } from "./bridge";
 import { ExitCheck } from "./exit-check";
 import { HistoryChart } from "./history-chart";
 import { LensLadder } from "./lens-ladder";
 import { TradePanel } from "./trade-panel";
-import { SectionNav, type SectionLink } from "./section-nav";
 
 export function CompanyView({ id, fallbackName, ticker }: { id: string; fallbackName: string; ticker: string }) {
   const { data, error, isLoading } = useCompany(id);
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-8 sm:px-6 sm:pt-10">
+    <div className="mx-auto max-w-[1180px] px-4 pb-10 pt-8 sm:px-6 sm:pt-10">
       <Link href="/board" className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg">
         <ArrowLeft className="size-3.5" /> Board
       </Link>
@@ -42,10 +43,13 @@ export function CompanyView({ id, fallbackName, ticker }: { id: string; fallback
   );
 }
 
+type TabId = "overview" | "backing" | "exit" | "history" | "risks" | "markets";
+
 function Loaded({ detail }: { detail: CompanyDetail }) {
   const { row } = detail;
   const { lens: choice } = useLens();
   const [tokenIdx, setTokenIdx] = useState(Math.max(row.primaryToken, 0));
+  const [tab, setTab] = useState<TabId>("overview");
 
   const token: TokenView | undefined = row.tokens[tokenIdx];
   const hasMarket = !!token?.tradable;
@@ -57,25 +61,28 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
   const implied = single ? impliedAssetPrice(view?.multiple ?? null, lead.spotUsd) : null;
   const empty = !!view && view.backingPerShare <= 0;
   const discount = view?.multiple != null && view.multiple < 1;
-  const sections: SectionLink[] = [
-    { id: "bridge", label: "Bridge" },
-    { id: "lenses", label: "Lenses" },
-    ...(hasMarket ? [{ id: "exit", label: "Exit check" }] : []),
-    ...(detail.history ? [{ id: "history", label: "Over time" }] : []),
+  const cap = row.capital;
+  const liabilities = (cap?.debtUsd ?? 0) + (cap?.preferredUsd ?? 0);
+  const dilution = cap?.dilutedShares && cap.commonShares ? cap.dilutedShares / cap.commonShares - 1 : null;
+
+  const tabs: { id: TabId; label: string }[] = [
+    { id: "overview", label: "Overview" },
+    { id: "backing", label: "Backing" },
+    ...(hasMarket ? [{ id: "exit" as const, label: "Exit and trade" }] : []),
+    { id: "history", label: "History" },
     { id: "risks", label: "Risks" },
-    ...(detail.transactions.length > 0 ? [{ id: "purchases", label: "Purchases" }] : []),
     { id: "markets", label: "Markets" },
   ];
 
   return (
     <>
       {/* Identity */}
-      <header className="mt-6 flex flex-wrap items-start justify-between gap-5">
+      <header className="mt-6 flex flex-wrap items-center justify-between gap-5">
         <div className="flex items-center gap-4">
-          <Monogram ticker={row.ticker} className="size-14 rounded-2xl text-xs" />
+          <Monogram ticker={row.ticker} className="size-12 rounded-2xl text-[11px]" />
           <div>
-            <h1 className="display text-[2.4rem] sm:text-[3rem]">{row.name}</h1>
-            <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+            <h1 className="display text-[1.9rem] sm:text-[2.3rem]">{row.name}</h1>
+            <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
               <span className="num">{row.ticker}</span>
               {row.reserves.slice(0, 3).map((r) => (
                 <ReserveChip key={r.coinId} symbol={r.symbol} />
@@ -100,91 +107,83 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
         </div>
       </header>
 
-      {/* The answer */}
-      <section className="mt-8 grid gap-5 lg:grid-cols-[1.35fr_1fr]">
-        <div className="card relative overflow-hidden p-7 sm:p-9">
+      {/* The answer: one figure, four supporting facts. Always visible above the tabs. */}
+      <section className="mt-7 grid gap-4 lg:grid-cols-[1.15fr_1fr]">
+        <div className="card relative overflow-hidden p-6 sm:p-8">
           <div className="pointer-events-none absolute -right-24 -top-24 size-72 rounded-full opacity-60 blur-3xl" style={{ background: "var(--lens-soft)" }} aria-hidden />
           <div className="relative">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <p className="eyebrow">
-                You pay, per $1.00 of {single ? lead.symbol : "crypto"} · {LENS_COPY[lens].label}
+              <p className="flex items-center gap-1.5 text-sm text-muted">
+                You pay, per $1.00 of {single ? lead.symbol : "crypto"}
+                <Hint>{GLOSSARY.youPay}</Hint>
               </p>
               <LensSwitch />
             </div>
             {empty ? (
               <>
-                <p className="display mt-6 text-[2.6rem] text-premium sm:text-[3.4rem]">Nothing left after debt.</p>
+                <p className="display mt-6 text-[2.2rem] text-premium sm:text-[2.6rem]">Nothing left after debt.</p>
                 <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-muted">
-                  On this lens, {row.name}&apos;s debt and preferred stock are larger than the crypto it holds. Common shareholders are paying for the chance that the crypto rises or the debt converts, not for crypto they already have a claim on.
+                  On this lens, {row.name}&apos;s debt and preferred stock are larger than the crypto it holds. Shareholders are paying for the chance that the crypto rises or the debt converts.
                 </p>
               </>
             ) : (
               <>
-                <p className={cn("mt-5 text-[4.5rem] leading-none sm:text-[6.5rem]", view?.multiple == null ? "text-faint" : discount ? "text-discount" : "text-premium")}>
+                <p className={cn("mt-4 text-[4rem] font-semibold leading-none tracking-[-0.04em] sm:text-[5.25rem]", view?.multiple == null ? "text-faint" : discount ? "text-discount" : "text-premium")}>
                   <Num value={view?.multiple} format={perDollar} />
                 </p>
-                <DollarMeter multiple={view?.multiple ?? null} size="lg" className="mt-7" />
-                <div className="mt-2 flex justify-between text-[10px] text-faint">
+                <DollarMeter multiple={view?.multiple ?? null} size="lg" className="mt-6" />
+                <div className="mt-2 flex justify-between text-[11px] text-faint">
                   <span className="num">$0</span>
                   <span className="num">$1.00 · price equals backing</span>
                   <span className="num">$2.00</span>
                 </div>
-                <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted">
+                <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">
                   {view?.multiple == null
                     ? "No price is available for this share right now."
                     : row.kind !== "treasury"
-                      ? `Crypto explains only ${((1 / view.multiple) * 100).toFixed(view.multiple > 20 ? 1 : 0)}% of this price. The rest is the business. Read this as how much treasury you get, not as a premium.`
+                      ? `Crypto explains only ${((1 / view.multiple) * 100).toFixed(view.multiple > 20 ? 1 : 0)}% of this price. The rest is the business.`
                       : discount
-                        ? `Each ${hasMarket ? token!.symbol : "share"} costs ${usd(price, { precise: true })} and has ${usd(view.backingPerShare, { precise: true })} of backing behind it on this lens: a ${pct(view.premium).replace("−", "")} discount.`
-                        : `Each ${hasMarket ? token!.symbol : "share"} costs ${usd(price, { precise: true })} against ${usd(view.backingPerShare, { precise: true })} of backing on this lens: a ${pct(view.premium).replace("+", "")} premium.`}
-                  {fellBack && " The lens you selected has no reviewed data for this company, so the strictest available one is shown."}
+                        ? `A ${pct(view.premium).replace("−", "")} discount on the ${LENS_COPY[lens].label.toLowerCase()} lens.`
+                        : `A ${pct(view.premium).replace("+", "")} premium on the ${LENS_COPY[lens].label.toLowerCase()} lens.`}
+                  {fellBack && " The lens you selected has no reviewed data here, so the strictest available one is shown."}
                 </p>
               </>
             )}
           </div>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
-          <div className="card p-6">
-            <p className="eyebrow">{hasMarket ? "Token price on Solana" : "Listed share, last price"}</p>
-            <p className="mt-3 text-[2.2rem] leading-none text-fg">
-              <Num value={price} format={(v) => usd(v, { precise: true })} flash />
-            </p>
-            {hasMarket && token!.change24h != null && <p className={cn("num mt-2 text-sm", token!.change24h >= 0 ? "text-discount" : "text-premium")}>{pct(token!.change24h / 100)} today</p>}
-            {hasMarket && token!.vsShare != null && row.share.price && (
-              <p className="mt-3 text-xs leading-relaxed text-faint">
-                <span className={cn("num", token!.vsShare < 0 ? "text-discount" : "text-premium")}>{pct(token!.vsShare)}</span> against the listed share&apos;s last price of <span className="num">{usd(row.share.price)}</span>
-              </p>
-            )}
-            {!hasMarket && <p className="mt-3 text-xs leading-relaxed text-caution">No tokenized share of this company has a live market on Solana right now.</p>}
-          </div>
-          <div className="card p-6">
-            {implied !== null && !empty ? (
-              <>
-                <p className="eyebrow">{lead.symbol} price you are really paying</p>
-                <p className="mt-3 text-[2.2rem] leading-none text-fg">
-                  <Num value={implied} format={usd} />
-                </p>
-                <p className="mt-3 text-xs leading-relaxed text-faint">
-                  against <span className="num">{usd(lead.spotUsd)}</span> on the open market. Buying {lead.symbol} through this share is like buying it at this price.
-                </p>
-              </>
-            ) : (
-              <>
-                <p className="eyebrow">Crypto held</p>
-                <p className="mt-3 text-[2.2rem] leading-none text-fg">
-                  <Num value={row.cryptoValueUsd} format={usdCompact} />
-                </p>
-                <p className="num mt-3 text-xs leading-relaxed text-faint">{row.reserves.map((r) => `${amount(r.amount)} ${r.symbol}`).join(" · ")}</p>
-              </>
-            )}
-          </div>
-        </div>
+        <dl className="grid grid-cols-2 gap-4">
+          <Stat label={hasMarket ? "Token price" : "Listed share"} hint={hasMarket ? undefined : "No tokenized share of this company has a live market on Solana right now, so the listed share's last price is used."}>
+            <Num value={price} format={(v) => usd(v, { precise: true })} flash />
+            {hasMarket && token!.change24h != null && <Sub tone={token!.change24h >= 0 ? "up" : "down"}>{pct(token!.change24h / 100)} today</Sub>}
+          </Stat>
+          <Stat label="Backing per share" hint={GLOSSARY.backing}>
+            {empty ? <span className="num">$0.00</span> : <Num value={view && view.backingPerShare > 0 ? view.backingPerShare : null} format={(v) => usd(v, { precise: true })} />}
+            <Sub>{LENS_COPY[lens].short} lens</Sub>
+          </Stat>
+          {implied !== null && !empty ? (
+            <Stat label={`${lead.symbol} price you really pay`} hint={GLOSSARY.implied}>
+              <Num value={implied} format={usd} />
+              <Sub>market {usd(lead.spotUsd)}</Sub>
+            </Stat>
+          ) : (
+            <Stat label="Crypto held" hint={GLOSSARY.cryptoHeld}>
+              <Num value={row.cryptoValueUsd} format={usdCompact} />
+              <Sub>
+                {amount(lead.amount)} {lead.symbol}
+              </Sub>
+            </Stat>
+          )}
+          <Stat label="On-chain liquidity" hint={GLOSSARY.liquidity}>
+            <span className={cn("num", hasMarket && (token!.liquidityUsd ?? 0) < 25_000 && "text-caution")}>{hasMarket ? usdCompact(token!.liquidityUsd) : "None"}</span>
+            <Sub>{hasMarket ? ((token!.liquidityUsd ?? 0) < 25_000 ? "thin market" : token!.symbol) : "no live market"}</Sub>
+          </Stat>
+        </dl>
       </section>
 
       {/* Token picker */}
       {row.tokens.length > 1 && (
-        <div className="mt-5 flex flex-wrap items-center gap-2">
+        <div className="mt-4 flex flex-wrap items-center gap-2">
           <span className="text-xs text-faint">Tokenized as</span>
           {row.tokens.map((t, i) => (
             <button
@@ -202,82 +201,186 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
         </div>
       )}
 
-      <SectionNav sections={sections} />
-
-      <div className="mt-12 grid gap-x-12 gap-y-14 lg:grid-cols-[1fr_360px]">
-        <div className="min-w-0 space-y-16">
-          <Block id="bridge" eyebrow="The bridge" title="From the crypto to your share">
-            <Bridge row={row} price={price} />
-          </Block>
-
-          <Block id="lenses" eyebrow="Three lenses" title="How much each assumption costs" aside="Select a row to use that lens everywhere.">
-            <LensLadder row={row} lenses={lenses} />
-            {row.capital ? <CapitalSource row={row} /> : null}
-          </Block>
-
-          {hasMarket && (
-            <Block id="exit" eyebrow="Exit check" title="What you could actually sell for">
-              <ExitCheck row={row} token={token!} view={view} />
-            </Block>
-          )}
-
-          {detail.history && (
-            <Block id="history" eyebrow="Over time" title="How the multiple has moved" aside="Basic lens, 180 days">
-              <HistoryChart points={detail.history} symbol={token?.symbol ?? row.ticker} />
-              {detail.historyNote && <p className="mt-3 text-xs leading-relaxed text-faint">{detail.historyNote}</p>}
-            </Block>
-          )}
-
-          <Block id="risks" eyebrow="The risk column" title="Why this number might deserve to be what it is">
-            <Risks row={row} token={token} />
-          </Block>
-
-          {detail.transactions.length > 0 && (
-            <Block id="purchases" eyebrow="Disclosed purchases" title={`Every change to the ${lead.symbol} balance`}>
-              <Purchases detail={detail} />
-            </Block>
-          )}
-
-          <Block id="markets" eyebrow="Markets" title="Where this share trades on Solana">
-            <Venues detail={detail} />
-          </Block>
-        </div>
-
-        <aside className="space-y-5 lg:sticky lg:top-20 lg:self-start">
-          {hasMarket && <TradePanel row={row} token={token!} />}
-          <div className="card p-5 text-[13px] leading-relaxed text-muted">
-            <p className="eyebrow mb-2.5">Freshness</p>
-            <p>
-              Holdings last changed <span className="num text-fg">{shortDate(row.holdingsAsOf)}</span>.
-            </p>
-            {row.capital && (
-              <p className="mt-1.5">
-                Capital structure as of <span className="num text-fg">{shortDate(row.capital.asOf)}</span>.
-              </p>
-            )}
-            <p className="mt-1.5">Prices refresh every few seconds.</p>
-            <p className="mt-3 text-xs text-faint">Data by CoinGecko API. Quotes by Jupiter.</p>
-          </div>
-        </aside>
+      {/* Tabs */}
+      <div role="tablist" aria-label="Company detail" className="no-scrollbar sticky top-14 z-30 -mx-4 mt-9 flex gap-1 overflow-x-auto border-b border-line bg-bg/85 px-4 backdrop-blur-xl sm:-mx-6 sm:px-6">
+        {tabs.map((t) => {
+          const on = t.id === tab;
+          return (
+            <button
+              key={t.id}
+              role="tab"
+              id={`tab-${t.id}`}
+              aria-selected={on}
+              aria-controls={`panel-${t.id}`}
+              onClick={() => setTab(t.id)}
+              className={cn("relative shrink-0 px-3 py-3.5 text-sm transition-colors", on ? "text-fg" : "text-muted hover:text-fg")}
+            >
+              {t.label}
+              {on && <motion.span layoutId="company-tab" className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-fg" transition={{ type: "spring", stiffness: 500, damping: 40 }} />}
+            </button>
+          );
+        })}
       </div>
+
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.div
+          key={tab}
+          role="tabpanel"
+          id={`panel-${tab}`}
+          aria-labelledby={`tab-${tab}`}
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -6 }}
+          transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+          className="mt-7 min-h-[420px]"
+        >
+          {tab === "overview" && (
+            <div className="grid gap-5 lg:grid-cols-[1.15fr_1fr]">
+              <Panel title="From the crypto to your share" description="What the company holds, what is paid out first, and what is left for each share.">
+                <Bridge row={row} price={price} />
+                <MoreLink onClick={() => setTab("backing")}>See all three lenses</MoreLink>
+              </Panel>
+              <div className="space-y-5">
+                <Panel title="At a glance">
+                  <dl className="divide-y divide-line text-sm">
+                    <Fact label="Crypto held" value={`${amount(lead.amount)} ${lead.symbol}`} note={usdCompact(row.cryptoValueUsd)} />
+                    <Fact label="Behind each share" value={lead.perShare ? `${amount(lead.perShare, lead.perShare < 0.01 ? 6 : 4)} ${lead.symbol}` : "—"} />
+                    <Fact label="Debt and preferred ahead of you" value={cap ? (liabilities > 0 ? usdCompact(liabilities) : "None recorded") : "Not reviewed"} note={cap && liabilities > 0 ? `${((liabilities / row.cryptoValueUsd) * 100).toFixed(0)}% of crypto` : undefined} tone={liabilities > row.cryptoValueUsd ? "bad" : undefined} />
+                    <Fact label="Shares still to come" value={dilution !== null ? `+${(dilution * 100).toFixed(0)}%` : cap ? "Not disclosed" : "Not reviewed"} />
+                    <Fact label="Token against listed share" value={hasMarket ? pct(token!.vsShare) : "—"} note={row.share.price ? `share ${usd(row.share.price)}` : undefined} />
+                  </dl>
+                </Panel>
+                {hasMarket && (
+                  <Panel title="Before you size a position" description={`${token!.symbol} has ${usdCompact(token!.liquidityUsd)} of on-chain liquidity. See what your size would really fetch.`}>
+                    <button type="button" onClick={() => setTab("exit")} className="inline-flex h-10 items-center rounded-full bg-fg px-4 text-sm font-medium text-bg transition-opacity hover:opacity-90">
+                      Run the exit check
+                    </button>
+                  </Panel>
+                )}
+              </div>
+            </div>
+          )}
+
+          {tab === "backing" && (
+            <div className="grid gap-5 lg:grid-cols-2">
+              <Panel title="From the crypto to your share" description="Every bar is drawn to the same dollar scale.">
+                <Bridge row={row} price={price} />
+              </Panel>
+              <Panel title="Three lenses" description="Each row is stricter than the one above. Select one to use it everywhere.">
+                <LensLadder row={row} lenses={lenses} />
+                {cap ? <CapitalSource row={row} /> : null}
+              </Panel>
+            </div>
+          )}
+
+          {tab === "exit" && hasMarket && (
+            <div className="grid gap-5 lg:grid-cols-[1fr_360px]">
+              <Panel title="What you could actually sell for" description="Live routed quotes across every Solana venue, restated as what you would keep per $1.00 of backing.">
+                <ExitCheck row={row} token={token!} view={view} />
+              </Panel>
+              <TradePanel row={row} token={token!} />
+            </div>
+          )}
+
+          {tab === "history" && (
+            <div className="space-y-5">
+              <Panel title="How the multiple has moved" description="Basic lens, last 180 days. The dashed line is where price equals backing.">
+                {detail.history ? (
+                  <>
+                    <HistoryChart points={detail.history} symbol={token?.symbol ?? row.ticker} />
+                    {detail.historyNote && <p className="mt-3 text-xs leading-relaxed text-faint">{detail.historyNote}</p>}
+                  </>
+                ) : (
+                  <p className="py-10 text-center text-sm text-muted">History is still loading, or this company holds more than one reserve asset and has no single price series to chart.</p>
+                )}
+              </Panel>
+              {detail.transactions.length > 0 && (
+                <Panel title={`Every change to the ${lead.symbol} balance`} description="Disclosed purchases and sales, each linked to its announcement.">
+                  <Purchases detail={detail} />
+                </Panel>
+              )}
+            </div>
+          )}
+
+          {tab === "risks" && (
+            <Panel title="Why this number might deserve to be what it is" description="The five things every figure on this page depends on, with this company's own numbers.">
+              <Risks row={row} token={token} />
+            </Panel>
+          )}
+
+          {tab === "markets" && (
+            <div className="grid gap-5 lg:grid-cols-[1fr_320px]">
+              <Panel title="Where this share trades on Solana">
+                <Venues detail={detail} />
+              </Panel>
+              <Panel title="Freshness">
+                <div className="space-y-1.5 text-sm leading-relaxed text-muted">
+                  <p>
+                    Holdings last changed <span className="num text-fg">{shortDate(row.holdingsAsOf)}</span>.
+                  </p>
+                  {cap && (
+                    <p>
+                      Capital structure as of <span className="num text-fg">{shortDate(cap.asOf)}</span>.
+                    </p>
+                  )}
+                  <p>Prices refresh every few seconds.</p>
+                  <p className="pt-2 text-xs text-faint">Data by CoinGecko API. Quotes by Jupiter.</p>
+                </div>
+              </Panel>
+            </div>
+          )}
+        </motion.div>
+      </AnimatePresence>
     </>
   );
 }
 
-function Block({ id, eyebrow, title, aside, children }: { id: string; eyebrow: string; title: string; aside?: string; children: React.ReactNode }) {
+/* ---------- building blocks ---------- */
+
+function Panel({ title, description, children }: { title: string; description?: string; children: React.ReactNode }) {
   return (
-    <Reveal>
-      <section id={id} className="scroll-mt-32">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-2">
-          <div>
-            <p className="eyebrow">{eyebrow}</p>
-            <h2 className="display mt-2 text-[1.9rem] sm:text-[2.2rem]">{title}</h2>
-          </div>
-          {aside && <p className="text-xs text-faint">{aside}</p>}
-        </div>
-        {children}
-      </section>
-    </Reveal>
+    <section className="card p-6 sm:p-7">
+      <h2 className="text-[17px] font-semibold tracking-[-0.02em] text-fg">{title}</h2>
+      {description && <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-muted">{description}</p>}
+      <div className="mt-6">{children}</div>
+    </section>
+  );
+}
+
+function Stat({ label, hint, children }: { label: string; hint?: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <div className="card flex flex-col justify-between p-5">
+      <dt className="flex items-center gap-1.5 text-[13px] text-muted">
+        {label}
+        {hint && <Hint>{hint}</Hint>}
+      </dt>
+      <dd className="mt-4 text-[1.7rem] font-semibold leading-none tracking-[-0.03em] text-fg">{children}</dd>
+    </div>
+  );
+}
+
+function Sub({ children, tone }: { children: React.ReactNode; tone?: "up" | "down" }) {
+  return <span className={cn("num mt-2 block text-xs font-normal tracking-normal", tone === "up" ? "text-discount" : tone === "down" ? "text-premium" : "text-faint")}>{children}</span>;
+}
+
+function Fact({ label, value, note, tone }: { label: string; value: string; note?: string; tone?: "bad" }) {
+  return (
+    <div className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0">
+      <dt className="text-muted">{label}</dt>
+      <dd className="text-right">
+        <span className={cn("num", tone === "bad" ? "text-premium" : "text-fg")}>{value}</span>
+        {note && <span className="num ml-2 text-xs text-faint">{note}</span>}
+      </dd>
+    </div>
+  );
+}
+
+function MoreLink({ onClick, children }: { onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button type="button" onClick={onClick} className="group mt-6 inline-flex items-center gap-1.5 text-sm text-fg">
+      <span className="border-b border-line-strong pb-0.5 transition-colors group-hover:border-fg">{children}</span>
+      <ArrowUpRight className="size-3.5" />
+    </button>
   );
 }
 
@@ -507,11 +610,11 @@ function CompanySkeleton({ name, ticker }: { name: string; ticker: string }) {
       <div className="mt-6 flex items-center gap-4">
         <Monogram ticker={ticker} className="size-14 rounded-2xl text-xs" />
         <div>
-          <h1 className="display text-[2.4rem] sm:text-[3rem]">{name}</h1>
+          <h1 className="display text-[2.05rem] sm:text-[2.5rem]">{name}</h1>
           <span className="skeleton mt-2 block h-4 w-40" />
         </div>
       </div>
-      <div className="mt-8 grid gap-5 lg:grid-cols-[1.35fr_1fr]">
+      <div className="mt-7 grid gap-4 lg:grid-cols-[1.15fr_1fr]">
         <div className="card h-[340px] p-9">
           <span className="skeleton block h-3 w-48" />
           <span className="skeleton mt-8 block h-20 w-64" />

@@ -27,7 +27,7 @@ export default function MethodologyPage() {
     <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="max-w-3xl">
         <p className="eyebrow">Methodology</p>
-        <h1 className="display mt-3 text-[2.6rem] sm:text-[3.6rem]">
+        <h1 className="display mt-3 text-[2.2rem] sm:text-[3rem]">
           How the numbers are made, and <em className="text-lens">what they leave out.</em>
         </h1>
         <p className="mt-5 text-[17px] leading-relaxed text-muted">
@@ -226,7 +226,7 @@ export default function MethodologyPage() {
 function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
   return (
     <section aria-labelledby={id}>
-      <h2 id={id} className="display mb-6 text-[2rem] text-fg sm:text-[2.4rem]">
+      <h2 id={id} className="display mb-6 text-[1.7rem] text-fg sm:text-[2.05rem]">
         {title}
       </h2>
       <div className="space-y-5">{children}</div>

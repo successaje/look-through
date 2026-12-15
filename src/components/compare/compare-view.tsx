@@ -85,7 +85,7 @@ export function CompareView() {
     <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="max-w-2xl">
         <p className="eyebrow">Compare</p>
-        <h1 className="display mt-3 text-[2.6rem] sm:text-[3.4rem]">
+        <h1 className="display mt-3 text-[2.2rem] sm:text-[2.85rem]">
           Two shares, <em className="text-lens">one lens.</em>
         </h1>
         <p className="mt-4 text-[15px] leading-relaxed text-muted">Put any two treasury companies side by side. Same lens, same exit size, live prices. The link in your address bar always opens this exact pair.</p>

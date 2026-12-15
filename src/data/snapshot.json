@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:47:18.363Z",
+  "generatedAt": "2026-12-15T04:49:14.697Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -6023,6 +6023,621 @@
           "balance": 514,
           "valueUsd": null,
           "sourceUrl": "https://www.riotplatforms.com/investors/sec-filings/all-sec-filings/content/0001558370-23-002704/0001558370-23-002704.pdf"
+        }
+      ]
+    },
+    "bitfufu": {
+      "capturedAt": "2026-12-15T04:47:12.664Z",
+      "name": "BITFUFU",
+      "symbol": "FUFU.US",
+      "website": "https://www.bitfufu.com/",
+      "twitter": "BitFuFuOfficial",
+      "mNav": 1.82,
+      "treasuryPerShareUsd": 0.4908335244758924,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 1830,
+          "amountPerShare": 0.000010977804439112178,
+          "shareOfSupplyPct": 0.009,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1772668800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 34,
+          "balance": 1830,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/03/05/3250129/0/en/BitFuFu-Announces-February-2026-Bitcoin-Production-and-Operational-Updates.html"
+        },
+        {
+          "date": 1770249600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 16,
+          "balance": 1796,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/02/05/3232973/0/en/BitFuFu-Announces-January-2026-Bitcoin-Production-and-Operational-Updates.html?_gl=1*1ycbd2b*_up*MQ..*_ga*MTA0MzQzOTYyNS4xNzc1NzI3NDI4*_ga_B6167QB2TF*czE3NzU3Mjc0MjckbzEkZzAkdDE3NzU3Mjc1NDUkajYwJGwwJGgw*_ga_ERWPGTJ5X8*czE3NzU3Mjc0MjckbzEkZzAkdDE3NzU3Mjc1NDUkajYwJGwwJGgw"
+        },
+        {
+          "date": 1767744000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 16,
+          "balance": 1780,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/01/07/3214474/0/en/BitFuFu-Announces-December-2025-Bitcoin-Production-and-Operational-Updates.html?_gl=1*1tajny*_up*MQ..*_ga*MTc0OTM0NDI3MS4xNzY3NzkwOTY1*_ga_ERWPGTJ5X8*czE3Njc3OTA5NjQkbzEkZzAkdDE3Njc3OTA5NjQkajYwJGwwJGgw"
+        },
+        {
+          "date": 1764892800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -189,
+          "balance": 1764,
+          "valueUsd": null,
+          "sourceUrl": "https://www.bitfufu.com/news/NEW101063"
+        },
+        {
+          "date": 1762300800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -6,
+          "balance": 1953,
+          "valueUsd": null,
+          "sourceUrl": "https://www.bitfufu.com/news/NEW100963"
+        },
+        {
+          "date": 1759708800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 60,
+          "balance": 1959,
+          "valueUsd": null,
+          "sourceUrl": "https://www.bitfufu.com/news/NEW100903"
+        },
+        {
+          "date": 1756944000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 107,
+          "balance": 1899,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitFuFuOfficial/status/1963592929995608431"
+        },
+        {
+          "date": 1755216000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 83,
+          "balance": 1792,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitFuFuOfficial/status/1956311508880879651"
+        },
+        {
+          "date": 1748649600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -199,
+          "balance": 1709,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitfufu.com/details/?i=146062"
+        },
+        {
+          "date": 1745971200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 61,
+          "balance": 1908,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1921158/000121390025040833/ea024138301ex99-1_bitfufu.htm"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 47,
+          "balance": 1847,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1921158/000121390025030113/ea023767401ex99-1_bitfufu.htm"
+        },
+        {
+          "date": 1741564800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 58,
+          "balance": 1800,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/03/06/3038238/0/en/BitFuFu-Announces-February-2025-Bitcoin-Mining-and-Operation-Updates.html"
+        },
+        {
+          "date": 1738886400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22,
+          "balance": 1742,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitFuFuOfficial/status/1887759121451262463"
+        },
+        {
+          "date": 1736121600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 56,
+          "balance": 1720,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/01/06/3004543/0/en/BitFuFu-Announces-December-2024-Production-and-Mining-Operations-Update.html"
+        },
+        {
+          "date": 1733356800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1664,
+          "balance": 1664,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2024/12/05/2992158/0/en/BitFuFu-Reports-Company-Owns-1-664-BTC-Highlighting-Leadership-in-Bitcoin-Self-Mining-and-Cloud-Mining-Solutions.html"
+        }
+      ]
+    },
+    "cipher-mining": {
+      "capturedAt": "2026-12-15T04:47:28.060Z",
+      "name": "Cipher Digital Inc (formerly Cipher Mining)",
+      "symbol": "CIFR.US",
+      "website": "https://www.ciphermining.com/",
+      "twitter": "CipherInc",
+      "mNav": 36.92,
+      "treasuryPerShareUsd": 0.161578438258362,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 1500,
+          "amountPerShare": 0.0000036141965641037995,
+          "shareOfSupplyPct": 0.007,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1759795200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 86,
+          "balance": 1500,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-september-2025-operational-update"
+        },
+        {
+          "date": 1756944000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 195,
+          "balance": 1414,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-august-2025-operational-update"
+        },
+        {
+          "date": 1754352000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 156,
+          "balance": 1219,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-july-2025-operational-update"
+        },
+        {
+          "date": 1751414400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 97,
+          "balance": 1063,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/CipherInc/status/1940371937546412461"
+        },
+        {
+          "date": 1748649600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 111,
+          "balance": 966,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-may-2025-operational-update"
+        },
+        {
+          "date": 1745971200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -179,
+          "balance": 855,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-april-2025-operational-update"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2,
+          "balance": 1034,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-march-2025-operational-update"
+        },
+        {
+          "date": 1740700800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -59,
+          "balance": 1032,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-february-2025-operational-update"
+        },
+        {
+          "date": 1738281600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -253,
+          "balance": 1091,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-january-2025-operational-update"
+        },
+        {
+          "date": 1736208000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -39,
+          "balance": 1344,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-december-2024-operational-update"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -45,
+          "balance": 1383,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-november-2024-operational-update"
+        },
+        {
+          "date": 1730332800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -84,
+          "balance": 1428,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-october-2024-operational-update"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -772,
+          "balance": 1512,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 14,
+          "balance": 2284,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1722384000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 61,
+          "balance": 2270,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 67,
+          "balance": 2209,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 109,
+          "balance": 2142,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1714435200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 292,
+          "balance": 2033,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 308,
+          "balance": 1741,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1709251200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 301,
+          "balance": 1433,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.ciphermining.com/news-releases/news-release-details/cipher-mining-announces-february-2024-operational-update"
+        },
+        {
+          "date": 1704067200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 667,
+          "balance": 1132,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1677628800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 465,
+          "balance": 465,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2023/03/01/2618733/0/en/Cipher-Mining-Announces-February-2023-Operational-Update.html"
+        }
+      ]
+    },
+    "core-scientific": {
+      "capturedAt": "2026-12-15T04:47:43.386Z",
+      "name": "Core Scientific",
+      "symbol": "CORZ.US",
+      "website": "https://corescientific.com/",
+      "twitter": "Core_Scientific",
+      "mNav": 102.94,
+      "treasuryPerShareUsd": 0.11797391951723711,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 848,
+          "amountPerShare": 0.000002638949399390054,
+          "shareOfSupplyPct": 0.004,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1782777600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 235,
+          "balance": 848,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000014/core-20260630.htm"
+        },
+        {
+          "date": 1772496000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1924,
+          "balance": 613,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-26-013305/core-20251231.htm"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 421,
+          "balance": 2537,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-26-013305/core-20251231.htm"
+        },
+        {
+          "date": 1761264000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 504,
+          "balance": 2116,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-25-046272/core-20250930.htm"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 635,
+          "balance": 1612,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001839341/000162828025039284/core-20250630.htm"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 721,
+          "balance": 977,
+          "valueUsd": null,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001839341/000162828025023242/core-20250331.htm"
+        },
+        {
+          "date": 1735603200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 235,
+          "balance": 256,
+          "valueUsd": 24691000,
+          "sourceUrl": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-25-008302/0001628280-25-008302.pdf"
+        },
+        {
+          "date": 1696032000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10.58,
+          "balance": 21.02,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1688083200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10.44,
+          "balance": 10.44,
+          "valueUsd": 400000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001839341/df20556a-0bd0-4e71-801a-c2429e2929f4.pdf"
+        },
+        {
+          "date": 1680220800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -43.55,
+          "balance": 0,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001839341/2d612985-e4bf-45f2-a9d7-a188eb346339.pdf"
+        },
+        {
+          "date": 1672444800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -18.45,
+          "balance": 43.55,
+          "valueUsd": 700000,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001839341/262eca9b-e780-40f9-90fe-7d97f6194096.pdf"
+        },
+        {
+          "date": 1667174400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -989,
+          "balance": 62,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001839341/26d72c96-f9a9-49d3-9d39-a20134b6e780.pdf"
+        },
+        {
+          "date": 1664496000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -358,
+          "balance": 1051,
+          "valueUsd": null,
+          "sourceUrl": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001839341/c395b04d-dd9b-43a9-ba3a-61c163fc7718.pdf"
+        },
+        {
+          "date": 1661904000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 204,
+          "balance": 1409,
+          "valueUsd": null,
+          "sourceUrl": "https://www.businesswire.com/news/home/20220906005393/en/Core-Scientific-Announces-August-Updates"
+        },
+        {
+          "date": 1659225600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -754,
+          "balance": 1205,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1656547200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -7659,
+          "balance": 1959,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1651276800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1121,
+          "balance": 9618,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1648684800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1142,
+          "balance": 8497,
+          "valueUsd": null,
+          "sourceUrl": "https://www.businesswire.com/news/home/20220512006011/en/"
+        },
+        {
+          "date": 1646006400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 982,
+          "balance": 7355,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1643587200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1073,
+          "balance": 6373,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 5300,
+          "balance": 5300,
+          "valueUsd": null,
+          "sourceUrl": null
+        }
+      ]
+    },
+    "figma": {
+      "capturedAt": "2026-12-15T04:49:14.696Z",
+      "name": "Figma",
+      "symbol": "FIG.US",
+      "website": "https://www.figma.com/",
+      "twitter": "figma",
+      "mNav": null,
+      "treasuryPerShareUsd": 0.07054232014221593,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 842.6,
+          "amountPerShare": 0.0000015808333802367685,
+          "shareOfSupplyPct": 0.004,
+          "entryValueUsd": 55000000,
+          "averageEntryUsd": 65274.15143603133
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 842.6,
+          "balance": 842.6,
+          "valueUsd": 55000000,
+          "sourceUrl": ""
         }
       ]
     }

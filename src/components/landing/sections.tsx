@@ -21,7 +21,7 @@ export function RiskColumn() {
       <div className="mx-auto grid max-w-[1280px] gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:py-28">
         <Reveal className="lg:sticky lg:top-24 lg:self-start">
           <p className="eyebrow">The risk column</p>
-          <h2 className="display mt-3 text-[2.4rem] sm:text-[3.2rem]">Why a discount is not free money.</h2>
+          <h2 className="display mt-3 text-[2.05rem] sm:text-[2.7rem]">Why a discount is not free money.</h2>
           <p className="mt-5 max-w-md text-[16px] leading-relaxed text-muted">
             Every figure in Look-Through sits beside the reasons it might deserve to be what it is. These five are shown on every company page, with that company&apos;s own numbers.
           </p>
@@ -54,7 +54,7 @@ export function BoardPreview() {
         <Reveal className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
             <p className="eyebrow">Live now</p>
-            <h2 className="display mt-3 text-[2.4rem] sm:text-[3.2rem]">The largest treasuries you can hold on Solana.</h2>
+            <h2 className="display mt-3 text-[2.05rem] sm:text-[2.7rem]">The largest treasuries you can hold on Solana.</h2>
           </div>
           <LensSwitch />
         </Reveal>
@@ -85,7 +85,7 @@ export function HowItWorks() {
       <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:py-28">
         <Reveal className="max-w-2xl">
           <p className="eyebrow">How it works</p>
-          <h2 className="display mt-3 text-[2.4rem] sm:text-[3.2rem]">Four questions, answered in order.</h2>
+          <h2 className="display mt-3 text-[2.05rem] sm:text-[2.7rem]">Four questions, answered in order.</h2>
         </Reveal>
         <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
           {PIPELINE.map((p, i) => (
@@ -109,7 +109,7 @@ export function ClosingCta() {
     <section className="border-t border-line">
       <div className="mx-auto max-w-[1280px] px-4 py-24 text-center sm:px-6 lg:py-32">
         <Reveal>
-          <h2 className="display mx-auto max-w-3xl text-[2.8rem] sm:text-[4rem]">
+          <h2 className="display mx-auto max-w-3xl text-[2.4rem] sm:text-[3.3rem]">
             Look before you <em className="text-lens">leap through.</em>
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-[16px] leading-relaxed text-muted">Pick a company, choose your lens, and check your exit before you sign anything.</p>

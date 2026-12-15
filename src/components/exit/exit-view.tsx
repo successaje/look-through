@@ -64,7 +64,7 @@ export function ExitView() {
     <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="max-w-2xl">
         <p className="eyebrow">Exit check</p>
-        <h1 className="display mt-3 text-[2.6rem] sm:text-[3.4rem]">
+        <h1 className="display mt-3 text-[2.2rem] sm:text-[2.85rem]">
           The price you see is not the price you <em className="text-lens">get.</em>
         </h1>
         <p className="mt-4 text-[15px] leading-relaxed text-muted">
@@ -157,7 +157,7 @@ function ActivePanel({ holding }: { holding: Holding }) {
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <p className="eyebrow">{row.name}</p>
-          <h2 className="display mt-2 text-[2rem]">
+          <h2 className="display mt-2 text-[1.7rem]">
             {token.symbol} at <span className="num text-[1.7rem]">{usd(token.price, { precise: true })}</span>
           </h2>
         </div>
