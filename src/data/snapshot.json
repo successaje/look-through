@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:52:01.717Z",
+  "generatedAt": "2026-12-15T04:54:03.861Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
@@ -7017,6 +7017,312 @@
           "balance": 1787,
           "valueUsd": null,
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821534/000114036124010148/ny20022043x1_1012g.htm#tFS"
+        }
+      ]
+    },
+    "figure-technology-solutions": {
+      "capturedAt": "2026-12-15T04:53:33.203Z",
+      "name": "Figure Technology Solutions",
+      "symbol": "FIGR.US",
+      "website": "https://www.figure.com/",
+      "twitter": "figure",
+      "mNav": null,
+      "treasuryPerShareUsd": 0.10326680555904795,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 527,
+          "amountPerShare": 0.000002312011932964815,
+          "shareOfSupplyPct": 0.003,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 527,
+          "balance": 527,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.figure.com/static-files/e17832b0-c23d-46d5-b23b-48bc33d7c027"
+        }
+      ]
+    },
+    "rumble": {
+      "capturedAt": "2026-12-15T04:53:48.541Z",
+      "name": "RUM Group Inc (formerly Rumble)",
+      "symbol": "RUM.US",
+      "website": "https://corp.rumble.com/",
+      "twitter": "rumblevideo",
+      "mNav": null,
+      "treasuryPerShareUsd": 0.023512738887930613,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 210.8,
+          "amountPerShare": 5.269736513174342e-7,
+          "shareOfSupplyPct": 0.001,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1746662400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 22.82,
+          "balance": 210.8,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/chrispavlovski/status/1920573753332826279"
+        },
+        {
+          "date": 1741737600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 188,
+          "balance": 188,
+          "valueUsd": 17100000,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/03/12/3041366/0/en/Rumble-Announces-Purchases-of-17-1-Million-in-Bitcoin-in-Accordance-with-Previously-Announced-Bitcoin-Treasury-Strategy.html"
+        }
+      ]
+    },
+    "hive-digital-technologies": {
+      "capturedAt": "2026-12-15T04:54:03.860Z",
+      "name": "HIVE Digital Technologies",
+      "symbol": "HIVE.US",
+      "website": "https://www.hivedigitaltechnologies.com/",
+      "twitter": "HIVEDigitalTech",
+      "mNav": 47.6,
+      "treasuryPerShareUsd": 0.02681894722141437,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 166,
+          "amountPerShare": 6.00970241112157e-7,
+          "shareOfSupplyPct": 0.001,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1780358400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -315,
+          "balance": 166,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hivedigitaltechnologies.com/static/hivesite/filings/000106299326002973/form10k.htm"
+        },
+        {
+          "date": 1767139200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 271,
+          "balance": 481,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hivedigitaltechnologies.com/medias/uploads/2025-12-31_HIVE_Digital_Interim_FS.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -225,
+          "balance": 210,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hivedigitaltechnologies.com/medias/uploads/2025-09-30_HIVE_Digital_Interim_FS.pdf"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1766,
+          "balance": 435,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hivedigitaltechnologies.com/medias/uploads/HIVE_Digital_F2025_Q1.pdf"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -419,
+          "balance": 2201,
+          "valueUsd": null,
+          "sourceUrl": "https://hivedigitaltechnologies.com/news/hive-digital-technologies-announces-energization-and-commencement-of-operations-at-yguazu-site-and-march-2025-production-results/"
+        },
+        {
+          "date": 1740700800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -185,
+          "balance": 2620,
+          "valueUsd": null,
+          "sourceUrl": "https://hivedigitaltechnologies.com/news/hive-digital-technologies-announces-february-2025-production-results-and-strategic-milestones/"
+        },
+        {
+          "date": 1739318400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 148,
+          "balance": 2805,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/HIVEDigitalTech/status/1889555805281910911"
+        },
+        {
+          "date": 1738800000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -148,
+          "balance": 2657,
+          "valueUsd": null,
+          "sourceUrl": "https://www.tipranks.com/news/the-fly/hive-digital-announces-102-bitcoin-produced-in-january"
+        },
+        {
+          "date": 1736294400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 92,
+          "balance": 2805,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/HIVEDigitalTech/status/1877046879042810069"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 109,
+          "balance": 2713,
+          "valueUsd": null,
+          "sourceUrl": "https://hivedigitaltechnologies.com/news/hive-digital-technologies-announces-november-2024-production-results-and-strategic-milestones/"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 0,
+          "balance": 2713,
+          "valueUsd": null,
+          "sourceUrl": "https://www.proactiveinvestors.com/companies/news/1062413/hive-digital-technologies-grows-bitcoin-holdings-expands-mining-fleet-during-november-1062413.html"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 37,
+          "balance": 2604,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 71,
+          "balance": 2567,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 45,
+          "balance": 2496,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 164,
+          "balance": 2451,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 217,
+          "balance": 2287,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1708473600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 131,
+          "balance": 2070,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1706659200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -18,
+          "balance": 1939,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1685577600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -394.1,
+          "balance": 1957,
+          "valueUsd": null,
+          "sourceUrl": "https://hivedigitaltechnologies.com/investors/presentation/"
+        },
+        {
+          "date": 1672444800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -233.6,
+          "balance": 2351,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hiveblockchain.com/medias/uploads/2022Q3-FS.pdf"
+        },
+        {
+          "date": 1648684800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2264,
+          "balance": 2585,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hiveblockchain.com/medias/uploads/2022_03-31_HIVE_FS_v36_clean_and_final.pdf"
+        },
+        {
+          "date": 1617148800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 185.7,
+          "balance": 320.7,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hiveblockchain.com/medias/uploads/2021_03-31_HIVE_FS_FINAL_w_report.pdf"
+        },
+        {
+          "date": 1585612800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 74.96,
+          "balance": 135,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hiveblockchain.com/medias/uploads/HIVEFS_qTAflZC.pdf"
+        },
+        {
+          "date": 1553990400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 60.07,
+          "balance": 60.07,
+          "valueUsd": null,
+          "sourceUrl": "https://www.hiveblockchain.com/medias/uploads/FS_IS4O3hb.pdf"
         }
       ]
     }

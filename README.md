@@ -4,6 +4,8 @@
 
 Public companies hold millions of SOL, BTC and ETH, and their shares now trade on Solana as tokens, around the clock. Look-Through shows what each share is backed by, what ranks ahead of you, and what you could actually sell it for.
 
+**Live app: https://look-through-psi.vercel.app**
+
 Built for [Long Tail](https://superteam.fun/earn/hackathon/long-tail/), the CoinGecko API hackathon on Solana (Trading & Financial Markets track).
 
 ![Landing page: a share certificate with a lens revealing the SOL behind it](docs/screenshots/landing.png)
@@ -51,7 +53,7 @@ cp .env.example .env.local   # add a CoinGecko key (see below)
 pnpm dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000. A judge can also use the live app above without any setup.
 
 ```bash
 pnpm test        # unit tests for the look-through math
