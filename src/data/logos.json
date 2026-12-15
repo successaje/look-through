@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-15T09:29:17.247Z",
+  "source": "CoinGecko API",
+  "companies": {
+    "MSTR": "https://coin-images.coingecko.com/coins/images/102174826/large/MSTR.png?1785231700",
+    "BMNR": "https://coin-images.coingecko.com/coins/images/69618/large/Ticker_BMNRx__Company_Name_Bitmine_xStock__size_200x200.png?1759233186",
+    "ASST": "https://coin-images.coingecko.com/coins/images/102179933/large/asston.png?1793361245",
+    "SBET": "https://coin-images.coingecko.com/coins/images/69639/large/Ticker_SBETx__Company_Name_SharpLink_Gaming__size_200x200.png?1759233651",
+    "GLXY": "https://coin-images.coingecko.com/coins/images/69621/large/Ticker_GLXYx__Company_Name_Galaxy_Digital__size_200x200.png?1759233208",
+    "BLSH": "https://coin-images.coingecko.com/coins/images/69620/large/Ticker_BLSHx__Company_Name_XXX__size_200x200.png?1759233203",
+    "COIN": "https://coin-images.coingecko.com/coins/images/102174825/large/COIN.png?1785007469",
+    "MARA": "https://coin-images.coingecko.com/coins/images/69623/large/Ticker_MARAx__Company_Name_MARA__size_200x200.png?1759233240",
+    "HUT": "https://coin-images.coingecko.com/coins/images/102173872/large/huton_160x160.png?1781494386",
+    "TSLA": "https://coin-images.coingecko.com/coins/images/102174829/large/TSLA.png?1785008430",
+    "FWDI": "https://coin-images.coingecko.com/coins/images/102178922/large/FWDI.png?1790689178",
+    "DJT": "https://coin-images.coingecko.com/coins/images/102178274/large/djt.png?1789233445",
+    "XYZ": "https://coin-images.coingecko.com/coins/images/102176468/large/XYZx.png?1787823083",
+    "GEMI": "https://coin-images.coingecko.com/coins/images/71423/large/gemion_160x160.png?1767882038",
+    "BTGO": "https://coin-images.coingecko.com/coins/images/102171953/large/Ticker_BTGOx__Company_Name_Bitgo_holdings_Inc.__Size_64x64.png?1770653044",
+    "BTBT": "https://coin-images.coingecko.com/coins/images/69657/large/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843",
+    "DFDV": "https://coin-images.coingecko.com/coins/images/66919/large/DFDVx.png?1751053171",
+    "HSDT": "https://coin-images.coingecko.com/coins/images/69632/large/Ticker_HSDTx__Company_Name_Helius_Medical_Technologies__size_200x200.png?1759233592",
+    "RIOT": "https://coin-images.coingecko.com/coins/images/69624/large/Ticker_RIOTx__Company_Name_Riot_Platforms__size_200x200.png?1759233241",
+    "FUFU": "https://coin-images.coingecko.com/coins/images/69637/large/Ticker_FUFUx__Company_Name_BitFuFu__size_200x200.png?1759233636",
+    "CIFR": "https://coin-images.coingecko.com/coins/images/71573/large/cifron_160x160.webp?1768404416",
+    "CORZ": "https://coin-images.coingecko.com/coins/images/102173871/large/corzon_160x160.png?1781494383",
+    "FIG": "https://coin-images.coingecko.com/coins/images/69662/large/Ticker_Figma__Company_Name_FIGx__size_200x200.png?1759233849",
+    "EXOD": "https://coin-images.coingecko.com/coins/images/102172486/large/exodon_160x160.png?1773507028",
+    "FIGR": "https://coin-images.coingecko.com/coins/images/71576/large/figron_160x160.webp?1768404918",
+    "RUM": "https://coin-images.coingecko.com/coins/images/102178792/large/RUM.png?1790313609",
+    "HIVE": "https://coin-images.coingecko.com/coins/images/102173923/large/hiveon_160x160.png?1781494532",
+    "CRCL": "https://coin-images.coingecko.com/coins/images/102174827/large/CRCL.png?1785008127",
+    "WULF": "https://coin-images.coingecko.com/coins/images/102178921/large/WULF.png?1790689175",
+    "GME": "https://coin-images.coingecko.com/coins/images/55607/large/Ticker_GME__Company_Name_gamestop__size_200x200_2x.png?1746858467",
+    "KEEL": "https://coin-images.coingecko.com/coins/images/102173922/large/keelon_160x160.png?1781494529",
+    "BTDR": "https://coin-images.coingecko.com/coins/images/102173921/large/btdron_160x160.png?1781494526"
+  },
+  "coins": {
+    "BTC": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+    "ETH": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+    "SOL": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756"
+  }
+}

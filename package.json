@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test src/lib/*.test.ts",
     "universe": "node scripts/build-universe.mjs",
+    "logos": "node scripts/build-logos.mjs",
     "snapshot": "node scripts/snapshot.mjs"
   },
   "dependencies": {

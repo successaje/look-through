@@ -1,6 +1,8 @@
 import { cn } from "@/lib/cn";
 import type { IssuerId } from "@/lib/types";
 import { Tooltip } from "./tooltip";
+import { LogoImage } from "./logo-image";
+import LOGOS from "@/data/logos.json";
 
 export const ISSUER: Record<IssuerId, { label: string; short: string; kind: string }> = {
   xstocks: { label: "xStocks", short: "xStocks", kind: "Tracker token backed 1:1 by shares held in custody. No shareholder rights." },
@@ -11,17 +13,21 @@ export const ISSUER: Record<IssuerId, { label: string; short: string; kind: stri
   dinari: { label: "Dinari", short: "Dinari", kind: "Tokenized share issued to eligible, verified investors." },
 };
 
-/** Deterministic monogram tile. No remote logos to break, and every company gets one. */
+/**
+ * A company's mark: its logo where CoinGecko has one, and a deterministic
+ * monogram tile otherwise, so every company always gets something.
+ */
 export function Monogram({ ticker, className }: { ticker: string; className?: string }) {
   let h = 0;
   for (const c of ticker) h = (h * 31 + c.charCodeAt(0)) % 360;
+  const src = (LOGOS.companies as Record<string, string>)[ticker];
   return (
     <span
       aria-hidden
-      className={cn("grid size-9 shrink-0 place-items-center rounded-[10px] border border-line text-xs font-semibold tracking-wide text-fg", className)}
+      className={cn("relative grid size-9 shrink-0 place-items-center overflow-hidden rounded-[10px] border border-line text-xs font-semibold tracking-wide text-fg", className)}
       style={{ background: `linear-gradient(135deg, oklch(0.7 0.09 ${h} / 0.22), oklch(0.7 0.09 ${(h + 50) % 360} / 0.06))` }}
     >
-      {ticker.slice(0, 4)}
+      <LogoImage src={src} fallback={ticker.slice(0, 4)} className="absolute inset-0 size-full bg-white object-cover" />
     </span>
   );
 }
@@ -48,7 +54,11 @@ export function ReserveChip({ symbol, className }: { symbol: string; className?:
   };
   return (
     <span className={cn("inline-flex items-center gap-1.5 text-xs text-muted", className)}>
-      <span className="size-1.5 rounded-full" style={{ background: tone[symbol] ?? "var(--fg-faint)" }} />
+      <LogoImage
+        src={(LOGOS.coins as Record<string, string>)[symbol]}
+        className="size-3.5 rounded-full"
+        fallback={<span className="size-1.5 rounded-full" style={{ background: tone[symbol] ?? "var(--fg-faint)" }} />}
+      />
       {symbol}
     </span>
   );
