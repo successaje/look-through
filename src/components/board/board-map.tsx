@@ -7,6 +7,7 @@ import type { CompanyRow } from "@/lib/types";
 import { pickLens } from "@/lib/hooks";
 import { LENS_COPY, useLens } from "@/lib/lens-context";
 import { perDollar, usdCompact } from "@/lib/format";
+import { multipleColor, multipleTone } from "@/lib/tone";
 
 const W = 1000;
 const H = 480;
@@ -97,48 +98,48 @@ export function BoardMap({ rows }: { rows: CompanyRow[] }) {
             <stop offset="1" stopColor="var(--discount)" stopOpacity="0" />
           </linearGradient>
           <linearGradient id="prem-side" x1="0" x2="1">
-            <stop offset="0" stopColor="var(--premium)" stopOpacity="0" />
-            <stop offset="1" stopColor="var(--premium)" stopOpacity="0.09" />
+            <stop offset="0" stopColor="var(--over)" stopOpacity="0" />
+            <stop offset="1" stopColor="var(--over)" stopOpacity="0.07" />
           </linearGradient>
         </defs>
 
         <rect x={PAD.l} y={PAD.t} width={parX - PAD.l} height={H - PAD.t - PAD.b} fill="url(#disc-side)" />
         <rect x={parX} y={PAD.t} width={W - PAD.r - parX} height={H - PAD.t - PAD.b} fill="url(#prem-side)" />
         <rect x={PAD.l} y={ly(THIN)} width={W - PAD.l - PAD.r} height={H - PAD.b - ly(THIN)} fill="url(#thin-hatch)" />
-        <text x={W - PAD.r - 8} y={H - PAD.b - 9} textAnchor="end" fontSize="11" fill="var(--caution)">
+        <text x={W - PAD.r - 8} y={H - PAD.b - 9} textAnchor="end" fontSize="12" fill="var(--caution)">
           Thin market: under $25K of liquidity
         </text>
 
         {[1_000, 10_000, 100_000, 1_000_000].map((v) => (
           <g key={v}>
             <line x1={PAD.l} x2={W - PAD.r} y1={ly(v)} y2={ly(v)} stroke="var(--line)" />
-            <text x={PAD.l - 10} y={ly(v) + 4} textAnchor="end" fontSize="11" fill="var(--fg-faint)" className="num">
+            <text x={PAD.l - 10} y={ly(v) + 4} textAnchor="end" fontSize="12" fill="var(--fg-faint)" className="num">
               {usdCompact(v)}
             </text>
           </g>
         ))}
         {[0.25, 0.5, 1, 2, 4].map((v) => (
-          <text key={v} x={lx(v)} y={H - PAD.b + 20} textAnchor="middle" fontSize="11" fill={v === 1 ? "var(--fg)" : "var(--fg-faint)"} className="num">
+          <text key={v} x={lx(v)} y={H - PAD.b + 20} textAnchor="middle" fontSize="12" fill={v === 1 ? "var(--fg)" : "var(--fg-faint)"} className="num">
             ${v.toFixed(2)}
             {v === 4 ? "+" : ""}
           </text>
         ))}
         <line x1={parX} x2={parX} y1={PAD.t - 6} y2={H - PAD.b} stroke="var(--fg-muted)" strokeDasharray="3 4" />
-        <text x={parX - 10} y={PAD.t + 8} textAnchor="end" fontSize="11" fill="var(--discount)">
+        <text x={parX - 10} y={PAD.t + 8} textAnchor="end" fontSize="12" fill="var(--discount)">
           ← Discount
         </text>
-        <text x={parX + 10} y={PAD.t + 8} fontSize="11" fill="var(--premium)">
+        <text x={parX + 10} y={PAD.t + 8} fontSize="12" fill="var(--fg-muted)">
           Premium →
         </text>
-        <text x={PAD.l} y={H - 6} fontSize="11" fill="var(--fg-faint)">
+        <text x={PAD.l} y={H - 6} fontSize="12" fill="var(--fg-faint)">
           You pay per $1.00 of backing · {LENS_COPY[lens].short.toLowerCase()} lens
         </text>
-        <text x={16} y={PAD.t + (H - PAD.t - PAD.b) / 2} fontSize="11" fill="var(--fg-faint)" textAnchor="middle" transform={`rotate(-90 16 ${PAD.t + (H - PAD.t - PAD.b) / 2})`}>
+        <text x={16} y={PAD.t + (H - PAD.t - PAD.b) / 2} fontSize="12" fill="var(--fg-faint)" textAnchor="middle" transform={`rotate(-90 16 ${PAD.t + (H - PAD.t - PAD.b) / 2})`}>
           On-chain liquidity
         </text>
 
         {dots.map((d, i) => {
-          const color = d.empty || (d.multiple ?? 2) >= 1 ? "var(--premium)" : "var(--discount)";
+          const color = multipleColor(d.multiple, d.empty);
           const on = hover === d.row.entityId;
           const dim = hover !== null && !on;
           return (
@@ -188,7 +189,7 @@ export function BoardMap({ rows }: { rows: CompanyRow[] }) {
           <dl className="mt-2.5 space-y-1.5">
             <div className="flex justify-between">
               <dt className="text-muted">You pay per $1.00</dt>
-              <dd className={`num ${active.empty || (active.multiple ?? 2) >= 1 ? "text-premium" : "text-discount"}`}>{active.empty ? "nothing left" : perDollar(active.multiple)}</dd>
+              <dd className={`num ${multipleTone(active.multiple, active.empty)}`}>{active.empty ? "nothing left" : perDollar(active.multiple)}</dd>
             </div>
             <div className="flex justify-between">
               <dt className="text-muted">Liquidity</dt>
@@ -199,7 +200,7 @@ export function BoardMap({ rows }: { rows: CompanyRow[] }) {
               <dd className="num text-fg">{usdCompact(active.row.cryptoValueUsd)}</dd>
             </div>
           </dl>
-          {active.row.kind !== "treasury" && <p className="mt-2 text-[11px] leading-snug text-faint">Mostly an operating business; the multiple is not a discount or premium in the usual sense.</p>}
+          {active.row.kind !== "treasury" && <p className="mt-2 text-xs leading-snug text-faint">Mostly an operating business; the multiple is not a discount or premium in the usual sense.</p>}
         </div>
       )}
 

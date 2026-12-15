@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState } from "react";
 import type { HistoryPoint } from "@/lib/types";
 import { multipleX, perDollar, shortDate, usd } from "@/lib/format";
+import { multipleTone } from "@/lib/tone";
 
 const W = 820;
 const H = 280;
@@ -57,7 +58,7 @@ export function HistoryChart({ points, symbol }: { points: HistoryPoint[]; symbo
         <p className="num text-sm text-muted">
           {shortDate(h.t)}
           <span className="mx-2 text-faint">·</span>
-          <span className={h.multiple < 1 ? "text-discount" : "text-premium"}>{perDollar(h.multiple)}</span>
+          <span className={multipleTone(h.multiple)}>{perDollar(h.multiple)}</span>
           <span className="text-faint"> per $1.00</span>
         </p>
         <p className="num text-xs text-faint">

@@ -34,7 +34,7 @@ export function DollarMeter({
           <motion.div
             key={animateKey}
             className="absolute inset-y-0 left-0 rounded-full"
-            style={{ background: discount ? "var(--discount)" : "var(--premium)" }}
+            style={{ background: discount ? "var(--discount)" : "var(--over)" }}
             initial={{ width: 0 }}
             animate={{ width: `${(clamped / DOMAIN) * 100}%` }}
             transition={{ type: "spring", stiffness: 90, damping: 20, mass: 0.9 }}
@@ -44,7 +44,7 @@ export function DollarMeter({
       </div>
       {/* The $1.00 tick */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[220%] w-px -translate-x-1/2 -translate-y-1/2 bg-fg/50" />
-      {over && <span className="absolute -right-3 top-1/2 -translate-y-1/2 text-[10px] text-premium">›</span>}
+      {over && <span className="absolute -right-3 top-1/2 -translate-y-1/2 text-xs text-muted">›</span>}
     </div>
   );
 }

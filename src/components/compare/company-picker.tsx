@@ -117,7 +117,7 @@ export function CompanyPicker({ rows, value, onChange, exclude, label }: { rows:
                       <Monogram ticker={r.ticker} className="size-7 rounded-lg text-[8px]" />
                       <span className="min-w-0 flex-1">
                         <span className="block truncate text-sm text-fg">{r.name}</span>
-                        <span className="num block text-[11px] text-faint">
+                        <span className="num block text-xs text-faint">
                           {r.ticker} · {usdCompact(r.cryptoValueUsd)} held{r.primaryToken < 0 ? " · no live market" : ""}
                         </span>
                       </span>

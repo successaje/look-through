@@ -24,7 +24,7 @@ const TOKENS = COMPANIES.reduce((s, c) => s + c.tokens.length, 0);
 
 export default function MethodologyPage() {
   return (
-    <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
+    <div className="mx-auto max-w-[1200px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="max-w-3xl">
         <p className="eyebrow">Methodology</p>
         <h1 className="display mt-3 text-[2.2rem] sm:text-[3rem]">
@@ -131,7 +131,7 @@ export default function MethodologyPage() {
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-left text-[14px]">
                 <thead>
-                  <tr className="eyebrow border-b border-line">
+                  <tr className="label border-b border-line">
                     <th className="py-2.5 pr-4 font-normal"> </th>
                     <th className="px-4 py-2.5 font-normal">Treasury trackers</th>
                     <th className="px-4 py-2.5 font-normal">Token explorers</th>
@@ -175,7 +175,7 @@ export default function MethodologyPage() {
             <div className="overflow-x-auto">
               <table className="w-full min-w-[520px] text-left text-[14px]">
                 <thead>
-                  <tr className="eyebrow border-b border-line">
+                  <tr className="label border-b border-line">
                     <th className="py-2.5 pr-4 font-normal">Company</th>
                     <th className="px-4 py-2.5 font-normal">As of</th>
                     <th className="px-4 py-2.5 font-normal">Confidence</th>

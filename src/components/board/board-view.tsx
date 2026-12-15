@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import { ChartScatter, Rows3, Search } from "lucide-react";
 import { useBoard, useNow } from "@/lib/hooks";
 import { timeAgo, usdCompact } from "@/lib/format";
-import { cn } from "@/lib/cn";
 import { LensSwitch } from "@/components/lens/lens-switch";
 import { MarketClockPill } from "@/components/site/spot-ticker";
 import { BoardSkeleton, BoardTable } from "./board-table";
@@ -41,7 +40,7 @@ export function BoardView() {
   const total = data?.rows.reduce((s, r) => s + r.cryptoValueUsd, 0) ?? 0;
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
+    <div className="mx-auto max-w-[1200px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl">
           <p className="eyebrow">The board</p>
@@ -71,7 +70,7 @@ export function BoardView() {
       <div className="mt-9 flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
         <LensSwitch showBlurb />
         <div className="flex flex-wrap items-center gap-2.5">
-          <div role="tablist" aria-label="View" className="inline-flex rounded-full border border-line p-1">
+          <div role="tablist" aria-label="View" className="seg">
             {(
               [
                 ["table", "Table", Rows3],
@@ -83,39 +82,34 @@ export function BoardView() {
                 role="tab"
                 aria-selected={view === id}
                 onClick={() => setView(id)}
-                className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] transition-colors", view === id ? "bg-fg text-bg" : "text-muted hover:text-fg")}
+                className="seg-item"
               >
                 <Icon className="size-3.5" />
                 {label}
               </button>
             ))}
           </div>
-          <div role="tablist" aria-label="Reserve asset" className="inline-flex rounded-full border border-line p-1">
+          <div role="tablist" aria-label="Reserve asset" className="seg">
             {RESERVES.map((r) => (
               <button
                 key={r.id}
                 role="tab"
                 aria-selected={reserve === r.id}
                 onClick={() => setReserve(r.id)}
-                className={cn("rounded-full px-3 py-1 text-[13px] transition-colors", reserve === r.id ? "bg-fg text-bg" : "text-muted hover:text-fg")}
+                className="seg-item"
               >
                 {r.label}
               </button>
             ))}
           </div>
-          <label className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-line px-3 py-1.5 text-[13px] text-muted transition-colors hover:text-fg has-[:checked]:border-lens has-[:checked]:text-fg">
-            <input type="checkbox" className="size-3.5 accent-[var(--lens)]" checked={pureOnly} onChange={(e) => setPureOnly(e.target.checked)} />
+          <label className="btn btn-secondary cursor-pointer font-normal text-muted has-[:checked]:border-lens has-[:checked]:text-fg">
+            <input type="checkbox" className="size-4 accent-[var(--lens)]" checked={pureOnly} onChange={(e) => setPureOnly(e.target.checked)} />
             Pure treasuries
           </label>
-          <label className="relative">
-            <span className="sr-only">Search companies and tokens</span>
-            <Search className="pointer-events-none absolute left-3 top-1/2 size-3.5 -translate-y-1/2 text-faint" />
-            <input
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder="Search"
-              className="h-[34px] w-40 rounded-full border border-line bg-transparent pl-8 pr-3 text-[13px] text-fg placeholder:text-faint !outline-none focus:border-lens"
-            />
+          <label className="field h-10 w-48">
+            <span className="sr-only">Filter companies and tokens</span>
+            <Search className="size-4 shrink-0 text-faint" />
+            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter" className="text-sm" />
           </label>
         </div>
       </div>

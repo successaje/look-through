@@ -12,6 +12,7 @@ import { useBoard, useMounted } from "@/lib/hooks";
 import { perDollar } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import { Monogram } from "@/components/ui/bits";
+import { multipleTone } from "@/lib/tone";
 
 interface Item {
   id: string;
@@ -46,18 +47,13 @@ export function CommandPalette() {
 
   return (
     <>
-      <button
-        type="button"
-        onClick={() => setOpen(true)}
-        aria-label="Search companies and commands"
-        className="hidden h-9 items-center gap-2 rounded-full border border-line pl-3 pr-2 text-[13px] text-faint transition-colors hover:border-line-strong hover:text-muted sm:inline-flex"
-      >
-        <Search className="size-3.5" />
-        <span className="hidden 2xl:inline">Search</span>
-        <kbd className="num rounded-md border border-line px-1.5 py-0.5 text-[10px] leading-none">⌘K</kbd>
-      </button>
-      <button type="button" onClick={() => setOpen(true)} aria-label="Search" className="grid size-9 place-items-center rounded-full border border-line text-muted sm:hidden">
+      <button type="button" onClick={() => setOpen(true)} aria-label="Search companies and commands" className="btn btn-secondary hidden gap-2 pl-3 pr-2 font-normal text-faint sm:inline-flex">
         <Search className="size-4" />
+        <span className="hidden lg:inline">Search</span>
+        <kbd className="rounded-md border border-line bg-sunken px-1.5 py-0.5 text-xs leading-none text-muted">⌘K</kbd>
+      </button>
+      <button type="button" onClick={() => setOpen(true)} aria-label="Search" className="btn btn-ghost btn-icon sm:hidden">
+        <Search className="size-[18px]" />
       </button>
       {mounted && createPortal(<AnimatePresence>{open && <Palette onClose={() => setOpen(false)} />}</AnimatePresence>, document.body)}
     </>
@@ -95,7 +91,7 @@ function Palette({ onClose }: { onClose: () => void }) {
         keywords: `${c.name} ${c.ticker} ${c.tokens.map((x) => x.symbol).join(" ")} ${c.reserves.join(" ")}`.toLowerCase(),
         icon: <Monogram ticker={c.ticker} className="size-7 rounded-lg text-[8px]" />,
         trailing: view ? (
-          <span className={cn("num text-xs", view.backingPerShare <= 0 || (view.multiple ?? 2) >= 1 ? "text-premium" : "text-discount")}>{view.backingPerShare <= 0 ? "n/a" : perDollar(view.multiple)}</span>
+          <span className={cn("num text-xs", multipleTone(view.multiple, view.backingPerShare <= 0))}>{view.backingPerShare <= 0 ? "n/a" : perDollar(view.multiple)}</span>
         ) : undefined,
         run: () => go(`/c/${c.ticker.toLowerCase()}`),
       };
@@ -187,7 +183,7 @@ function Palette({ onClose }: { onClose: () => void }) {
 
   return (
     <motion.div className="fixed inset-0 z-[60] flex items-start justify-center px-4 pt-[14vh]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.15 }}>
-      <div className="absolute inset-0 bg-bg/70 backdrop-blur-sm" onClick={onClose} aria-hidden />
+      <div className="absolute inset-0 bg-[rgb(12_17_29/0.45)] backdrop-blur-[2px]" onClick={onClose} aria-hidden />
       <motion.div
         role="dialog"
         aria-modal="true"
@@ -196,7 +192,7 @@ function Palette({ onClose }: { onClose: () => void }) {
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: -8, scale: 0.98 }}
         transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-        className="card relative w-full max-w-[560px] overflow-hidden"
+        className="relative w-full max-w-[560px] overflow-hidden rounded-xl border border-line bg-raised shadow-pop"
         onKeyDown={onKeyDown}
       >
         <div className="flex items-center gap-3 border-b border-line px-4">
@@ -215,7 +211,7 @@ function Palette({ onClose }: { onClose: () => void }) {
             aria-controls="palette-list"
             aria-activedescendant={results[active] ? `palette-${results[active].id}` : undefined}
           />
-          <kbd className="num rounded-md border border-line px-1.5 py-0.5 text-[10px] text-faint">esc</kbd>
+          <kbd className="num rounded-md border border-line px-1.5 py-0.5 text-xs text-faint">esc</kbd>
         </div>
 
         <div ref={listRef} id="palette-list" role="listbox" className="max-h-[52vh] overflow-y-auto p-2">
@@ -225,7 +221,7 @@ function Palette({ onClose }: { onClose: () => void }) {
             const on = idx === active;
             return (
               <div key={item.id}>
-                {header && <p className="eyebrow px-3 pb-1.5 pt-3">{header}</p>}
+                {header && <p className="label px-3 pb-1.5 pt-3">{header}</p>}
                 <button
                   id={`palette-${item.id}`}
                   role="option"
@@ -234,7 +230,7 @@ function Palette({ onClose }: { onClose: () => void }) {
                   type="button"
                   onClick={item.run}
                   onPointerMove={() => setCursor(idx)}
-                  className={cn("flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left transition-colors", on ? "bg-fg/[0.07]" : "")}
+                  className={cn("flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left transition-colors", on ? "bg-sunken" : "")}
                 >
                   <span className="grid size-7 shrink-0 place-items-center text-muted">{item.icon}</span>
                   <span className="min-w-0 flex-1">
@@ -249,7 +245,7 @@ function Palette({ onClose }: { onClose: () => void }) {
           })}
         </div>
 
-        <div className="flex items-center justify-between border-t border-line px-4 py-2.5 text-[11px] text-faint">
+        <div className="flex items-center justify-between border-t border-line px-4 py-2.5 text-xs text-faint">
           <span>
             <kbd className="num">↑↓</kbd> to move · <kbd className="num">↵</kbd> to open
           </span>

@@ -25,7 +25,7 @@ export default function CompanyPage({ params }: { params: Promise<{ id: string }
   // The route parameter is only known at request time; everything outside this
   // boundary is a static shell that paints immediately.
   return (
-    <Suspense fallback={<div className="mx-auto min-h-[70vh] max-w-[1280px] px-4 pt-10 sm:px-6" />}>
+    <Suspense fallback={<div className="mx-auto min-h-[70vh] max-w-[1200px] px-4 pt-10 sm:px-6" />}>
       <Resolved params={params} />
     </Suspense>
   );

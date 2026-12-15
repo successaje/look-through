@@ -15,6 +15,7 @@ import { LensSwitch } from "@/components/lens/lens-switch";
 import { DataNotice } from "@/components/ui/data-notice";
 import { Hint } from "@/components/ui/tooltip";
 import { CompanyPicker } from "./company-picker";
+import { multipleTone } from "@/lib/tone";
 
 const EXIT_USD = 5_000;
 const A_COLOR = "var(--lens)";
@@ -82,7 +83,7 @@ export function CompareView() {
   const b = build(rowB, lens);
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
+    <div className="mx-auto max-w-[1200px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="max-w-2xl">
         <p className="eyebrow">Compare</p>
         <h1 className="display mt-3 text-[2.2rem] sm:text-[2.85rem]">
@@ -150,7 +151,7 @@ function HeadToHead({ a, b }: { a: Side; b: Side }) {
               <span className="size-2 rounded-full" style={{ background: color }} />
               {s.row.name}
             </p>
-            <p className={cn("num mt-2 text-[3.2rem] leading-none sm:text-[4rem]", s.empty || (s.multiple ?? 2) >= 1 ? "text-premium" : "text-discount")}>{s.empty ? "$0.00" : perDollar(s.multiple)}</p>
+            <p className={cn("num mt-2 text-[3.2rem] leading-none sm:text-[4rem]", multipleTone(s.multiple, s.empty))}>{s.empty ? "$0.00" : perDollar(s.multiple)}</p>
             <p className="mt-2 text-xs text-faint">
               {s.empty ? "Nothing left for shareholders after debt" : `per $1.00 of backing · ${LENS_COPY[pickLens(lens, s.row, s.token).lens].short.toLowerCase()} lens`}
             </p>
@@ -166,12 +167,12 @@ function HeadToHead({ a, b }: { a: Side; b: Side }) {
           return (
             <motion.div key={s.row.entityId} className="absolute top-1/2" initial={{ left: "0%" }} animate={{ left: `${p}%` }} transition={{ type: "spring", stiffness: 90, damping: 18 }}>
               <span className="absolute left-0 top-0 block size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-bg" style={{ background: color }} />
-              <span className={cn("num absolute left-0 -translate-x-1/2 whitespace-nowrap text-[11px] text-fg", up ? "-top-8" : "top-4")}>{s.row.ticker}</span>
+              <span className={cn("num absolute left-0 -translate-x-1/2 whitespace-nowrap text-xs text-fg", up ? "-top-8" : "top-4")}>{s.row.ticker}</span>
             </motion.div>
           );
         })}
       </div>
-      <div className="mt-8 flex justify-between text-[10px] text-faint">
+      <div className="mt-8 flex justify-between text-xs text-faint">
         <span className="num">$0</span>
         <span className="num">$1.00 · price equals backing</span>
         <span className="num">$2.00+</span>
@@ -219,7 +220,7 @@ function Verdict({ a, b }: { a: Side; b: Side }) {
 
   return (
     <section className="mt-5 rounded-2xl border border-line bg-sunken/60 p-5 sm:p-6" aria-label="What the comparison shows">
-      <p className="eyebrow">What this shows</p>
+      <p className="label">What this shows</p>
       <ul className="mt-3 space-y-2 text-[15px] leading-relaxed text-muted">
         {lines.map((l) => (
           <li key={l} className="flex gap-2.5">
@@ -259,7 +260,7 @@ function Table({ a, b }: { a: Side; b: Side }) {
   return (
     <section className="mt-6 overflow-hidden rounded-2xl border border-line" aria-label="Side by side">
       <div className="grid grid-cols-[1.1fr_1fr_1fr] items-end gap-3 border-b border-line bg-sunken/60 px-4 py-3 sm:px-6">
-        <span className="eyebrow">Measure</span>
+        <span className="label">Measure</span>
         {[
           [a, A_COLOR],
           [b, B_COLOR],
@@ -299,7 +300,7 @@ function Table({ a, b }: { a: Side; b: Side }) {
                       {v === null ? "—" : r.fmt(v, s)}
                     </p>
                   )}
-                  {note && <p className="mt-0.5 truncate text-[11px] text-faint">{note}</p>}
+                  {note && <p className="mt-0.5 truncate text-xs text-faint">{note}</p>}
                 </div>
               );
             })}

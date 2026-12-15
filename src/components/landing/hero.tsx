@@ -3,61 +3,71 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useBoard } from "@/lib/hooks";
-import { featured } from "@/lib/featured";
 import { usdCompact } from "@/lib/format";
-import { LensCard } from "@/components/hero/lens-card";
-import { MarketClockPill } from "@/components/site/spot-ticker";
+import { BoardSkeleton, BoardTable } from "@/components/board/board-table";
 import { Num } from "@/components/ui/num";
 
 /** Stagger index for the CSS entrance animation. */
-const rise = (i: number) => ({ className: "rise", style: { "--i": i } as React.CSSProperties });
+const rise = (i: number) => ({ "--i": i }) as React.CSSProperties;
 
 export function Hero() {
   const { data } = useBoard();
-  const f = featured(data);
   const total = data?.rows.reduce((s, r) => s + r.cryptoValueUsd, 0) ?? null;
   const live = data ? data.rows.filter((r) => r.primaryToken >= 0).length : null;
   const tokens = data ? data.rows.reduce((s, r) => s + r.tokens.length, 0) : null;
 
   return (
     <section className="relative overflow-hidden">
-      <div className="ruled pointer-events-none absolute inset-x-0 top-0 h-[720px]" aria-hidden />
-      <div className="relative mx-auto grid max-w-[1280px] items-center gap-12 px-4 pb-16 pt-14 sm:px-6 sm:pt-20 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:pb-24 lg:pt-24">
-        <div>
-          <div {...rise(0)}>
-            <MarketClockPill />
-          </div>
-          <h1 className="rise display mt-6 text-[2.75rem] sm:text-[3.75rem] lg:text-[4.4rem]" style={rise(1).style}>
-            See what&apos;s <em className="text-lens">inside</em>
-            <br />
-            the share.
-          </h1>
-          <p className="rise mt-6 max-w-xl text-[17px] leading-relaxed text-muted" style={rise(2).style}>
-            Public companies hold billions in SOL, BTC and ETH, and their shares now trade on Solana around the clock. Before you buy one, see what it is backed by, what ranks ahead of you, and what you could really sell it for.
+      {/* A soft wash of the brand colour behind the product, nothing more. */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-[640px]" style={{ background: "radial-gradient(60% 55% at 50% 0%, var(--lens-soft), transparent 70%)" }} aria-hidden />
+
+      <div className="relative mx-auto max-w-[1200px] px-4 pt-16 sm:px-6 sm:pt-24">
+        <div className="mx-auto max-w-4xl text-center">
+          <p className="rise inline-flex items-center gap-2 rounded-full border border-line bg-raised px-3 py-1 text-[13px] font-medium text-muted" style={rise(0)}>
+            <span className="size-1.5 rounded-full bg-discount" />
+            Live on Solana · Data by CoinGecko API
           </p>
-          <div className="rise mt-9 flex flex-wrap items-center gap-3" style={rise(3).style}>
-            <Link href="/board" className="group inline-flex h-12 items-center gap-2 rounded-full bg-fg px-6 text-[15px] font-medium text-bg transition-transform hover:scale-[1.02] active:scale-[0.99]">
+          <h1 className="rise display mt-6 text-[2.5rem] sm:text-[3.5rem] lg:text-[4rem]" style={rise(1)}>
+            Know what a crypto treasury share is <em>really worth.</em>
+          </h1>
+          <p className="rise mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted" style={rise(2)}>
+            Public companies hold billions in SOL, BTC and ETH, and their shares trade on Solana around the clock. Look-Through shows what each share is backed by, what ranks ahead of you, and what you could actually sell it for.
+          </p>
+          <div className="rise mt-9 flex flex-wrap items-center justify-center gap-3" style={rise(3)}>
+            <Link href="/board" className="btn btn-lg btn-primary group">
               Open the board
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
-            <Link href="/methodology" className="inline-flex h-12 items-center rounded-full border border-line-strong px-6 text-[15px] text-fg transition-colors hover:bg-fg/5">
+            <Link href="/methodology" className="btn btn-lg btn-secondary">
               How it&apos;s calculated
             </Link>
           </div>
-
-          <dl className="rise mt-14 grid max-w-xl grid-cols-3 gap-6 border-t border-line pt-6" style={rise(4).style}>
-            <Stat label="Crypto behind these shares" value={total} format={usdCompact} />
-            <Stat label="Companies tracked" value={data?.rows.length ?? null} format={(v) => v.toFixed(0)} />
-            <Stat label="Tokens · live markets" value={tokens} format={(v) => v.toFixed(0)} suffix={live !== null ? ` · ${live}` : ""} />
-          </dl>
         </div>
 
-        <div {...rise(2)}>
-          <LensCard row={f?.row ?? null} token={f?.token ?? null} />
-          <p className="mt-4 text-center text-xs text-faint">
-            A live example{f ? `: ${f.token.symbol}, the tokenized share of ${f.row.name}` : ""}. Figures update every few seconds.
-          </p>
+        {/* The product itself, live. */}
+        <div className="rise mt-14 sm:mt-20" style={rise(4)}>
+          <div className="overflow-hidden rounded-xl border border-line bg-raised shadow-frame">
+            <div className="flex items-center gap-3 border-b border-line bg-sunken px-4 py-3">
+              <span className="flex gap-1.5" aria-hidden>
+                <span className="size-2.5 rounded-full bg-line-strong" />
+                <span className="size-2.5 rounded-full bg-line-strong" />
+                <span className="size-2.5 rounded-full bg-line-strong" />
+              </span>
+              <span className="text-[13px] font-medium text-muted">The board</span>
+              <span className="ml-auto inline-flex items-center gap-1.5 text-[13px] text-faint">
+                <span className="size-1.5 rounded-full bg-discount animate-pulse-dot text-discount" />
+                Live
+              </span>
+            </div>
+            <div className="p-2 sm:p-3">{data ? <BoardTable board={data} rows={data.rows} limit={6} /> : <BoardSkeleton rows={6} />}</div>
+          </div>
         </div>
+
+        <dl className="mt-10 grid grid-cols-1 divide-y divide-line rounded-xl border border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+          <Stat label="Crypto behind these shares" value={total} format={usdCompact} />
+          <Stat label="Treasury companies tracked" value={data?.rows.length ?? null} format={(v) => v.toFixed(0)} />
+          <Stat label="Tokenized shares, with a live market" value={tokens} format={(v) => v.toFixed(0)} suffix={live !== null ? ` / ${live}` : ""} />
+        </dl>
       </div>
     </section>
   );
@@ -65,12 +75,12 @@ export function Hero() {
 
 function Stat({ label, value, format, suffix = "" }: { label: string; value: number | null; format: (v: number) => string; suffix?: string }) {
   return (
-    <div>
-      <dd className="text-[1.6rem] leading-none text-fg sm:text-[2rem]">
+    <div className="px-6 py-5">
+      <dt className="text-sm text-muted">{label}</dt>
+      <dd className="mt-1.5 text-[1.75rem] font-semibold leading-none tracking-[-0.03em] text-fg">
         <Num value={value} format={format} />
         {value !== null && suffix && <span className="num text-faint">{suffix}</span>}
       </dd>
-      <dt className="mt-2 text-xs leading-snug text-faint">{label}</dt>
     </div>
   );
 }

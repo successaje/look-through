@@ -10,7 +10,7 @@ const FG = "#eceef1";
 const MUTED = "#9299a3";
 const LENS = "#7fe0f0";
 
-export function OgCard({ eyebrow, title, accent, lines }: { eyebrow: string; title: string; accent?: string; lines: string[] }) {
+export function OgCard({ label, title, accent, lines }: { label: string; title: string; accent?: string; lines: string[] }) {
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: INK, color: FG, padding: "64px 72px", position: "relative" }}>
       {/* The lens, cropped by the right edge */}
@@ -25,7 +25,7 @@ export function OgCard({ eyebrow, title, accent, lines }: { eyebrow: string; tit
       </div>
 
       <div style={{ display: "flex", flexDirection: "column", maxWidth: 860 }}>
-        <div style={{ display: "flex", fontSize: 22, letterSpacing: 4, textTransform: "uppercase", color: MUTED }}>{eyebrow}</div>
+        <div style={{ display: "flex", fontSize: 22, letterSpacing: 4, textTransform: "uppercase", color: MUTED }}>{label}</div>
         <div style={{ display: "flex", flexWrap: "wrap", fontSize: 84, lineHeight: 1.02, letterSpacing: -2.5, marginTop: 18 }}>
           {title}
           {accent ? <span style={{ color: LENS, marginLeft: 20 }}>{accent}</span> : null}

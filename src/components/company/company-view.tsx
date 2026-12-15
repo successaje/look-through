@@ -23,12 +23,13 @@ import { ExitCheck } from "./exit-check";
 import { HistoryChart } from "./history-chart";
 import { LensLadder } from "./lens-ladder";
 import { TradePanel } from "./trade-panel";
+import { multipleTone } from "@/lib/tone";
 
 export function CompanyView({ id, fallbackName, ticker }: { id: string; fallbackName: string; ticker: string }) {
   const { data, error, isLoading } = useCompany(id);
 
   return (
-    <div className="mx-auto max-w-[1180px] px-4 pb-10 pt-8 sm:px-6 sm:pt-10">
+    <div className="mx-auto max-w-[1200px] px-4 pb-10 pt-8 sm:px-6 sm:pt-10">
       <Link href="/board" className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg">
         <ArrowLeft className="size-3.5" /> Board
       </Link>
@@ -79,7 +80,7 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
       {/* Identity */}
       <header className="mt-6 flex flex-wrap items-center justify-between gap-5">
         <div className="flex items-center gap-4">
-          <Monogram ticker={row.ticker} className="size-12 rounded-2xl text-[11px]" />
+          <Monogram ticker={row.ticker} className="size-12 rounded-2xl text-xs" />
           <div>
             <h1 className="display text-[1.9rem] sm:text-[2.3rem]">{row.name}</h1>
             <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
@@ -99,7 +100,7 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
-          <Link href={`/compare?a=${row.ticker.toLowerCase()}`} className="inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1 text-[12px] text-muted transition-colors hover:border-line-strong hover:text-fg">
+          <Link href={`/compare?a=${row.ticker.toLowerCase()}`} className="btn btn-sm btn-secondary">
             <ArrowLeftRight className="size-3.5" />
             Compare
           </Link>
@@ -128,11 +129,11 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
               </>
             ) : (
               <>
-                <p className={cn("mt-4 text-[4rem] font-semibold leading-none tracking-[-0.04em] sm:text-[5.25rem]", view?.multiple == null ? "text-faint" : discount ? "text-discount" : "text-premium")}>
+                <p className={cn("mt-4 text-[4rem] font-semibold leading-none tracking-[-0.04em] sm:text-[5.25rem]", multipleTone(view?.multiple))}>
                   <Num value={view?.multiple} format={perDollar} />
                 </p>
                 <DollarMeter multiple={view?.multiple ?? null} size="lg" className="mt-6" />
-                <div className="mt-2 flex justify-between text-[11px] text-faint">
+                <div className="mt-2 flex justify-between text-xs text-faint">
                   <span className="num">$0</span>
                   <span className="num">$1.00 · price equals backing</span>
                   <span className="num">$2.00</span>
@@ -191,11 +192,11 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
               type="button"
               onClick={() => setTokenIdx(i)}
               aria-pressed={i === tokenIdx}
-              className={cn("inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[13px] transition-colors", i === tokenIdx ? "border-lens bg-lens-soft text-fg" : "border-line text-muted hover:text-fg", !t.tradable && "opacity-60")}
+              className={cn("inline-flex h-9 items-center gap-2 rounded-lg border px-3 text-sm transition-colors", i === tokenIdx ? "border-lens bg-lens-soft text-fg" : "border-line text-muted hover:border-line-strong hover:text-fg", !t.tradable && "opacity-60")}
             >
               <span className="num">{t.symbol}</span>
               <span className="text-xs text-faint">{ISSUER[t.issuer].short}</span>
-              {!t.tradable && <span className="text-[10px] text-faint">no market</span>}
+              {!t.tradable && <span className="text-xs text-faint">no market</span>}
             </button>
           ))}
         </div>
@@ -252,7 +253,7 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
                 </Panel>
                 {hasMarket && (
                   <Panel title="Before you size a position" description={`${token!.symbol} has ${usdCompact(token!.liquidityUsd)} of on-chain liquidity. See what your size would really fetch.`}>
-                    <button type="button" onClick={() => setTab("exit")} className="inline-flex h-10 items-center rounded-full bg-fg px-4 text-sm font-medium text-bg transition-opacity hover:opacity-90">
+                    <button type="button" onClick={() => setTab("exit")} className="btn btn-primary">
                       Run the exit check
                     </button>
                   </Panel>
@@ -531,7 +532,7 @@ function Venues({ detail }: { detail: CompanyDetail }) {
       <div className="overflow-x-auto">
         <table className="w-full min-w-[560px] text-sm">
           <thead>
-            <tr className="eyebrow border-b border-line text-left">
+            <tr className="label border-b border-line text-left">
               <th className="py-2.5 pr-3 font-normal">Token</th>
               <th className="px-3 py-2.5 text-right font-normal">Price</th>
               <th className="px-3 py-2.5 text-right font-normal">vs listed share</th>
@@ -549,7 +550,7 @@ function Venues({ detail }: { detail: CompanyDetail }) {
                   </span>
                 </td>
                 <td className="num px-3 py-3 text-right text-fg">{usd(t.price, { precise: true })}</td>
-                <td className={cn("num px-3 py-3 text-right", t.vsShare == null ? "text-faint" : t.vsShare < 0 ? "text-discount" : "text-premium")}>{pct(t.vsShare)}</td>
+                <td className={cn("num px-3 py-3 text-right", t.vsShare == null ? "text-faint" : "text-muted")}>{pct(t.vsShare)}</td>
                 <td className="num px-3 py-3 text-right text-fg">{t.tradable ? usdCompact(t.liquidityUsd) : "None"}</td>
                 <td className="py-3 pl-3 text-right">
                   <CopyMint mint={t.mint} />
@@ -561,7 +562,7 @@ function Venues({ detail }: { detail: CompanyDetail }) {
       </div>
       {pools && pools.length > 0 && (
         <div>
-          <p className="eyebrow mb-2">Pools</p>
+          <p className="label mb-2">Pools</p>
           <ul className="divide-y divide-line border-y border-line text-sm">
             {pools.slice(0, 8).map((p) => (
               <li key={p.address} className="flex items-center justify-between gap-4 py-2.5">

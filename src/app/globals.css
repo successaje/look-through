@@ -3,57 +3,67 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Look-Through design tokens.
+ * Look-Through design system.
  *
- * Two themes share one structure: "paper" (light) reads like a printed
- * prospectus, "ink" (dark) like a trading desk at night. Colour carries
- * meaning in exactly two places: the lens accent marks what Look-Through
- * computed, and discount/premium marks direction. Everything else is neutral.
+ * Rules the whole interface follows:
+ *   1. Neutral surfaces, one brand colour. Blue marks what is interactive or selected.
+ *   2. Green and red carry meaning only: green is a discount or a gain, red is a
+ *      loss, a debt or an error. A figure above $1.00 is not a warning, so it is
+ *      printed in plain ink.
+ *   3. Three text colours, all readable: fg (primary), muted (secondary),
+ *      faint (captions). Nothing smaller than 12px.
+ *   4. Two radii: 12px for surfaces, 8px for controls. Pills are for status badges only.
  */
 :root {
-  --bg: oklch(0.972 0.006 85);
-  --bg-raised: oklch(0.995 0.003 85);
-  --bg-sunken: oklch(0.948 0.008 85);
-  --line: oklch(0.2 0.01 85 / 0.11);
-  --line-strong: oklch(0.2 0.01 85 / 0.22);
-  --fg: oklch(0.2 0.012 260);
-  --fg-muted: oklch(0.46 0.012 260);
-  --fg-faint: oklch(0.62 0.01 260);
+  --bg: #ffffff;
+  --bg-raised: #ffffff;
+  --bg-sunken: #f5f6f8;
+  --line: #e4e7ec;
+  --line-strong: #cdd2da;
+  --fg: #0c111d;
+  --fg-muted: #475467;
+  --fg-faint: #667085;
 
-  --lens: oklch(0.52 0.13 232);
-  --lens-soft: oklch(0.52 0.13 232 / 0.1);
-  --discount: oklch(0.5 0.13 158);
-  --discount-soft: oklch(0.5 0.13 158 / 0.12);
-  --premium: oklch(0.56 0.17 38);
-  --premium-soft: oklch(0.56 0.17 38 / 0.12);
-  --caution: oklch(0.6 0.13 75);
-  --caution-soft: oklch(0.6 0.13 75 / 0.14);
+  --lens: #1f5eff;
+  --lens-soft: rgb(31 94 255 / 0.08);
+  --lens-fg: #ffffff;
+  --discount: #067647;
+  --discount-soft: rgb(6 118 71 / 0.1);
+  --premium: #d92d20;
+  --premium-soft: rgb(217 45 32 / 0.08);
+  --caution: #b54708;
+  --caution-soft: rgb(181 71 8 / 0.1);
+  --over: #344054;
 
-  --shadow-card: 0 1px 0 oklch(1 0 0 / 0.6) inset, 0 1px 2px oklch(0.2 0.02 85 / 0.06), 0 12px 32px -16px oklch(0.2 0.02 85 / 0.18);
-  --grain-opacity: 0.35;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.05);
+  --shadow-pop: 0 12px 32px -8px rgb(16 24 40 / 0.18), 0 2px 6px rgb(16 24 40 / 0.06);
+  --shadow-frame: 0 32px 64px -24px rgb(16 24 40 / 0.22), 0 4px 12px rgb(16 24 40 / 0.05);
 }
 
 .dark {
-  --bg: oklch(0.155 0.008 260);
-  --bg-raised: oklch(0.195 0.009 260);
-  --bg-sunken: oklch(0.128 0.008 260);
-  --line: oklch(1 0 0 / 0.085);
-  --line-strong: oklch(1 0 0 / 0.17);
-  --fg: oklch(0.955 0.004 260);
-  --fg-muted: oklch(0.7 0.01 260);
-  --fg-faint: oklch(0.52 0.012 260);
+  --bg: #0b0d12;
+  --bg-raised: #12151c;
+  --bg-sunken: #0f1218;
+  --line: #222834;
+  --line-strong: #343c4b;
+  --fg: #f2f4f7;
+  --fg-muted: #aab2c0;
+  --fg-faint: #7f8a9b;
 
-  --lens: oklch(0.86 0.105 205);
-  --lens-soft: oklch(0.86 0.105 205 / 0.12);
-  --discount: oklch(0.83 0.15 158);
-  --discount-soft: oklch(0.83 0.15 158 / 0.13);
-  --premium: oklch(0.76 0.15 42);
-  --premium-soft: oklch(0.76 0.15 42 / 0.14);
-  --caution: oklch(0.84 0.13 85);
-  --caution-soft: oklch(0.84 0.13 85 / 0.13);
+  --lens: #6ea0ff;
+  --lens-soft: rgb(110 160 255 / 0.13);
+  --lens-fg: #0b0d12;
+  --discount: #3dd68c;
+  --discount-soft: rgb(61 214 140 / 0.13);
+  --premium: #ff6b5e;
+  --premium-soft: rgb(255 107 94 / 0.13);
+  --caution: #f5b544;
+  --caution-soft: rgb(245 181 68 / 0.13);
+  --over: #c5ccd8;
 
-  --shadow-card: 0 1px 0 oklch(1 0 0 / 0.05) inset, 0 20px 48px -24px oklch(0 0 0 / 0.7);
-  --grain-opacity: 0.22;
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.03) inset;
+  --shadow-pop: 0 16px 40px -8px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(255 255 255 / 0.04);
+  --shadow-frame: 0 40px 80px -24px rgb(0 0 0 / 0.7);
 }
 
 @theme inline {
@@ -67,17 +77,21 @@
   --color-faint: var(--fg-faint);
   --color-lens: var(--lens);
   --color-lens-soft: var(--lens-soft);
+  --color-lens-fg: var(--lens-fg);
   --color-discount: var(--discount);
   --color-discount-soft: var(--discount-soft);
   --color-premium: var(--premium);
   --color-premium-soft: var(--premium-soft);
   --color-caution: var(--caution);
   --color-caution-soft: var(--caution-soft);
+  --color-over: var(--over);
 
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", monospace;
 
   --shadow-card: var(--shadow-card);
+  --shadow-pop: var(--shadow-pop);
+  --shadow-frame: var(--shadow-frame);
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
 
   --animate-pulse-dot: pulse-dot 2.4s var(--ease-out-quint) infinite;
@@ -92,6 +106,10 @@
   from { background-position: 200% 0; }
   to { background-position: -200% 0; }
 }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
 
 html {
   color-scheme: light;
@@ -104,26 +122,29 @@ body {
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-sans);
-  font-feature-settings: "ss01", "cv11";
+  font-size: 16px;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
-::selection { background: color-mix(in oklch, var(--lens) 30%, transparent); }
+::selection { background: color-mix(in oklch, var(--lens) 25%, transparent); }
 
-/* Figures: the same typeface as the text, with fixed-width digits so columns line up. */
+@layer components {
+/* ---------- type ---------- */
+
+/* Figures: fixed-width digits so columns line up. */
 .num {
   font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum", "ss01";
-  letter-spacing: -0.015em;
+  font-feature-settings: "tnum";
+  letter-spacing: -0.01em;
 }
 
-/* Headlines: tight, confident, never italic. Emphasis is carried by colour. */
+/* Headlines. */
 .display {
-  font-family: var(--font-sans);
   font-weight: 600;
-  letter-spacing: -0.038em;
-  line-height: 1.03;
+  letter-spacing: -0.035em;
+  line-height: 1.06;
   text-wrap: balance;
 }
 .display em {
@@ -131,57 +152,153 @@ body {
   color: var(--lens);
 }
 
+/* Section label above a headline. */
 .eyebrow {
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--lens);
+}
+
+/* Column and field labels. */
+.label {
+  font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--fg-faint);
 }
-
-/* Paper grain, fixed to the viewport so it never scrolls with content. */
-.grain::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: var(--grain-opacity);
-  mix-blend-mode: soft-light;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-.hairline { border-color: var(--line); }
+/* Component classes live in the components layer so that utilities such as `hidden` or `md:hidden` still win over them. */
+@layer components {
+/* ---------- surfaces ---------- */
 
 .card {
   background: var(--bg-raised);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 12px;
   box-shadow: var(--shadow-card);
 }
 
 .skeleton {
   border-radius: 6px;
-  background: linear-gradient(90deg, var(--line) 25%, var(--line-strong) 50%, var(--line) 75%);
+  background: linear-gradient(90deg, var(--bg-sunken) 25%, var(--line) 50%, var(--bg-sunken) 75%);
   background-size: 200% 100%;
   animation: var(--animate-shimmer);
 }
 
-.focus-ring:focus-visible,
+/* ---------- controls ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, opacity 0.15s, transform 0.15s;
+}
+.btn:active { transform: translateY(0.5px); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn-lg { height: 3rem; padding: 0 1.25rem; font-size: 0.9375rem; }
+.btn-sm { height: 2rem; padding: 0 0.75rem; font-size: 0.8125rem; }
+.btn-primary { background: var(--fg); color: var(--bg); }
+.btn-primary:hover:not(:disabled) { opacity: 0.88; }
+.btn-brand { background: var(--lens); color: var(--lens-fg); }
+.btn-brand:hover:not(:disabled) { opacity: 0.9; }
+.btn-secondary { background: var(--bg-raised); border-color: var(--line-strong); color: var(--fg); }
+.btn-secondary:hover:not(:disabled) { background: var(--bg-sunken); }
+.btn-ghost { color: var(--fg-muted); }
+.btn-ghost:hover:not(:disabled) { background: var(--bg-sunken); color: var(--fg); }
+.btn-icon { width: 2.5rem; padding: 0; }
+
+/* Segmented control: a row of mutually exclusive options. */
+.seg {
+  display: inline-flex;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 10px;
+  background: var(--bg-sunken);
+  border: 1px solid var(--line);
+}
+.seg-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 2rem;
+  padding: 0 0.75rem;
+  border-radius: 7px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--fg-muted);
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+.seg-item:hover { color: var(--fg); }
+.seg-item[aria-checked="true"], .seg-item[aria-selected="true"], .seg-item[aria-pressed="true"] {
+  color: var(--fg);
+  background: var(--bg-raised);
+  box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgb(16 24 40 / 0.08);
+}
+.seg-thumb {
+  position: absolute;
+  inset: 0;
+  border-radius: 7px;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgb(16 24 40 / 0.08);
+}
+
+/* Text field shell. */
+.field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 2.75rem;
+  padding: 0 0.875rem;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-raised);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.field:focus-within {
+  border-color: var(--lens);
+  box-shadow: 0 0 0 3px var(--lens-soft);
+}
+.field input {
+  width: 100%;
+  background: transparent;
+  outline: none !important;
+  color: var(--fg);
+}
+.field input::placeholder { color: var(--fg-faint); }
+}
+
 a:focus-visible,
 button:focus-visible,
-input:focus-visible,
 [tabindex]:focus-visible {
   outline: 2px solid var(--lens);
   outline-offset: 2px;
   border-radius: 6px;
 }
 
-/* Ruled-paper backdrop used behind hero sections. */
-.ruled {
-  background-image: linear-gradient(to bottom, var(--line) 1px, transparent 1px);
-  background-size: 100% 56px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, black 20%, transparent 75%);
+/* ---------- motion ---------- */
+
+@layer components {
+.rise {
+  animation: rise 0.7s var(--ease-out-quint) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -193,29 +310,6 @@ input:focus-visible,
   }
 }
 
-/* Theme change should feel like a lamp being switched, not a flash. */
 .theme-transition, .theme-transition * {
-  transition: background-color 0.35s var(--ease-out-quint), border-color 0.35s var(--ease-out-quint), color 0.2s linear !important;
+  transition: background-color 0.3s var(--ease-out-quint), border-color 0.3s var(--ease-out-quint), color 0.2s linear !important;
 }
-
-/* Entrance for above-the-fold content. Pure CSS, so it still plays if scripts are slow or the tab was opened in the background. */
-@keyframes rise {
-  from { opacity: 0; transform: translateY(22px); }
-  to { opacity: 1; transform: none; }
-}
-.rise {
-  animation: rise 0.9s var(--ease-out-quint) both;
-  animation-delay: calc(var(--i, 0) * 80ms);
-}
-
-.no-scrollbar { scrollbar-width: none; }
-.no-scrollbar::-webkit-scrollbar { display: none; }
-
-/* Ticker tape: two identical halves scrolling by exactly one half-width, so the loop has no seam. */
-@keyframes tape {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-.tape { animation: tape 60s linear infinite; }
-.tape-wrap:hover .tape { animation-play-state: paused; }
-.fade-x { mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); }

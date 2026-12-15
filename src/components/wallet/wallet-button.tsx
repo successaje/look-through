@@ -42,10 +42,7 @@ export function WalletButton({ className }: { className?: string }) {
         aria-haspopup="menu"
         aria-label={address ? "Wallet menu" : "Connect a wallet"}
         aria-expanded={open}
-        className={cn(
-          "inline-flex h-9 items-center gap-2 rounded-full px-2.5 text-sm font-medium transition-colors sm:px-3.5",
-          address ? "border border-line text-fg hover:border-line-strong" : "bg-fg text-bg hover:opacity-90",
-        )}
+        className={cn("btn", address ? "btn-secondary" : "btn-primary", "px-3 sm:px-4")}
       >
         {address && wallet ? (
           <>
@@ -69,15 +66,15 @@ export function WalletButton({ className }: { className?: string }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -4, scale: 0.98 }}
             transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
-            className="card absolute right-0 top-11 z-50 w-72 origin-top-right p-2"
+            className="absolute right-0 top-12 z-50 w-72 origin-top-right rounded-xl border border-line bg-raised p-2 shadow-pop"
           >
             {address && wallet ? (
               <>
                 <div className="px-3 pb-2 pt-2.5">
-                  <p className="eyebrow">Connected with {wallet.name}</p>
+                  <p className="label">Connected with {wallet.name}</p>
                   <p className="num mt-1.5 break-all text-xs text-muted">{address}</p>
                 </div>
-                <button role="menuitem" onClick={copy} className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg hover:bg-fg/5">
+                <button role="menuitem" onClick={copy} className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg hover:bg-sunken">
                   {copied ? <Check className="size-4 text-discount" /> : <Copy className="size-4 text-muted" />}
                   {copied ? "Copied" : "Copy address"}
                 </button>
@@ -87,7 +84,7 @@ export function WalletButton({ className }: { className?: string }) {
                     setOpen(false);
                     void disconnect();
                   }}
-                  className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg hover:bg-fg/5"
+                  className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg hover:bg-sunken"
                 >
                   <LogOut className="size-4 text-muted" />
                   Disconnect
@@ -95,7 +92,7 @@ export function WalletButton({ className }: { className?: string }) {
               </>
             ) : (
               <>
-                <p className="eyebrow px-3 pb-2 pt-2.5">Choose a Solana wallet</p>
+                <p className="label px-3 pb-2 pt-2.5">Choose a Solana wallet</p>
                 {wallets.length === 0 && (
                   <p className="px-3 pb-3 text-sm leading-relaxed text-muted">
                     No Solana wallet found in this browser. Install Phantom, Solflare or Backpack, then reload. You can still explore everything without one.
@@ -109,7 +106,7 @@ export function WalletButton({ className }: { className?: string }) {
                       await connect(w);
                       setOpen(false);
                     }}
-                    className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-fg hover:bg-fg/5"
+                    className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-fg hover:bg-sunken"
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={w.icon} alt="" className="size-6 rounded-md" />
@@ -117,7 +114,7 @@ export function WalletButton({ className }: { className?: string }) {
                   </button>
                 ))}
                 {error && <p className="px-3 pb-2 pt-1 text-xs text-premium">{error}</p>}
-                <p className="border-t border-line px-3 pb-1.5 pt-2.5 text-[11px] leading-relaxed text-faint">
+                <p className="border-t border-line px-3 pb-1.5 pt-2.5 text-xs leading-relaxed text-faint">
                   Connecting only shares your public address. Nothing moves until you approve a transaction in your wallet.
                 </p>
               </>

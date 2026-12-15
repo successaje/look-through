@@ -6,6 +6,7 @@ import type { CompanyRow, LensView, TokenView } from "@/lib/types";
 import { useDebounced, useQuote } from "@/lib/hooks";
 import { amount, pct, perDollar, usd, usdCompact } from "@/lib/format";
 import { cn } from "@/lib/cn";
+import { multipleTone } from "@/lib/tone";
 
 const PRESETS = [1_000, 5_000, 25_000, 100_000];
 const FRACTIONS = [0.25, 0.5, 1] as const;
@@ -27,7 +28,7 @@ export function ExitCheck({ row, token, view, initialTokens }: { row: CompanyRow
       <div className="flex flex-wrap items-end justify-between gap-4">
         <label className="block">
           <span className="text-xs text-faint">Position to sell</span>
-          <span className="mt-1.5 flex items-center rounded-xl border border-line bg-sunken px-3.5 focus-within:border-lens">
+          <span className="field mt-1.5 h-12">
             <span className="num text-muted">$</span>
             <input
               inputMode="decimal"
@@ -39,13 +40,14 @@ export function ExitCheck({ row, token, view, initialTokens }: { row: CompanyRow
             <span className="num text-xs text-faint">≈ {amount(tokens, tokens < 100 ? 2 : 0)} {token.symbol}</span>
           </span>
         </label>
-        <div className="flex gap-1.5" role="group" aria-label="Preset sizes">
+        <div className="seg" role="group" aria-label="Preset sizes">
           {PRESETS.map((p) => (
             <button
               key={p}
               type="button"
               onClick={() => setUsdSize(p)}
-              className={cn("num rounded-full border px-3 py-1.5 text-xs transition-colors", usdSize === p ? "border-lens bg-lens-soft text-fg" : "border-line text-muted hover:text-fg")}
+              aria-pressed={usdSize === p}
+              className="seg-item num"
             >
               {usdCompact(p)}
             </button>
@@ -54,7 +56,7 @@ export function ExitCheck({ row, token, view, initialTokens }: { row: CompanyRow
       </div>
 
       <div className="mt-6 overflow-hidden rounded-xl border border-line">
-        <div className="eyebrow grid grid-cols-[1.1fr_1fr_1fr_1fr] gap-3 border-b border-line bg-sunken/60 px-4 py-2.5">
+        <div className="label grid grid-cols-[1.1fr_1fr_1fr_1fr] gap-3 border-b border-line bg-sunken/60 px-4 py-2.5">
           <span>If you sell</span>
           <span className="text-right">You receive</span>
           <span className="text-right">Against mid</span>
@@ -100,12 +102,12 @@ function ExitRow({ fraction, tokens, token, price, backing }: { fraction: number
         ) : (
           <p className="text-xs text-premium">{error ? "Quote unavailable" : (data?.error ?? "No route")}</p>
         )}
-        {ok && data.route.length > 0 && <p className="mt-0.5 truncate text-[11px] text-faint">{data.route.map((r) => r.label).join(" · ")}</p>}
+        {ok && data.route.length > 0 && <p className="mt-0.5 truncate text-xs text-faint">{data.route.map((r) => r.label).join(" · ")}</p>}
       </div>
       <p className={cn("num text-right text-sm", severity === "fine" ? "text-muted" : severity === "warn" ? "text-caution" : severity === "bad" ? "text-premium" : "text-faint")}>
         {ok ? pct(slip) : "—"}
       </p>
-      <p className={cn("num text-right text-sm", exitMultiple === null ? "text-faint" : exitMultiple < 1 ? "text-discount" : "text-premium")}>{ok ? perDollar(exitMultiple) : "—"}</p>
+      <p className={cn("num text-right text-sm", multipleTone(exitMultiple))}>{ok ? perDollar(exitMultiple) : "—"}</p>
     </div>
   );
 }

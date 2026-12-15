@@ -2,15 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { cn } from "@/lib/cn";
 import { Logo } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
-import { SpotTicker } from "./spot-ticker";
-import { WalletButton } from "@/components/wallet/wallet-button";
 import { CommandPalette } from "./command-palette";
+import { WalletButton } from "@/components/wallet/wallet-button";
 
 const NAV = [
   { href: "/board", label: "Board" },
@@ -21,25 +20,11 @@ const NAV = [
 
 export function SiteHeader() {
   const pathname = usePathname();
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
   return (
-    <header
-      className={cn(
-        "sticky top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-300",
-        // Always opaque enough to read over: a sticky header that is transparent until a scroll event fires can end up with page content showing through it.
-        "bg-bg/80 backdrop-blur-xl",
-        scrolled || open ? "border-line" : "border-transparent",
-      )}
-    >
-      <div className="mx-auto flex h-14 max-w-[1280px] items-center gap-6 px-4 sm:px-6">
+    <header className="sticky top-0 z-40 border-b border-line bg-bg/90 backdrop-blur-lg">
+      <div className="mx-auto flex h-16 max-w-[1200px] items-center gap-8 px-4 sm:px-6">
         <Link href="/" aria-label="Look-Through home" className="shrink-0">
           <Logo />
         </Link>
@@ -51,29 +36,21 @@ export function SiteHeader() {
               <Link
                 key={n.href}
                 href={n.href}
-                className={cn("relative whitespace-nowrap rounded-full px-3 py-1.5 text-sm transition-colors", active ? "text-fg" : "text-muted hover:text-fg")}
+                aria-current={active ? "page" : undefined}
+                className={cn("whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium transition-colors", active ? "bg-sunken text-fg" : "text-muted hover:text-fg")}
               >
-                {active && <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-fg/[0.07]" transition={{ type: "spring", stiffness: 500, damping: 38 }} />}
-                <span className="relative">{n.label}</span>
+                {n.label}
               </Link>
             );
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2 sm:gap-3">
-          <SpotTicker className="hidden xl:flex" />
-          <span className="hidden h-5 w-px bg-line xl:block" />
+        <div className="ml-auto flex items-center gap-2">
           <CommandPalette />
           <ThemeToggle />
           <WalletButton />
-          <button
-            type="button"
-            className="grid size-9 place-items-center rounded-full border border-line text-muted md:hidden"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            onClick={() => setOpen((o) => !o)}
-          >
-            {open ? <X className="size-4" /> : <Menu className="size-4" />}
+          <button type="button" className="btn btn-ghost btn-icon md:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+            {open ? <X className="size-[18px]" /> : <Menu className="size-[18px]" />}
           </button>
         </div>
       </div>
@@ -84,17 +61,16 @@ export function SiteHeader() {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
             className="overflow-hidden border-t border-line md:hidden"
             aria-label="Mobile"
           >
             <div className="flex flex-col gap-1 px-4 py-3">
               {NAV.map((n) => (
-                <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-2.5 text-base text-fg hover:bg-fg/5">
+                <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-2.5 text-base font-medium text-fg hover:bg-sunken">
                   {n.label}
                 </Link>
               ))}
-              <SpotTicker className="mt-2 flex-wrap px-3 pb-1" />
             </div>
           </motion.nav>
         )}

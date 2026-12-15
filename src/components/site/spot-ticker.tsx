@@ -43,7 +43,7 @@ export function MarketClockPill({ className }: { className?: string }) {
   const { open, label } = data.clock;
   return (
     <Tooltip content={open ? "Listed shares are trading now, so token and share prices can be compared directly." : "Listed shares are not trading. Share prices shown are the last close; the tokens keep trading around the clock."}>
-      <span className={cn("inline-flex items-center gap-2 rounded-full border border-line px-2.5 py-1 text-[11px] text-muted", className)}>
+      <span className={cn("inline-flex items-center gap-2 rounded-full border border-line px-2.5 py-1 text-xs text-muted", className)}>
         <span className={cn("size-1.5 rounded-full", open ? "animate-pulse-dot bg-discount text-discount" : "bg-caution")} />
         {label}
       </span>

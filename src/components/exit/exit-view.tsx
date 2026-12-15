@@ -14,6 +14,7 @@ import { ExitCheck } from "@/components/company/exit-check";
 import { LensSwitch } from "@/components/lens/lens-switch";
 import { IssuerBadge, Monogram } from "@/components/ui/bits";
 import { DataNotice } from "@/components/ui/data-notice";
+import { multipleTone } from "@/lib/tone";
 
 interface Holding {
   row: CompanyRow;
@@ -61,7 +62,7 @@ export function ExitView() {
   const heldValue = held.reduce((s, h) => s + (h.amount ?? 0) * (h.token.price ?? 0), 0);
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
+    <div className="mx-auto max-w-[1200px] px-4 pb-10 pt-10 sm:px-6 sm:pt-14">
       <header className="max-w-2xl">
         <p className="eyebrow">Exit check</p>
         <h1 className="display mt-3 text-[2.2rem] sm:text-[2.85rem]">
@@ -76,7 +77,7 @@ export function ExitView() {
         <LensSwitch />
         {!address ? (
           wallets.length > 0 ? (
-            <button type="button" disabled={connecting} onClick={() => connect(wallets[0])} className="inline-flex h-10 items-center gap-2 rounded-full border border-line-strong px-4 text-sm text-fg transition-colors hover:bg-fg/5">
+            <button type="button" disabled={connecting} onClick={() => connect(wallets[0])} className="btn btn-secondary">
               <Wallet className="size-4" />
               {connecting ? "Connecting…" : "Check my wallet"}
             </button>
@@ -131,8 +132,8 @@ export function ExitView() {
                         {h.amount !== null ? `${amount(h.amount, 2)} held · ${usd(h.amount * (h.token.price ?? 0))}` : `${usdCompact(h.token.liquidityUsd)} liquidity`}
                       </span>
                     </span>
-                    <span className={cn("num text-sm", view?.multiple == null ? "text-faint" : view.multiple < 1 ? "text-discount" : "text-premium")}>
-                      {view && view.backingPerShare <= 0 ? "n/a" : perDollar(view?.multiple)}
+                    <span className={cn("num text-sm", multipleTone(view?.multiple))}>
+                      {h.row.kind === "operating" ? "—" : view && view.backingPerShare <= 0 ? "n/a" : perDollar(view?.multiple)}
                     </span>
                   </button>
                 </li>
@@ -162,8 +163,8 @@ function ActivePanel({ holding }: { holding: Holding }) {
           </h2>
         </div>
         <div className="text-right">
-          <p className="eyebrow">Headline · {LENS_COPY[lens].short}</p>
-          <p className={cn("num mt-2 text-[1.7rem] leading-none", empty || (view?.multiple ?? 2) >= 1 ? "text-premium" : "text-discount")}>{empty ? "n/a" : perDollar(view?.multiple)}</p>
+          <p className="label">Headline · {LENS_COPY[lens].short}</p>
+          <p className={cn("num mt-2 text-[1.7rem] leading-none", multipleTone(view?.multiple, empty))}>{empty ? "n/a" : perDollar(view?.multiple)}</p>
           <p className="mt-1 text-xs text-faint">per $1.00 of backing, at mid</p>
         </div>
       </div>

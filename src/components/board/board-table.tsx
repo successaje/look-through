@@ -15,12 +15,13 @@ import { Num } from "@/components/ui/num";
 import { Sparkline } from "@/components/ui/sparkline";
 import { Hint } from "@/components/ui/tooltip";
 import { GLOSSARY } from "@/lib/glossary";
+import { multipleTone } from "@/lib/tone";
 
-type SortKey = "treasury" | "multiple" | "liquidity" | "price" | "vsShare";
+type SortKey = "treasury" | "multiple" | "liquidity" | "price";
 
 const KIND_LABEL = { treasury: null, hybrid: "Part business", operating: "Operating business" } as const;
 
-export function BoardTable({ board, rows, limit }: { board: Board; rows: CompanyRow[]; limit?: number }) {
+export function BoardTable({ rows, limit }: { board?: Board; rows: CompanyRow[]; limit?: number }) {
   const { lens } = useLens();
   const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: "treasury", dir: -1 });
 
@@ -36,8 +37,6 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
           return t?.liquidityUsd ?? null;
         case "price":
           return t?.price ?? null;
-        case "vsShare":
-          return t?.vsShare ?? null;
       }
     };
     const live = rows.filter((r) => r.primaryToken >= 0);
@@ -75,26 +74,25 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
     <>
       {/* Desktop: a dense table */}
       <div className="hidden overflow-x-auto md:block">
-        <table className="w-full min-w-[1000px] border-collapse text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap">
+        <table className="w-full min-w-[900px] border-collapse text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap">
           <thead>
             <tr className="border-b border-line text-left text-xs text-faint">
               <th scope="col" className="py-3 pl-4 pr-3 font-normal">Company</th>
               {head("treasury", "Crypto held", "text-right", GLOSSARY.cryptoHeld)}
-              <th scope="col" className="px-2.5 py-3 font-normal">Token</th>
+              <th scope="col" className="px-2 py-3 font-normal">Token</th>
               {head("price", "Token price", "text-right")}
-              <th scope="col" className="px-2.5 py-3 text-right font-normal">
+              <th scope="col" className="px-2 py-3 text-right font-normal">
                 Backing
                 <Hint className="ml-1.5 translate-y-0.5">{GLOSSARY.backing}</Hint>
               </th>
               {head("multiple", "You pay per $1.00", "w-[196px]", GLOSSARY.youPay)}
-              {head("vsShare", "vs share", "text-right", GLOSSARY.vsShare)}
               {head("liquidity", "Liquidity", "text-right", GLOSSARY.liquidity)}
               <th scope="col" className="py-3 pl-3 pr-4 text-right font-normal">7 days</th>
             </tr>
           </thead>
           <tbody>
             {sorted.map((r, i) => (
-              <Row key={r.entityId} r={r} i={i} marketOpen={board.clock.open} />
+              <Row key={r.entityId} r={r} i={i} />
             ))}
           </tbody>
         </table>
@@ -110,7 +108,7 @@ export function BoardTable({ board, rows, limit }: { board: Board; rows: Company
   );
 }
 
-function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boolean }) {
+function Row({ r, i }: { r: CompanyRow; i: number }) {
   const { lens } = useLens();
   const t = r.tokens[r.primaryToken];
   const { lens: used, view, fellBack } = pickLens(lens, r, t);
@@ -130,7 +128,7 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
           <Monogram ticker={r.ticker} />
           <span className="min-w-0">
             <span className="flex items-center gap-2">
-              <span className="max-w-[170px] truncate font-medium text-fg" title={r.name}>{r.name}</span>
+              <span className="max-w-[190px] truncate font-medium text-fg" title={r.name}>{r.name}</span>
               <ArrowUpRight className="size-3.5 shrink-0 text-faint opacity-0 transition-opacity group-hover:opacity-100" />
             </span>
             <span className="mt-0.5 flex items-center gap-2.5">
@@ -142,13 +140,13 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
           </span>
         </Link>
       </td>
-      <td className="px-2.5 py-3 text-right">
+      <td className="px-2 py-3 text-right">
         <Num value={r.cryptoValueUsd} format={usdCompact} className="text-fg" />
         <div className="num mt-0.5 text-xs text-faint">
           {amount(r.reserves[0].amount)} {r.reserves[0].symbol}
         </div>
       </td>
-      <td className="px-2.5 py-3">
+      <td className="px-2 py-3">
         {t ? (
           <span className="flex items-center gap-2">
             <span className="num text-fg">{t.symbol}</span>
@@ -159,38 +157,39 @@ function Row({ r, i, marketOpen }: { r: CompanyRow; i: number; marketOpen: boole
           <span className="text-xs text-faint">No live market</span>
         )}
       </td>
-      <td className="px-2.5 py-3 text-right">
+      <td className="px-2 py-3 text-right">
         <Num value={t?.price} format={(v) => usd(v, { precise: true })} className="text-fg" flash />
         {t?.change24h != null && <div className={cn("num mt-0.5 text-xs", t.change24h >= 0 ? "text-discount" : "text-premium")}>{pct(t.change24h / 100)}</div>}
       </td>
-      <td className="px-2.5 py-3 text-right">
+      <td className="px-2 py-3 text-right">
         <Num value={view && view.backingPerShare > 0 ? view.backingPerShare : null} format={(v) => usd(v, { precise: true })} className="text-fg" />
         <div className="mt-0.5 text-xs text-faint" title={fellBack ? "The selected lens has no data for this company; showing the strictest available." : LENS_COPY[used].blurb}>
           {LENS_COPY[used].short}
           {fellBack && " *"}
         </div>
       </td>
-      <td className="px-2.5 py-3">
+      <td className="px-2 py-3">
         {view && view.backingPerShare <= 0 ? (
           <Pill tone="premium" title="Debt and preferred stock exceed the value of the crypto. Nothing is left for common shareholders on this lens.">
             Nothing left after debt
           </Pill>
         ) : (
           <div className="flex items-center gap-3">
-            <Num
-              value={view?.multiple}
-              format={perDollar}
-              className={cn("w-[62px] shrink-0 text-right text-[15px]", view?.multiple == null ? "" : view.multiple < 1 ? "text-discount" : "text-premium")}
-            />
-            {kind ? <Pill title="Most of this company's value is its business, not its crypto. The multiple is not a discount or premium in the usual sense.">{kind}</Pill> : <DollarMeter multiple={view?.multiple ?? null} size="sm" className="max-w-[84px]" />}
+            {r.kind === "operating" ? (
+              // Crypto is a sliver of what you pay for here; a multiple in the hundreds or thousands is noise, not information.
+              <span className="w-[62px] shrink-0 text-right text-[15px] text-faint">—</span>
+            ) : (
+              <Num value={view?.multiple} format={perDollar} className={cn("w-[62px] shrink-0 text-right text-[15px] font-medium", multipleTone(view?.multiple))} />
+            )}
+            {kind ? (
+              <Pill title="Most of what you pay for is the operating business, not the crypto it holds, so the figure is not a discount or premium in the usual sense.">{kind}</Pill>
+            ) : (
+              <DollarMeter multiple={view?.multiple ?? null} size="sm" className="max-w-[84px]" />
+            )}
           </div>
         )}
       </td>
-      <td className="px-2.5 py-3 text-right">
-        <span className={cn("num", t?.vsShare == null ? "text-faint" : Math.abs(t.vsShare) < 0.005 ? "text-muted" : t.vsShare < 0 ? "text-discount" : "text-premium")}>{pct(t?.vsShare)}</span>
-        {!marketOpen && t?.vsShare != null && <div className="mt-0.5 text-xs text-faint">vs last close</div>}
-      </td>
-      <td className="px-2.5 py-3 text-right">
+      <td className="px-2 py-3 text-right">
         <span className={cn("num", (t?.liquidityUsd ?? 0) < 25_000 ? "text-caution" : "text-fg")}>{usdCompact(t?.liquidityUsd)}</span>
         {t && (t.liquidityUsd ?? 0) < 25_000 && <div className="mt-0.5 text-xs text-faint">thin</div>}
       </td>
@@ -232,7 +231,7 @@ function MobileCard({ r }: { r: CompanyRow }) {
               <p className="mt-1 text-sm text-premium">Nothing left after debt</p>
             ) : (
               <div className="mt-1.5 flex items-center gap-3">
-                <span className={cn("num text-lg", view?.multiple == null ? "text-faint" : view.multiple < 1 ? "text-discount" : "text-premium")}>{perDollar(view?.multiple)}</span>
+                <span className={cn("num text-lg", multipleTone(view?.multiple))}>{perDollar(view?.multiple)}</span>
                 {kind ? <Pill>{kind}</Pill> : <DollarMeter multiple={view?.multiple ?? null} size="sm" className="max-w-[120px]" />}
               </div>
             )}

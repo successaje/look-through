@@ -57,7 +57,7 @@ export function Tooltip({ content, children, className, width = 260 }: { content
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.98 }}
                 transition={{ duration: 0.14, ease: [0.22, 1, 0.36, 1] }}
-                className="pointer-events-none fixed z-[70] block rounded-xl border border-line-strong bg-raised px-3 py-2.5 text-[12.5px] font-normal normal-case leading-relaxed tracking-normal text-muted shadow-card"
+                className="pointer-events-none fixed z-[70] block rounded-lg border border-line bg-raised px-3 py-2.5 text-[13px] font-normal normal-case leading-relaxed tracking-normal text-muted shadow-pop"
                 style={{ left: pos.x, top: pos.y, width, translateX: "-50%", translateY: pos.below ? "0%" : "-100%", fontFamily: "var(--font-sans)" }}
               >
                 {content}

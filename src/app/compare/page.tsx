@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ComparePage() {
   // The chosen pair lives in the URL, which is only known at request time.
   return (
-    <Suspense fallback={<div className="mx-auto min-h-[70vh] max-w-[1280px] px-4 pt-10 sm:px-6" />}>
+    <Suspense fallback={<div className="mx-auto min-h-[70vh] max-w-[1200px] px-4 pt-10 sm:px-6" />}>
       <CompareView />
     </Suspense>
   );

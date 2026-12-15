@@ -29,7 +29,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
     .join(" and ");
   return new ImageResponse(
     <OgCard
-      eyebrow={c ? `${c.ticker} · tokenized on Solana` : "Look-Through"}
+      label={c ? `${c.ticker} · tokenized on Solana` : "Look-Through"}
       title={c?.name.replace(/\s*\((formerly|previously)[^)]*\)/i, "") ?? "Not found"}
       lines={[held ? `Holds ${held}.` : "A crypto treasury company.", "See what each share is backed by, and what ranks ahead of you."]}
     />,

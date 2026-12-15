@@ -7,6 +7,7 @@ import { resolveLens } from "@/lib/hooks";
 import { amount, perDollar, usd } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import { DollarMeter } from "@/components/lens/dollar-meter";
+import { multipleTone } from "@/lib/tone";
 
 /** All three lenses side by side, so the reader sees how much each assumption costs. */
 export function LensLadder({ row, lenses }: { row: CompanyRow; lenses: LensSet | null }) {
@@ -38,7 +39,7 @@ export function LensLadder({ row, lenses }: { row: CompanyRow; lenses: LensSet |
             <p className="num hidden text-right text-sm text-muted sm:block" title="Backing per share">
               {available ? (empty ? "$0.00" : usd(v!.backingPerShare, { precise: true })) : "—"}
             </p>
-            <p className={cn("num text-right text-lg", !available ? "text-faint" : empty || (v!.multiple ?? 2) >= 1 ? "text-premium" : "text-discount")}>
+            <p className={cn("num text-right text-lg", !available ? "text-faint" : multipleTone(v!.multiple, empty))}>
               {!available ? "—" : empty ? "n/a" : perDollar(v!.multiple)}
             </p>
           </button>

@@ -18,7 +18,7 @@ export function Monogram({ ticker, className }: { ticker: string; className?: st
   return (
     <span
       aria-hidden
-      className={cn("grid size-9 shrink-0 place-items-center rounded-[10px] border border-line text-[10px] font-semibold tracking-wide text-fg", className)}
+      className={cn("grid size-9 shrink-0 place-items-center rounded-[10px] border border-line text-xs font-semibold tracking-wide text-fg", className)}
       style={{ background: `linear-gradient(135deg, oklch(0.7 0.09 ${h} / 0.22), oklch(0.7 0.09 ${(h + 50) % 360} / 0.06))` }}
     >
       {ticker.slice(0, 4)}
@@ -35,7 +35,7 @@ export function IssuerBadge({ issuer, className }: { issuer: IssuerId; className
         </>
       }
     >
-      <span className={cn("inline-flex items-center rounded-full border border-line px-2 py-0.5 text-[10.5px] leading-none text-muted", className)}>{ISSUER[issuer].short}</span>
+      <span className={cn("inline-flex items-center rounded-full border border-line px-2 py-0.5 text-xs leading-none text-muted", className)}>{ISSUER[issuer].short}</span>
     </Tooltip>
   );
 }
@@ -62,7 +62,7 @@ export function Pill({ tone = "neutral", children, className, title }: { tone?: 
     caution: "border-transparent bg-caution-soft text-caution",
     lens: "border-transparent bg-lens-soft text-lens",
   } as const;
-  const pill = <span className={cn("inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] leading-5", tones[tone], className)}>{children}</span>;
+  const pill = <span className={cn("inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-xs leading-5", tones[tone], className)}>{children}</span>;
   return title ? <Tooltip content={title}>{pill}</Tooltip> : pill;
 }
 

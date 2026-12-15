@@ -7,7 +7,7 @@ export const contentType = "image/png";
 
 export default function Image() {
   return new ImageResponse(
-    <OgCard eyebrow="Tokenized treasury shares on Solana" title="See what's inside" accent="the share." lines={["What it is backed by. What ranks ahead of you.", "What you could actually sell it for."]} />,
+    <OgCard label="Tokenized treasury shares on Solana" title="See what's inside" accent="the share." lines={["What it is backed by. What ranks ahead of you.", "What you could actually sell it for."]} />,
     size,
   );
 }

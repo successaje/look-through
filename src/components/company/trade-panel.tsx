@@ -70,7 +70,7 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
         <span className="text-xs text-faint">via Jupiter</span>
       </div>
 
-      <div role="tablist" className="mt-4 grid grid-cols-2 rounded-full border border-line bg-sunken p-1">
+      <div role="tablist" className="seg mt-4 grid w-full grid-cols-2">
         {(["buy", "sell"] as const).map((s) => (
           <button
             key={s}
@@ -81,7 +81,7 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
               setRaw(s === "buy" ? "250" : "100");
               setPhase({ s: "idle" });
             }}
-            className={cn("rounded-full py-1.5 text-sm capitalize transition-colors", side === s ? "bg-raised text-fg shadow-sm" : "text-muted hover:text-fg")}
+            className="seg-item justify-center capitalize"
           >
             {s}
           </button>
@@ -90,7 +90,7 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
 
       <label className="mt-4 block">
         <span className="text-xs text-faint">{side === "buy" ? "You pay" : "You sell"}</span>
-        <span className="mt-1.5 flex items-center rounded-xl border border-line bg-sunken px-3.5 focus-within:border-lens">
+        <span className="field mt-1.5 h-12">
           <input
             inputMode="decimal"
             value={raw}
@@ -136,18 +136,18 @@ export function TradePanel({ row, token }: { row: CompanyRow; token: TokenView }
       <div className="mt-4">
         {!address ? (
           wallets.length > 0 ? (
-            <button type="button" disabled={connecting} onClick={() => connect(wallets[0])} className="h-11 w-full rounded-full bg-fg text-sm font-medium text-bg transition-opacity hover:opacity-90 disabled:opacity-50">
+            <button type="button" disabled={connecting} onClick={() => connect(wallets[0])} className="btn btn-lg btn-primary w-full">
               {connecting ? "Connecting…" : `Connect ${wallets[0].name}`}
             </button>
           ) : (
-            <p className="rounded-full border border-dashed border-line-strong py-2.5 text-center text-xs text-muted">Install a Solana wallet to trade</p>
+            <p className="rounded-lg border border-dashed border-line-strong py-3 text-center text-sm text-muted">Install a Solana wallet to trade</p>
           )
         ) : (
           <button
             type="button"
             disabled={!ack || !quote?.ok || busy || value <= 0}
             onClick={submit}
-            className="flex h-11 w-full items-center justify-center gap-2 rounded-full bg-fg text-sm font-medium text-bg transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
+            className="btn btn-lg btn-primary w-full"
           >
             {busy && <Loader2 className="size-4 animate-spin" />}
             {phase.s === "building" ? "Building trade…" : phase.s === "signing" ? "Approve in your wallet" : phase.s === "sending" ? "Sending…" : `Review ${side} in wallet`}
