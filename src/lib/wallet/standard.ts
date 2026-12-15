@@ -107,9 +107,9 @@ export const toBase64 = (bytes: Uint8Array): string => {
 };
 
 /** Wallets worth offering even when they are not installed, most used first. */
-export const KNOWN_WALLETS: { name: string; color: string; install: string; deepLink?: (url: string, origin: string) => string }[] = [
-  { name: "Phantom", color: "#ab9ff2", install: "https://phantom.com/download", deepLink: (url, origin) => `https://phantom.app/ul/browse/${encodeURIComponent(url)}?ref=${encodeURIComponent(origin)}` },
-  { name: "Solflare", color: "#fc7227", install: "https://solflare.com/download", deepLink: (url, origin) => `https://solflare.com/ul/v1/browse/${encodeURIComponent(url)}?ref=${encodeURIComponent(origin)}` },
+export const KNOWN_WALLETS: { name: string; color: string; icon?: string; install: string; deepLink?: (url: string, origin: string) => string }[] = [
+  { name: "Phantom", color: "#ab9ff2", icon: "/wallets/phantom.svg", install: "https://phantom.com/download", deepLink: (url, origin) => `https://phantom.app/ul/browse/${encodeURIComponent(url)}?ref=${encodeURIComponent(origin)}` },
+  { name: "Solflare", color: "#fc7227", icon: "/wallets/solflare.svg", install: "https://solflare.com/download", deepLink: (url, origin) => `https://solflare.com/ul/v1/browse/${encodeURIComponent(url)}?ref=${encodeURIComponent(origin)}` },
   { name: "Backpack", color: "#e33e3f", install: "https://backpack.app/download" },
 ];
 

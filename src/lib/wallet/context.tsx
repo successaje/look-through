@@ -12,6 +12,8 @@ interface WalletState {
   /** Resolves true once an account is connected. */
   connect: (wallet: StandardWallet) => Promise<boolean>;
   clearError: () => void;
+  /** Stop waiting on a wallet that has not answered. A late answer from it is ignored. */
+  cancelConnect: () => void;
   /** The wallet picker dialog. */
   pickerOpen: boolean;
   openPicker: () => void;
@@ -64,11 +66,19 @@ export function WalletProvider({ children }: { children: React.ReactNode }) {
     return onAccountChange(wallet, (a) => setAccount(a));
   }, [wallet]);
 
+  const attempt = useRef(0);
+  const cancelConnect = useCallback(() => {
+    attempt.current++;
+    setConnecting(false);
+  }, []);
+
   const connect = useCallback(async (w: StandardWallet) => {
+    const mine = ++attempt.current;
     setConnecting(true);
     setError(null);
     try {
       const a = await stdConnect(w);
+      if (mine !== attempt.current) return false;
       if (!a) throw new Error(`No Solana account was shared. In ${w.name}, add or enable a Solana account and try again.`);
       setWallet(w);
       setAccount(a);
@@ -77,10 +87,10 @@ export function WalletProvider({ children }: { children: React.ReactNode }) {
       } catch {}
       return true;
     } catch (e) {
-      setError(connectError(e, w.name));
+      if (mine === attempt.current) setError(connectError(e, w.name));
       return false;
     } finally {
-      setConnecting(false);
+      if (mine === attempt.current) setConnecting(false);
     }
   }, []);
 
@@ -104,8 +114,8 @@ export function WalletProvider({ children }: { children: React.ReactNode }) {
   );
 
   const value = useMemo<WalletState>(
-    () => ({ wallets, wallet, address: account?.address ?? null, connecting, error, connect, clearError, pickerOpen, openPicker, closePicker, disconnect, sign }),
-    [wallets, wallet, account, connecting, error, connect, clearError, pickerOpen, openPicker, closePicker, disconnect, sign],
+    () => ({ wallets, wallet, address: account?.address ?? null, connecting, error, connect, clearError, cancelConnect, pickerOpen, openPicker, closePicker, disconnect, sign }),
+    [wallets, wallet, account, connecting, error, connect, clearError, cancelConnect, pickerOpen, openPicker, closePicker, disconnect, sign],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

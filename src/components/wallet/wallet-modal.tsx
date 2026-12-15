@@ -16,9 +16,20 @@ const norm = (name: string) => name.toLowerCase().replace(/\s*wallet$/, "").trim
  * get them, so the list never looks empty or unfamiliar.
  */
 export function WalletModal() {
-  const { wallets, pickerOpen, closePicker, connect, error, clearError } = useWallet();
+  const { wallets, pickerOpen, closePicker, connect, error, clearError, cancelConnect } = useWallet();
   const mounted = useMounted();
   const [pending, setPending] = useState<string | null>(null);
+  // Some wallets open their approval window slowly, or not at all. After a while, say where to look.
+  const [slow, setSlow] = useState(false);
+
+  useEffect(() => {
+    if (!pending) return;
+    const id = setTimeout(() => setSlow(true), 8000);
+    return () => {
+      clearTimeout(id);
+      setSlow(false);
+    };
+  }, [pending]);
 
   useEffect(() => {
     if (!pickerOpen) return;
@@ -46,11 +57,18 @@ export function WalletModal() {
   const pick = async (w: StandardWallet) => {
     setPending(w.name);
     const ok = await connect(w);
-    setPending(null);
+    // Only clear the spinner if this is still the wallet being waited on.
+    setPending((p) => (p === w.name ? null : p));
     if (ok) closePicker();
   };
 
+  const cancel = () => {
+    setPending(null);
+    cancelConnect();
+  };
+
   const close = () => {
+    cancel();
     clearError();
     closePicker();
   };
@@ -86,7 +104,7 @@ export function WalletModal() {
                 <ul className="mt-2 space-y-1.5">
                   {detected.map((w) => (
                     <li key={w.name}>
-                      <button type="button" autoFocus={w === detected[0]} disabled={pending !== null} onClick={() => pick(w)} className="flex w-full items-center gap-3 rounded-xl border border-line px-3.5 py-3 text-left transition-colors hover:border-line-strong hover:bg-sunken disabled:opacity-60">
+                      <button type="button" autoFocus={w === detected[0]} disabled={pending === w.name} onClick={() => pick(w)} className="flex w-full items-center gap-3 rounded-xl border border-line px-3.5 py-3 text-left transition-colors hover:border-line-strong hover:bg-sunken disabled:cursor-default">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src={w.icon} alt="" className="size-8 rounded-lg" />
                         <span className="min-w-0 flex-1 truncate text-[15px] font-medium text-fg">{w.name}</span>
@@ -102,6 +120,17 @@ export function WalletModal() {
                   ))}
                 </ul>
               </>
+            )}
+
+            {pending && slow && !error && (
+              <div className="mt-3 flex items-start justify-between gap-3 rounded-lg bg-sunken px-3 py-2.5 text-sm leading-relaxed text-muted">
+                <p>
+                  Still waiting for {pending}. If no window opened, click the {pending} icon in your browser toolbar, unlock it and approve the request.
+                </p>
+                <button type="button" onClick={cancel} className="shrink-0 font-medium text-fg underline underline-offset-2">
+                  Cancel
+                </button>
+              </div>
             )}
 
             {error && (
@@ -124,9 +153,14 @@ export function WalletModal() {
                     return (
                       <li key={k.name}>
                         <a href={href} target="_blank" rel="noreferrer" className="flex w-full items-center gap-3 rounded-xl border border-line px-3.5 py-3 transition-colors hover:border-line-strong hover:bg-sunken">
-                          <span className="grid size-8 place-items-center rounded-lg text-sm font-semibold text-white" style={{ background: k.color }} aria-hidden>
-                            {k.name[0]}
-                          </span>
+                          {k.icon ? (
+                            // eslint-disable-next-line @next/next/no-img-element
+                            <img src={k.icon} alt="" className="size-8 rounded-lg" />
+                          ) : (
+                            <span className="grid size-8 place-items-center rounded-lg text-sm font-semibold text-white" style={{ background: k.color }} aria-hidden>
+                              {k.name[0]}
+                            </span>
+                          )}
                           <span className="min-w-0 flex-1 text-[15px] font-medium text-fg">{k.name}</span>
                           <span className="flex items-center gap-1 text-xs text-muted">
                             {touch && k.deepLink ? "Open in app" : "Install"} <ArrowUpRight className="size-3.5" />
