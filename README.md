@@ -90,7 +90,7 @@ CoinGecko data is the product. Nothing renders without it.
 | Price history | `/coins/{id}/market_chart` | 180-day look-through history |
 | Token pools (with a key) | `/onchain/networks/solana/tokens/{mint}/pools` | Venues and pool liquidity |
 
-The universe is generated, not hand-typed: `scripts/build-universe.mjs` joins treasury holders, entity ids and Solana token mints by exchange ticker. At the time of writing that is 33 companies and 56 tokens across five issuers.
+The universe is generated, not hand-typed: `scripts/build-universe.mjs` joins treasury holders, entity ids and Solana token mints by exchange ticker. At the time of writing that is 32 companies and 55 tokens across five issuers.
 
 Attribution appears in the footer, on the board, on each company page and in the methodology.
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:25:32.891Z",
+  "generatedAt": "2026-12-15T04:56:05.787Z",
   "source": "CoinGecko API",
   "companies": [
     {
@@ -11,7 +11,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 36963393701,
+      "treasuryUsd": 38124703651,
       "tokens": [
         {
           "coinId": "microstrategy-ondo-tokenized-stock",
@@ -46,7 +46,7 @@
         "ethereum",
         "bitcoin"
       ],
-      "treasuryUsd": 8040989129,
+      "treasuryUsd": 8414184464,
       "tokens": [
         {
           "coinId": "bitmine-immersion-technologies-ondo-tokenized-stocks",
@@ -73,7 +73,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 1884027429,
+      "treasuryUsd": 1979223777,
       "tokens": [
         {
           "coinId": "strive-ondo-tokenized",
@@ -93,7 +93,7 @@
       "reserves": [
         "ethereum"
       ],
-      "treasuryUsd": 1171848049,
+      "treasuryUsd": 1223003908,
       "tokens": [
         {
           "coinId": "sharplink-gaming-inc-ondo-tokenized-stock",
@@ -122,7 +122,7 @@
         "ethereum",
         "solana"
       ],
-      "treasuryUsd": 1085403438,
+      "treasuryUsd": 1118397316,
       "tokens": [
         {
           "coinId": "galaxy-digital-ondo-tokenized",
@@ -150,7 +150,7 @@
         "bitcoin",
         "ethereum"
       ],
-      "treasuryUsd": 1047231678,
+      "treasuryUsd": 1079073493,
       "tokens": [
         {
           "coinId": "bullish-ondo-tokenized-stocks",
@@ -178,7 +178,7 @@
         "bitcoin",
         "ethereum"
       ],
-      "treasuryUsd": 979694741,
+      "treasuryUsd": 1011996182,
       "tokens": [
         {
           "coinId": "coinbase-global-backpack-securities",
@@ -212,7 +212,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 885170302,
+      "treasuryUsd": 911910750,
       "tokens": [
         {
           "coinId": "mara-holdings-ondo-tokenized-stock",
@@ -239,7 +239,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 593842393,
+      "treasuryUsd": 611782005,
       "tokens": [
         {
           "coinId": "hut-8-ondo-tokenized",
@@ -247,26 +247,6 @@
           "name": "Hut 8 (Ondo Tokenized)",
           "issuer": "ondo",
           "mint": "f7iz4BQsnjw95EUyFiBKAnKgo7oBrycfzQdtmDwondo"
-        }
-      ]
-    },
-    {
-      "entityId": "cleanspark",
-      "ticker": "CLSK",
-      "name": "CleanSpark",
-      "country": "US",
-      "figi": "BBG001MB89V6",
-      "reserves": [
-        "bitcoin"
-      ],
-      "treasuryUsd": 584043300,
-      "tokens": [
-        {
-          "coinId": "cleanspark-xstock",
-          "symbol": "CLSKX",
-          "name": "CleanSpark xStock",
-          "issuer": "xstocks",
-          "mint": "Xsn3H7ACEpSF2ULxeiD6kW4jRZXpurh8ZPttyfoS56W"
         }
       ]
     },
@@ -279,7 +259,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 499016655,
+      "treasuryUsd": 514091640,
       "tokens": [
         {
           "coinId": "tesla-backpack-securities",
@@ -320,7 +300,7 @@
       "reserves": [
         "solana"
       ],
-      "treasuryUsd": 485783547,
+      "treasuryUsd": 482928416,
       "tokens": [
         {
           "coinId": "forward-industries-inc-backpack-securities",
@@ -340,7 +320,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 413736794,
+      "treasuryUsd": 426235527,
       "tokens": [
         {
           "coinId": "trump-media-technology-group-corp-common-stock-backpack-securities",
@@ -367,7 +347,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 400505417,
+      "treasuryUsd": 412604438,
       "tokens": [
         {
           "coinId": "block-ondo-tokenized-stocks",
@@ -395,7 +375,7 @@
         "bitcoin",
         "ethereum"
       ],
-      "treasuryUsd": 212906362,
+      "treasuryUsd": 219386712,
       "tokens": [
         {
           "coinId": "gemini-space-station-ondo-tokenized-stock",
@@ -416,7 +396,7 @@
         "bitcoin",
         "solana"
       ],
-      "treasuryUsd": 184825647,
+      "treasuryUsd": 189769631,
       "tokens": [
         {
           "coinId": "bitgo-holdings-ondo-tokenized-stock",
@@ -444,7 +424,7 @@
         "ethereum",
         "bitcoin"
       ],
-      "treasuryUsd": 169749631,
+      "treasuryUsd": 177157551,
       "tokens": [
         {
           "coinId": "bit-digital-xstock",
@@ -464,7 +444,7 @@
       "reserves": [
         "solana"
       ],
-      "treasuryUsd": 144768795,
+      "treasuryUsd": 143917935,
       "tokens": [
         {
           "coinId": "dfdv-xstock",
@@ -484,7 +464,7 @@
       "reserves": [
         "solana"
       ],
-      "treasuryUsd": 114922172,
+      "treasuryUsd": 114246731,
       "tokens": [
         {
           "coinId": "helius-medical-technologies-xstock",
@@ -504,7 +484,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 104841626,
+      "treasuryUsd": 108008827,
       "tokens": [
         {
           "coinId": "riot-platforms-ondo-tokenized-stock",
@@ -531,7 +511,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 79346640,
+      "treasuryUsd": 81743653,
       "tokens": [
         {
           "coinId": "bitfufu-xstock",
@@ -551,7 +531,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 65038229,
+      "treasuryUsd": 67002994,
       "tokens": [
         {
           "coinId": "cipher-mining-ondo-tokenized-stock",
@@ -571,7 +551,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 36768279,
+      "treasuryUsd": 37879026,
       "tokens": [
         {
           "coinId": "core-scientific-ondo-tokenized",
@@ -591,7 +571,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 36534141,
+      "treasuryUsd": 37637815,
       "tokens": [
         {
           "coinId": "figma-ord-shs-ondo-tokenized-stock",
@@ -620,7 +600,7 @@
         "ethereum",
         "solana"
       ],
-      "treasuryUsd": 31483106,
+      "treasuryUsd": 32418066,
       "tokens": [
         {
           "coinId": "exodus-movement-ondo-tokenized",
@@ -640,7 +620,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 22850098,
+      "treasuryUsd": 23540385,
       "tokens": [
         {
           "coinId": "figure-technology-solutions-ondo-tokenized-stock",
@@ -660,7 +640,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 9140039,
+      "treasuryUsd": 9416154,
       "tokens": [
         {
           "coinId": "rum-group-inc-backpack-securities",
@@ -680,7 +660,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 7197564,
+      "treasuryUsd": 7414998,
       "tokens": [
         {
           "coinId": "hive-digital-technologies-ondo-tokenized",
@@ -701,7 +681,7 @@
         "bitcoin",
         "ethereum"
       ],
-      "treasuryUsd": 5507592,
+      "treasuryUsd": 5704882,
       "tokens": [
         {
           "coinId": "circle-internet-group-backpack-securities",
@@ -742,7 +722,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 173435,
+      "treasuryUsd": 178675,
       "tokens": [
         {
           "coinId": "terawulf-backpack-securities",
@@ -776,7 +756,7 @@
       "reserves": [
         "bitcoin"
       ],
-      "treasuryUsd": 43359,
+      "treasuryUsd": 44669,
       "tokens": [
         {
           "coinId": "gamestop-ondo-tokenized-stock",

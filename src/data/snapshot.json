@@ -1,26 +1,44 @@
 {
-  "generatedAt": "2026-12-15T04:54:03.861Z",
+  "generatedAt": "2026-12-15T04:56:43.083Z",
   "source": "CoinGecko API",
   "entities": {
     "strategy": {
-      "capturedAt": "2026-12-05T19:26:38.402Z",
+      "capturedAt": "2026-12-15T04:56:07.393Z",
       "name": "Strategy",
       "symbol": "MSTR.US",
       "website": "https://www.strategy.com/",
       "twitter": "Strategy",
-      "mNav": 0.97,
-      "treasuryPerShareUsd": 85.61237852168351,
+      "mNav": 0.88,
+      "treasuryPerShareUsd": 88.70696080153073,
       "holdings": [
         {
           "coinId": "bitcoin",
-          "amount": 852500,
-          "amountPerShare": 0.001983803783771205,
-          "shareOfSupplyPct": 4.06,
-          "entryValueUsd": 64299007680,
-          "averageEntryUsd": 75424.05592961877
+          "amount": 853500,
+          "amountPerShare": 0.001986130826332814,
+          "shareOfSupplyPct": 4.064,
+          "entryValueUsd": 64346937680,
+          "averageEntryUsd": 75391.8426244874
         }
       ],
       "transactions": [
+        {
+          "date": 1797206400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 500,
+          "balance": 853500,
+          "valueUsd": 23795000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt85b3447a22745696/6b1f6fbaafae8d4e86da4b3d/form-8-k_12-14-2026.pdf"
+        },
+        {
+          "date": 1796601600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 500,
+          "balance": 853000,
+          "valueUsd": 24135000,
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltd3364fd9523fa762/6b163308fbae7d38b259774d/form-8-k_12-7-2026.pdf"
+        },
         {
           "date": 1795996800000,
           "coinId": "bitcoin",
@@ -902,35 +920,17 @@
           "balance": 189150,
           "valueUsd": 615000000,
           "sourceUrl": "https://www.strategy.com/purchases"
-        },
-        {
-          "date": 1701216000000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 16130,
-          "balance": 174530,
-          "valueUsd": 593577600,
-          "sourceUrl": "https://www.strategy.com/purchases"
-        },
-        {
-          "date": 1698710400000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 155,
-          "balance": 158400,
-          "valueUsd": 5218810,
-          "sourceUrl": "https://www.strategy.com/purchases"
         }
       ]
     },
     "bitmine": {
-      "capturedAt": "2026-12-05T19:26:54.865Z",
+      "capturedAt": "2026-12-15T04:56:08.512Z",
       "name": "BitMine Immersion",
       "symbol": "BMNR.US",
       "website": "https://www.bitminetech.io/",
       "twitter": "BitMNR",
-      "mNav": 0.92,
-      "treasuryPerShareUsd": 13.336860211541316,
+      "mNav": 0.81,
+      "treasuryPerShareUsd": 13.948549281025562,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -942,14 +942,32 @@
         },
         {
           "coinId": "ethereum",
-          "amount": 6093204,
-          "amountPerShare": 0.01010096314838453,
-          "shareOfSupplyPct": 4.983,
+          "amount": 6109405,
+          "amountPerShare": 0.010127820234404788,
+          "shareOfSupplyPct": 4.995,
           "entryValueUsd": null,
           "averageEntryUsd": null
         }
       ],
       "transactions": [
+        {
+          "date": 1797206400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 7578,
+          "balance": 6109405,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html"
+        },
+        {
+          "date": 1796601600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 8623,
+          "balance": 6101827,
+          "valueUsd": null,
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-10-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302958908.html"
+        },
         {
           "date": 1795996800000,
           "coinId": "ethereum",
@@ -1276,19 +1294,19 @@
         },
         {
           "date": 1774828800000,
-          "coinId": "ethereum",
+          "coinId": "bitcoin",
           "type": "buy",
-          "change": 71179,
-          "balance": 4732082,
+          "change": 1,
+          "balance": 197,
           "valueUsd": null,
           "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-732-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-7-billion-302728176.html?tc=eml_cleartime"
         },
         {
           "date": 1774828800000,
-          "coinId": "bitcoin",
+          "coinId": "ethereum",
           "type": "buy",
-          "change": 1,
-          "balance": 197,
+          "change": 71179,
+          "balance": 4732082,
           "valueUsd": null,
           "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-4-732-million-tokens-and-total-crypto-and-total-cash-holdings-of-10-7-billion-302728176.html?tc=eml_cleartime"
         },
@@ -1458,10 +1476,10 @@
           "date": 1764460800000,
           "coinId": "ethereum",
           "type": "buy",
-          "change": 96798,
-          "balance": 3726499,
+          "change": 0,
+          "balance": 3737140,
           "valueUsd": null,
-          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-3-73-million-tokens-and-total-crypto-and-cash-holdings-of-12-1-billion-302628921.html"
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226002084/form10-q.htm"
         },
         {
           "date": 1764460800000,
@@ -1476,10 +1494,10 @@
           "date": 1764460800000,
           "coinId": "ethereum",
           "type": "buy",
-          "change": 0,
-          "balance": 3737140,
+          "change": 96798,
+          "balance": 3726499,
           "valueUsd": null,
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226002084/form10-q.htm"
+          "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-bmnr-announces-eth-holdings-reach-3-73-million-tokens-and-total-crypto-and-cash-holdings-of-12-1-billion-302628921.html"
         },
         {
           "date": 1763942400000,
@@ -1682,24 +1700,51 @@
       ]
     },
     "strive": {
-      "capturedAt": "2026-12-05T19:27:11.098Z",
+      "capturedAt": "2026-12-15T04:56:09.631Z",
       "name": "Strive",
       "symbol": "ASST.US",
       "website": "https://strive.com/",
       "twitter": "strive",
       "mNav": null,
-      "treasuryPerShareUsd": 14.7360775876093,
+      "treasuryPerShareUsd": 15.542148622488519,
       "holdings": [
         {
           "coinId": "bitcoin",
-          "amount": 43452,
-          "amountPerShare": 0.00034125500667556743,
-          "shareOfSupplyPct": 0.207,
-          "entryValueUsd": 3810255144,
-          "averageEntryUsd": 87688.83236674951
+          "amount": 44309,
+          "amountPerShare": 0.0003479855493599309,
+          "shareOfSupplyPct": 0.211,
+          "entryValueUsd": 3849838577,
+          "averageEntryUsd": 86886.15353539913
         }
       ],
       "transactions": [
+        {
+          "date": 1796947200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 99,
+          "balance": 44309,
+          "valueUsd": 4982373,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026078732/asst-20261214.htm"
+        },
+        {
+          "date": 1796428800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 668,
+          "balance": 44210,
+          "valueUsd": 30006560,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026077537/asst-20261207.htm"
+        },
+        {
+          "date": 1796342400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 90,
+          "balance": 43542,
+          "valueUsd": 4594500,
+          "sourceUrl": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001920406/000162828026077537/asst-20261207.htm"
+        },
         {
           "date": 1795737600000,
           "coinId": "bitcoin",
@@ -2099,13 +2144,13 @@
       ]
     },
     "sharplink": {
-      "capturedAt": "2026-12-05T19:28:44.397Z",
+      "capturedAt": "2026-12-15T04:56:10.752Z",
       "name": "SharpLink",
       "symbol": "SBET.US",
       "website": "https://www.sharplink.com/",
       "twitter": "SharpLinkGaming",
       "mNav": null,
-      "treasuryPerShareUsd": 5.380611101757284,
+      "treasuryPerShareUsd": 5.630254617177756,
       "holdings": [
         {
           "coinId": "ethereum",
@@ -2309,13 +2354,13 @@
       ]
     },
     "galaxy-digital-holdings-ltd": {
-      "capturedAt": "2026-12-05T19:29:00.197Z",
+      "capturedAt": "2026-12-15T04:56:11.891Z",
       "name": "Galaxy Digital Holdings Ltd",
       "symbol": "GLXY.US",
       "website": "https://www.galaxy.com/",
       "twitter": "GalaxyHQ",
-      "mNav": 6.3,
-      "treasuryPerShareUsd": 2.9630756110039598,
+      "mNav": 5.62,
+      "treasuryPerShareUsd": 3.062175088079527,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -2631,13 +2676,13 @@
       ]
     },
     "bullish": {
-      "capturedAt": "2026-12-05T19:29:17.245Z",
+      "capturedAt": "2026-12-15T04:56:13.074Z",
       "name": "Bullish",
       "symbol": "BLSH.US",
       "website": "https://bullish.com/",
       "twitter": "bullish",
-      "mNav": 3.04,
-      "treasuryPerShareUsd": 6.945765162465102,
+      "mNav": 3.47,
+      "treasuryPerShareUsd": 7.180758492070466,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -2759,13 +2804,13 @@
       ]
     },
     "coinbase-global": {
-      "capturedAt": "2026-12-05T19:30:50.726Z",
+      "capturedAt": "2026-12-15T04:56:14.249Z",
       "name": "Coinbase Global",
       "symbol": "COIN.US",
       "website": "https://www.coinbase.com/en-gb",
       "twitter": "coinbase",
-      "mNav": 23.25,
-      "treasuryPerShareUsd": 3.6880585960221843,
+      "mNav": 23.31,
+      "treasuryPerShareUsd": 3.822943155046784,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -2977,13 +3022,13 @@
       ]
     },
     "mara-holdings": {
-      "capturedAt": "2026-12-05T19:31:07.378Z",
+      "capturedAt": "2026-12-15T04:56:15.361Z",
       "name": "MARA Holdings",
       "symbol": "MARA.US",
       "website": "https://ir.mara.com/",
       "twitter": "MARA",
-      "mNav": 5.37,
-      "treasuryPerShareUsd": 2.2824937493128608,
+      "mNav": 4.89,
+      "treasuryPerShareUsd": 2.3610568077186227,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -3601,13 +3646,13 @@
       ]
     },
     "hut-8-mining-corp": {
-      "capturedAt": "2026-12-05T19:31:23.846Z",
+      "capturedAt": "2026-12-15T04:56:16.470Z",
       "name": "Hut 8 Mining Corp",
       "symbol": "HUT.US",
       "website": "https://www.hut8.com/",
       "twitter": "Hut8Corp",
-      "mNav": 9.88,
-      "treasuryPerShareUsd": 6.325875074916323,
+      "mNav": 8.75,
+      "treasuryPerShareUsd": 6.5436106516852925,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -3963,332 +4008,14 @@
         }
       ]
     },
-    "cleanspark": {
-      "capturedAt": "2026-12-05T19:31:41.136Z",
-      "name": "CleanSpark",
-      "symbol": "CLSK.US",
-      "website": "https://www.cleanspark.com/",
-      "twitter": "CleanSpark_Inc",
-      "mNav": 3.54,
-      "treasuryPerShareUsd": 2.265470990413732,
-      "holdings": [
-        {
-          "coinId": "bitcoin",
-          "amount": 13470,
-          "amountPerShare": 0.000052449186200451676,
-          "shareOfSupplyPct": 0.064,
-          "entryValueUsd": null,
-          "averageEntryUsd": null
-        }
-      ],
-      "transactions": [
-        {
-          "date": 1780531200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 17,
-          "balance": 13470,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-May-2026-Operational-Update/default.aspx"
-        },
-        {
-          "date": 1778025600000,
-          "coinId": "bitcoin",
-          "type": "sell",
-          "change": -108,
-          "balance": 13453,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-April-2026-Operational-Update/default.aspx"
-        },
-        {
-          "date": 1775520000000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 198,
-          "balance": 13561,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-March-2026-Operational-Update/default.aspx"
-        },
-        {
-          "date": 1772668800000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 264,
-          "balance": 13363,
-          "valueUsd": null,
-          "sourceUrl": "https://www.prnewswire.com/news-releases/cleanspark-releases-february-2026-operational-update-302704910.html"
-        },
-        {
-          "date": 1767657600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 45,
-          "balance": 13099,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-December-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1764720000000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 21,
-          "balance": 13054,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-November-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1762214400000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 22,
-          "balance": 13033,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-October-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1759449600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 184,
-          "balance": 13011,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-September-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1756857600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 124,
-          "balance": 12827,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-August-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1754352000000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 95,
-          "balance": 12703,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-July-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1751241600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 106,
-          "balance": 12608,
-          "valueUsd": null,
-          "sourceUrl": "https://bitcoinmagazine.com/news/cleanspark-announces-mining-685-bitcoin-worth-over-74-million-in-june"
-        },
-        {
-          "date": 1748649600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 401,
-          "balance": 12502,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-May-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1745971200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 232,
-          "balance": 12101,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-April-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1743379200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 692,
-          "balance": 11869,
-          "valueUsd": null,
-          "sourceUrl": "https://x.com/CleanSpark_Inc/status/1908147099234889989"
-        },
-        {
-          "date": 1740700800000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 621,
-          "balance": 11177,
-          "valueUsd": null,
-          "sourceUrl": "https://x.com/HODL15Caphttps://x.com/CleanSpark_Inc/status/1897289643793477837"
-        },
-        {
-          "date": 1738713600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 459,
-          "balance": 10556,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-January-2025-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1736380800000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 145,
-          "balance": 10097,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Achieves-More-Than-10000-Bitcoin-Held/default.aspx"
-        },
-        {
-          "date": 1736121600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 655,
-          "balance": 9952,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2025/CleanSpark-Releases-December-2024-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1732924800000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 596,
-          "balance": 9297,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2024/CleanSpark-Releases-November-2024-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1730678400000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 652,
-          "balance": 8701,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2024/CleanSpark-Releases-October-2024-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1727654400000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 491,
-          "balance": 8049,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1725062400000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 0,
-          "balance": 7558,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1725062400000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 476,
-          "balance": 7558,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1722384000000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 491,
-          "balance": 7082,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1719705600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 437,
-          "balance": 6591,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1717113600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 415,
-          "balance": 6154,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1714435200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 718,
-          "balance": 5739,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1711843200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 803,
-          "balance": 5021,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1709251200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 645,
-          "balance": 4218,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2024/CleanSpark-Releases-February-2024-Bitcoin-Mining-Update/default.aspx"
-        },
-        {
-          "date": 1706832000000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 1262,
-          "balance": 3573,
-          "valueUsd": null,
-          "sourceUrl": "https://www.cleanspark.com/blog/cleanspark-releases-january-2024-bitcoin-mining-update"
-        },
-        {
-          "date": 1698883200000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 2168,
-          "balance": 2311,
-          "valueUsd": null,
-          "sourceUrl": "https://investors.cleanspark.com/news/news-details/2023/CleanSpark-Releases-October-2023-Bitcoin-Mining-Update-2023-_50Bd5BLR9/default.aspx"
-        },
-        {
-          "date": 1663113600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 143,
-          "balance": 143,
-          "valueUsd": null,
-          "sourceUrl": null
-        },
-        {
-          "date": 1663113600000,
-          "coinId": "bitcoin",
-          "type": "buy",
-          "change": 0,
-          "balance": 143,
-          "valueUsd": null,
-          "sourceUrl": null
-        }
-      ]
-    },
     "tesla": {
-      "capturedAt": "2026-12-05T19:33:14.802Z",
+      "capturedAt": "2026-12-15T04:56:17.588Z",
       "name": "Tesla",
       "symbol": "TSLA.US",
       "website": "https://www.tesla.com/",
       "twitter": "Tesla",
-      "mNav": 3231.31,
-      "treasuryPerShareUsd": 0.12623700386490438,
+      "mNav": 2766.17,
+      "treasuryPerShareUsd": 0.13008250883607697,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -4339,19 +4066,19 @@
       ]
     },
     "forward-industries": {
-      "capturedAt": "2026-12-05T19:33:30.538Z",
+      "capturedAt": "2026-12-15T04:56:18.729Z",
       "name": "Forward Industries",
       "symbol": "FWDI.US",
       "website": "https://forwardindustries.com/investors/press-releases/",
       "twitter": "FWDind",
-      "mNav": 0.51,
-      "treasuryPerShareUsd": 6.403611088108341,
+      "mNav": 0.4,
+      "treasuryPerShareUsd": 6.332032343362984,
       "holdings": [
         {
           "coinId": "solana",
           "amount": 8727694,
           "amountPerShare": 0.11440154672958448,
-          "shareOfSupplyPct": 1.472,
+          "shareOfSupplyPct": 1.468,
           "entryValueUsd": null,
           "averageEntryUsd": null
         }
@@ -4450,13 +4177,13 @@
       ]
     },
     "trump-media-technology-group-corp": {
-      "capturedAt": "2026-12-05T19:33:48.022Z",
+      "capturedAt": "2026-12-15T04:56:19.879Z",
       "name": "Trump Media & Technology Group Corp.",
       "symbol": "DJT.US",
       "website": "https://tmtgcorp.com",
       "twitter": null,
-      "mNav": 4.29,
-      "treasuryPerShareUsd": 1.576787288168643,
+      "mNav": 3.61,
+      "treasuryPerShareUsd": 1.627899567652285,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -4470,7 +4197,7 @@
           "coinId": "crypto-com-chain",
           "amount": 756079523,
           "amountPerShare": 2.7202976289846728,
-          "shareOfSupplyPct": 1.455,
+          "shareOfSupplyPct": 1.454,
           "entryValueUsd": 113949300,
           "averageEntryUsd": 0.15071073416704608
         }
@@ -4524,13 +4251,13 @@
       ]
     },
     "block": {
-      "capturedAt": "2026-12-05T19:35:22.926Z",
+      "capturedAt": "2026-12-15T04:56:20.992Z",
       "name": "Block",
       "symbol": "XYZ.US",
       "website": "https://block.xyz/",
       "twitter": "blocks",
-      "mNav": 102.03,
-      "treasuryPerShareUsd": 0.6667465436244671,
+      "mNav": 93.83,
+      "treasuryPerShareUsd": 0.6870950314941362,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -4671,13 +4398,13 @@
       ]
     },
     "gemini-space-station": {
-      "capturedAt": "2026-12-05T19:35:38.694Z",
+      "capturedAt": "2026-12-15T04:56:22.170Z",
       "name": "Gemini Space Station",
       "symbol": "GEMI.US",
       "website": "https://www.gemini.com/",
       "twitter": "gemini",
-      "mNav": 3.36,
-      "treasuryPerShareUsd": 1.6222479653238184,
+      "mNav": 3.09,
+      "treasuryPerShareUsd": 1.6746257661372808,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -4754,13 +4481,13 @@
       ]
     },
     "bitgo-holdings": {
-      "capturedAt": "2026-12-05T19:37:11.902Z",
+      "capturedAt": "2026-12-15T04:56:23.340Z",
       "name": "BitGo Holdings",
       "symbol": "BTGO.US",
       "website": "https://www.bitgo.com/",
       "twitter": "BitGo",
       "mNav": null,
-      "treasuryPerShareUsd": 1.5698526426733195,
+      "treasuryPerShareUsd": 1.6151324734151227,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -4828,13 +4555,13 @@
       ]
     },
     "bit-digital": {
-      "capturedAt": "2026-12-05T19:37:28.251Z",
+      "capturedAt": "2026-12-15T04:56:24.494Z",
       "name": "Bit Digital",
       "symbol": "BTBT.US",
       "website": "https://bit-digital.com/",
       "twitter": "BitDigital_BTBT",
       "mNav": null,
-      "treasuryPerShareUsd": 0.4694439208755907,
+      "treasuryPerShareUsd": 0.49142457354917723,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -5172,19 +4899,19 @@
       ]
     },
     "defi-dev": {
-      "capturedAt": "2026-12-05T19:37:49.271Z",
+      "capturedAt": "2026-12-15T04:56:25.589Z",
       "name": "DeFi Development Corp.",
       "symbol": "DFDV.US",
       "website": "https://defidevcorp.com/",
       "twitter": "defidevcorp",
-      "mNav": 0.93,
-      "treasuryPerShareUsd": 4.451793514897303,
+      "mNav": 0.94,
+      "treasuryPerShareUsd": 4.4138747558865985,
       "holdings": [
         {
           "coinId": "solana",
           "amount": 2600948,
           "amountPerShare": 0.07973476639284999,
-          "shareOfSupplyPct": 0.439,
+          "shareOfSupplyPct": 0.438,
           "entryValueUsd": null,
           "averageEntryUsd": null
         }
@@ -5526,19 +5253,19 @@
       ]
     },
     "solana-company": {
-      "capturedAt": "2026-12-05T19:45:44.463Z",
+      "capturedAt": "2026-12-15T04:56:26.739Z",
       "name": "Solana Company",
       "symbol": "HSDT.US",
       "website": "https://www.solanacompany.co/",
       "twitter": "Solana_Company",
       "mNav": null,
-      "treasuryPerShareUsd": 1.7692550548563608,
+      "treasuryPerShareUsd": 1.755706153903139,
       "holdings": [
         {
           "coinId": "solana",
           "amount": 2064717,
           "amountPerShare": 0.031716083436498975,
-          "shareOfSupplyPct": 0.348,
+          "shareOfSupplyPct": 0.347,
           "entryValueUsd": 455149000,
           "averageEntryUsd": 220.44134862065843
         }
@@ -5583,13 +5310,13 @@
       ]
     },
     "riot-platforms": {
-      "capturedAt": "2026-12-05T19:47:18.346Z",
+      "capturedAt": "2026-12-15T04:56:27.910Z",
       "name": "Riot Platforms",
       "symbol": "RIOT.US",
       "website": "https://www.riotplatforms.com/",
       "twitter": "RiotPlatforms",
-      "mNav": 72.24,
-      "treasuryPerShareUsd": 0.27665030255076645,
+      "mNav": 60.86,
+      "treasuryPerShareUsd": 0.287960276627534,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -6027,13 +5754,13 @@
       ]
     },
     "bitfufu": {
-      "capturedAt": "2026-12-15T04:47:12.664Z",
+      "capturedAt": "2026-12-15T04:56:29.068Z",
       "name": "BITFUFU",
       "symbol": "FUFU.US",
       "website": "https://www.bitfufu.com/",
       "twitter": "BitFuFuOfficial",
       "mNav": 1.82,
-      "treasuryPerShareUsd": 0.4908335244758924,
+      "treasuryPerShareUsd": 0.4905960528372355,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -6183,13 +5910,13 @@
       ]
     },
     "cipher-mining": {
-      "capturedAt": "2026-12-15T04:47:28.060Z",
+      "capturedAt": "2026-12-15T04:56:30.305Z",
       "name": "Cipher Digital Inc (formerly Cipher Mining)",
       "symbol": "CIFR.US",
       "website": "https://www.ciphermining.com/",
       "twitter": "CipherInc",
-      "mNav": 36.92,
-      "treasuryPerShareUsd": 0.161578438258362,
+      "mNav": 36.94,
+      "treasuryPerShareUsd": 0.16151777692540328,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -6402,13 +6129,13 @@
       ]
     },
     "core-scientific": {
-      "capturedAt": "2026-12-15T04:47:43.386Z",
+      "capturedAt": "2026-12-15T04:56:31.500Z",
       "name": "Core Scientific",
       "symbol": "CORZ.US",
       "website": "https://corescientific.com/",
       "twitter": "Core_Scientific",
-      "mNav": 102.94,
-      "treasuryPerShareUsd": 0.11797391951723711,
+      "mNav": 102.98,
+      "treasuryPerShareUsd": 0.11793416125771852,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -6612,13 +6339,13 @@
       ]
     },
     "figma": {
-      "capturedAt": "2026-12-15T04:49:14.696Z",
+      "capturedAt": "2026-12-15T04:56:32.647Z",
       "name": "Figma",
       "symbol": "FIG.US",
       "website": "https://www.figma.com/",
       "twitter": "figma",
       "mNav": null,
-      "treasuryPerShareUsd": 0.07054232014221593,
+      "treasuryPerShareUsd": 0.07064715179060208,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -6642,13 +6369,13 @@
       ]
     },
     "exodus-movement": {
-      "capturedAt": "2026-12-15T04:52:01.717Z",
+      "capturedAt": "2026-12-15T04:56:33.959Z",
       "name": "Exodus Movement",
       "symbol": "EXOD.US",
       "website": "https://www.exodus.com/",
       "twitter": "exodus",
       "mNav": null,
-      "treasuryPerShareUsd": 1.0722250601298025,
+      "treasuryPerShareUsd": 1.0739457487079511,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -7021,13 +6748,13 @@
       ]
     },
     "figure-technology-solutions": {
-      "capturedAt": "2026-12-15T04:53:33.203Z",
+      "capturedAt": "2026-12-15T04:56:35.111Z",
       "name": "Figure Technology Solutions",
       "symbol": "FIGR.US",
       "website": "https://www.figure.com/",
       "twitter": "figure",
       "mNav": null,
-      "treasuryPerShareUsd": 0.10326680555904795,
+      "treasuryPerShareUsd": 0.10332338626692263,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -7051,13 +6778,13 @@
       ]
     },
     "rumble": {
-      "capturedAt": "2026-12-15T04:53:48.541Z",
+      "capturedAt": "2026-12-15T04:56:36.249Z",
       "name": "RUM Group Inc (formerly Rumble)",
       "symbol": "RUM.US",
       "website": "https://corp.rumble.com/",
       "twitter": "rumblevideo",
       "mNav": null,
-      "treasuryPerShareUsd": 0.023512738887930613,
+      "treasuryPerShareUsd": 0.02355035514792495,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -7090,13 +6817,13 @@
       ]
     },
     "hive-digital-technologies": {
-      "capturedAt": "2026-12-15T04:54:03.860Z",
+      "capturedAt": "2026-12-15T04:56:37.430Z",
       "name": "HIVE Digital Technologies",
       "symbol": "HIVE.US",
       "website": "https://www.hivedigitaltechnologies.com/",
       "twitter": "HIVEDigitalTech",
-      "mNav": 47.6,
-      "treasuryPerShareUsd": 0.02681894722141437,
+      "mNav": 47.53,
+      "treasuryPerShareUsd": 0.026857249079043567,
       "holdings": [
         {
           "coinId": "bitcoin",
@@ -7323,6 +7050,676 @@
           "balance": 60.07,
           "valueUsd": null,
           "sourceUrl": "https://www.hiveblockchain.com/medias/uploads/FS_IS4O3hb.pdf"
+        }
+      ]
+    },
+    "circle-internet-group": {
+      "capturedAt": "2026-12-15T04:56:38.571Z",
+      "name": "Circle Internet Group",
+      "symbol": "CRCL.US",
+      "website": "https://www.circle.com/",
+      "twitter": "circle",
+      "mNav": null,
+      "treasuryPerShareUsd": 0.030247901685007378,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 74,
+          "amountPerShare": 2.9007094978636665e-7,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": 2228000,
+          "averageEntryUsd": 30108.108108108107
+        },
+        {
+          "coinId": "ethereum",
+          "amount": 1744,
+          "amountPerShare": 0.000006836266708478696,
+          "shareOfSupplyPct": 0.001,
+          "entryValueUsd": 4520000,
+          "averageEntryUsd": 2591.743119266055
+        },
+        {
+          "coinId": "sui",
+          "amount": 3701242,
+          "amountPerShare": 0.014508415977421505,
+          "shareOfSupplyPct": 0.089,
+          "entryValueUsd": 8271000,
+          "averageEntryUsd": 2.234655285982381
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 1,
+          "balance": 74,
+          "valueUsd": 35000,
+          "sourceUrl": "https://s206.q4cdn.com/265218871/files/doc_financials/2025/q3/d6734f9b-253c-4e49-b7e4-112a2600c73b.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 21,
+          "balance": 1744,
+          "valueUsd": 108000,
+          "sourceUrl": "https://s206.q4cdn.com/265218871/files/doc_financials/2025/q3/d6734f9b-253c-4e49-b7e4-112a2600c73b.pdf"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "sui",
+          "type": "buy",
+          "change": 137163,
+          "balance": 3701242,
+          "valueUsd": 479000,
+          "sourceUrl": "https://s206.q4cdn.com/265218871/files/doc_financials/2025/q3/d6734f9b-253c-4e49-b7e4-112a2600c73b.pdf"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 73,
+          "balance": 73,
+          "valueUsd": 2193000,
+          "sourceUrl": "https://s206.q4cdn.com/265218871/files/doc_financials/2025/q2/f821ae11-0f00-407c-b48a-ab440e9ee3b0.pdf"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "ethereum",
+          "type": "buy",
+          "change": 1726,
+          "balance": 1726,
+          "valueUsd": 4412000,
+          "sourceUrl": "https://s206.q4cdn.com/265218871/files/doc_financials/2025/q2/f821ae11-0f00-407c-b48a-ab440e9ee3b0.pdf"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "sui",
+          "type": "buy",
+          "change": 3564079,
+          "balance": 3564079,
+          "valueUsd": 7792000,
+          "sourceUrl": "https://s206.q4cdn.com/265218871/files/doc_financials/2025/q2/f821ae11-0f00-407c-b48a-ab440e9ee3b0.pdf"
+        }
+      ]
+    },
+    "terawulf": {
+      "capturedAt": "2026-12-15T04:56:39.697Z",
+      "name": "TeraWulf",
+      "symbol": "WULF.US",
+      "website": "https://www.terawulf.com/",
+      "twitter": "terawulfinc?lang=en",
+      "mNav": null,
+      "treasuryPerShareUsd": 0.00035825653089283994,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 4,
+          "amountPerShare": 8.016514018878891e-9,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4,
+          "balance": 4,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-25-000099/wulf-20250930.htm"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -17,
+          "balance": 0,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-25-000061/wulf-20250630.htm"
+        },
+        {
+          "date": 1743379200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 12,
+          "balance": 17,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-25-000038/wulf-20250331.htm"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -10,
+          "balance": 5,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-24-000147/wulf-20240930.htm"
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -13,
+          "balance": 15,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-24-000124/wulf-20240630.htm"
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -15,
+          "balance": 28,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-24-000103/wulf-20240331.htm"
+        },
+        {
+          "date": 1703980800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 43,
+          "balance": 43,
+          "valueUsd": null,
+          "sourceUrl": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-24-000103/wulf-20240331.htm"
+        }
+      ]
+    },
+    "gamestop-corp": {
+      "capturedAt": "2026-12-15T04:56:40.804Z",
+      "name": "GameStop Corp.",
+      "symbol": "GME.US",
+      "website": "https://investor.gamestop.com/overview/default.aspx",
+      "twitter": "gamestop",
+      "mNav": 126253.93,
+      "treasuryPerShareUsd": 0.0000885823891078297,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 1,
+          "amountPerShare": 1.9821605550049554e-9,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1774310400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -4709,
+          "balance": 1,
+          "valueUsd": 368000000,
+          "sourceUrl": "https://www.businesswire.com/news/home/20260324496659/en/GameStop-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Results"
+        },
+        {
+          "date": 1748390400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 4710,
+          "balance": 4710,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.gamestop.com/news-releases/news-details/2025/GameStop-Announces-Purchase-of-Bitcoin/default.aspx"
+        }
+      ]
+    },
+    "bitfarms-ltd": {
+      "capturedAt": "2026-12-15T04:56:41.941Z",
+      "name": "Keel Infrastructure (formerly Bitfarms)",
+      "symbol": "KEEL.US",
+      "website": "https://www.keelinfra.com/",
+      "twitter": "keelinfra_",
+      "mNav": null,
+      "treasuryPerShareUsd": null,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 0,
+          "amountPerShare": 0,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1793836800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -1558,
+          "balance": 0,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.keelinfra.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results"
+        },
+        {
+          "date": 1778457600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -269,
+          "balance": 1558,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.keelinfra.com/news-releases/news-release-details/keel-infrastructure-reports-first-quarter-2026-results"
+        },
+        {
+          "date": 1762905600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 169,
+          "balance": 1827,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.keelinfra.com/news-releases/news-release-details/bitfarms-reports-third-quarter-2025-results"
+        },
+        {
+          "date": 1759190400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 256,
+          "balance": 1658,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.bitfarms.com/static-files/315072ca-892c-40a0-b0b4-3c4524efdf49"
+        },
+        {
+          "date": 1754870400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 226,
+          "balance": 1402,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.bitfarms.com/news-releases/news-release-details/bitfarms-reports-second-quarter-2025-results"
+        },
+        {
+          "date": 1751241600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 10,
+          "balance": 1176,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.bitfarms.com/static-files/80290034-7e7b-489c-be9f-f122e730b5d8"
+        },
+        {
+          "date": 1747094400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 14,
+          "balance": 1166,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.bitfarms.com/news-releases/news-release-details/bitfarms-reports-first-quarter-2025-results"
+        },
+        {
+          "date": 1738713600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 218,
+          "balance": 1152,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.bitfarms.com/news-events/press-releases/detail/288/bitfarms-provides-january-2025-productionand-operations"
+        },
+        {
+          "date": 1735776000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 64,
+          "balance": 934,
+          "valueUsd": null,
+          "sourceUrl": "https://www.globenewswire.com/news-release/2025/01/02/3003458/0/en/Bitfarms-Provides-December-2024-Production-and-Operations-Update.html"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -277,
+          "balance": 870,
+          "valueUsd": null,
+          "sourceUrl": "https://investor.bitfarms.com/news-events/press-releases/detail/281/bitfarms-provides-november-2024-productionand-operations?utm_content=318080934&utm_medium=social&utm_source=twitter&hss_channel=tw-937852625084669952"
+        },
+        {
+          "date": 1727654400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 44,
+          "balance": 1147,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1725062400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 87,
+          "balance": 1103,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1722384000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 111,
+          "balance": 1016,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1719705600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 55,
+          "balance": 905,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1717113600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 20,
+          "balance": 850,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1714435200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 24,
+          "balance": 830,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1711843200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 2,
+          "balance": 806,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1706745600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 419,
+          "balance": 804,
+          "valueUsd": null,
+          "sourceUrl": null
+        },
+        {
+          "date": 1679270400000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -20,
+          "balance": 385,
+          "valueUsd": null,
+          "sourceUrl": "https://bitfarms.com/investors/sec-filings/all-sec-filings/content/0001213900-23-021559/0001213900-23-021559.pdf"
+        },
+        {
+          "date": 1672444800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -2896,
+          "balance": 405,
+          "valueUsd": null,
+          "sourceUrl": "https://bitfarms.com/investors/sec-filings/all-sec-filings/content/0001213900-23-021559/0001213900-23-021559.pdf"
+        },
+        {
+          "date": 1640908800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 3301,
+          "balance": 3301,
+          "valueUsd": null,
+          "sourceUrl": "https://bitfarms.com/investors/sec-filings/all-sec-filings/content/0001213900-23-021559/0001213900-23-021559.pdf"
+        }
+      ]
+    },
+    "bitdeer-technologies-group": {
+      "capturedAt": "2026-12-15T04:56:43.083Z",
+      "name": "Bitdeer Technologies Group",
+      "symbol": "BTDR.US",
+      "website": "https://www.bitdeer.com/",
+      "twitter": "BitdeerOfficial",
+      "mNav": null,
+      "treasuryPerShareUsd": null,
+      "holdings": [
+        {
+          "coinId": "bitcoin",
+          "amount": 0,
+          "amountPerShare": 0,
+          "shareOfSupplyPct": 0,
+          "entryValueUsd": null,
+          "averageEntryUsd": null
+        }
+      ],
+      "transactions": [
+        {
+          "date": 1771632000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -943.1,
+          "balance": 0,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/2025136775266550191"
+        },
+        {
+          "date": 1770940800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -179.9,
+          "balance": 943.1,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial"
+        },
+        {
+          "date": 1770681600000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -487,
+          "balance": 1530,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-january-2026-production-and-operations-update"
+        },
+        {
+          "date": 1768176000000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -162,
+          "balance": 2017,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-december-2025-production-and-operations-update"
+        },
+        {
+          "date": 1765756800000,
+          "coinId": "bitcoin",
+          "type": "sell",
+          "change": -54,
+          "balance": 2179,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-november-2025-production-and-operations-update"
+        },
+        {
+          "date": 1762732800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 204,
+          "balance": 2233,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-october-2025-production-and-operations-update"
+        },
+        {
+          "date": 1760400000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 95,
+          "balance": 2029,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-september-2025-production-and-operations"
+        },
+        {
+          "date": 1757116800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 267.9,
+          "balance": 1934.9,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1964185674464317752"
+        },
+        {
+          "date": 1755043200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 66,
+          "balance": 1667,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-july-2025-production-and-operations-update"
+        },
+        {
+          "date": 1752883200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 155.6,
+          "balance": 1601,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1946463085109391390"
+        },
+        {
+          "date": 1750377600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 36.9,
+          "balance": 1446,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1936301114112327912"
+        },
+        {
+          "date": 1749859200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 33,
+          "balance": 1409,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1933867301184679975"
+        },
+        {
+          "date": 1749168000000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 31.9,
+          "balance": 1376,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1931206300509348099"
+        },
+        {
+          "date": 1748563200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 33.1,
+          "balance": 1344,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1928714009303195795"
+        },
+        {
+          "date": 1747958400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 25.7,
+          "balance": 1311,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1926128987731804461"
+        },
+        {
+          "date": 1747353600000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 27.1,
+          "balance": 1285,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1923579858153517274"
+        },
+        {
+          "date": 1746748800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 23.7,
+          "balance": 1258,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1921090828543352891"
+        },
+        {
+          "date": 1745539200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 61.4,
+          "balance": 1234,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1915985222555853261"
+        },
+        {
+          "date": 1743811200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 30,
+          "balance": 1173,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1908382822936830335"
+        },
+        {
+          "date": 1743206400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 338,
+          "balance": 1143,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1905869043611156881"
+        },
+        {
+          "date": 1738886400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 18,
+          "balance": 805,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1888089189549588699"
+        },
+        {
+          "date": 1738540800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 147,
+          "balance": 787,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1886394087919509668"
+        },
+        {
+          "date": 1736726400000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 46,
+          "balance": 640,
+          "valueUsd": null,
+          "sourceUrl": "https://x.com/BitdeerOfficial/status/1877963846629106040"
+        },
+        {
+          "date": 1736467200000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 151,
+          "balance": 594,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-december-2024-production-and-operations-update"
+        },
+        {
+          "date": 1732924800000,
+          "coinId": "bitcoin",
+          "type": "buy",
+          "change": 443,
+          "balance": 443,
+          "valueUsd": null,
+          "sourceUrl": "https://ir.bitdeer.com/news-releases/news-release-details/bitdeer-announces-november-2024-production-and-operations-update"
         }
       ]
     }

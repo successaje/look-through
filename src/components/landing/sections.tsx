@@ -74,7 +74,7 @@ export function BoardPreview() {
 
 const PIPELINE = [
   { n: "01", title: "What they hold", body: "CoinGecko's public treasury data: every disclosed purchase, the running balance, and the crypto behind each share.", source: "CoinGecko API · treasury endpoints" },
-  { n: "02", title: "What the token costs", body: "Live prices, volume and seven-day history for 56 tokenized shares across five issuers, matched to their companies by ticker.", source: "CoinGecko API · market data" },
+  { n: "02", title: "What the token costs", body: "Live prices, volume and seven-day history for every tokenized share across five issuers, matched to their companies by ticker.", source: "CoinGecko API · market data" },
   { n: "03", title: "What ranks ahead", body: "Debt, preferred stock and fully diluted share counts read from company filings, each with its date and a link to the source.", source: "Company disclosures" },
   { n: "04", title: "What you could sell for", body: "A real routed quote for your size across every Solana venue, so the discount you see is the discount you would get.", source: "Jupiter" },
 ];
