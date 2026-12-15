@@ -2,7 +2,11 @@
 
 **What you really buy when you buy a crypto treasury stock on Solana.**
 
-Public companies hold millions of SOL, BTC and ETH, and their shares now trade on Solana as tokens, around the clock. Look-Through shows what each share is backed by, what ranks ahead of you, and what you could actually sell it for.
+Public companies hold billions of dollars of SOL, BTC and ETH, and their shares now trade on Solana as tokens, around the clock. Look-Through answers three questions about any of them, in plain English:
+
+1. **What is this share backed by?** How much crypto stands behind each share, and what you pay for every $1.00 of it.
+2. **What ranks ahead of me?** Lenders, preferred stock, and the shares that do not exist yet but will.
+3. **What could I actually sell it for?** A live quote for your real position size, not the price on the screen.
 
 **Live app: https://look-through-psi.vercel.app**
 
@@ -15,6 +19,44 @@ Built for [Long Tail](https://superteam.fun/earn/hackathon/long-tail/), the Coin
 | ![The board: every treasury share on Solana with its look-through price](docs/screenshots/board.png) | ![Company page: headline figure, four stats and tabs](docs/screenshots/company.png) |
 
 ![Compare: two companies on one shared dollar scale](docs/screenshots/compare.png)
+
+## A worked example
+
+Forward Industries holds about 8.7 million SOL. Its tokenized share trades on Solana for about $2.45. Here is what Look-Through showed for it on 15 December 2026:
+
+| What you count | You pay, per $1.00 of SOL | In plain English |
+|---|---|---|
+| Just the crypto and today's shares (basic) | **$0.39** | "Priced 61% below its SOL." |
+| Plus warrants and convertibles (fully diluted) | **$0.54** | The same SOL, split between more shares. |
+| Plus debt, which is paid first (after debt) | **$0.79** | "Still 21% below backing after debt and future shares." |
+
+Same share, same day, and the price doubles depending on what you count. Then the exit: put in $5,000 and a live Jupiter quote said you would get about $3,735 back if you sold straight away, because the on-chain market for this token is thin. A $25,000 position would have fetched under $4,000.
+
+That is the whole product: the headline number, the honest number, and the number you would actually get.
+
+Figures move with the market. The live app always shows current ones.
+
+## Who it is for
+
+**Someone about to buy a treasury stock.** You saw "trades at a 60% discount to NAV" on a tracker or on X. Open the company page, read the one-sentence verdict, switch lenses, and type the amount you were going to invest. You see what you would hold, what stands behind it, and what you would get back, before you spend anything.
+
+**Someone who already holds one.** Connect a wallet and run the exit check on your real balance. It quotes selling 25%, 50% and all of it across every Solana venue, so you know whether you can get out and at what cost.
+
+**Someone choosing between two.** Compare puts any two companies on the same lens and the same dollar scale, with exit quotes for both, and gives you a link to share.
+
+**Someone who wants SOL, BTC or ETH exposure and wonders if a stock is a cheaper way in.** The board ranks every company by what you pay per $1.00 of crypto, and flags the ones where the answer is "you are buying a business, not a treasury."
+
+**Analysts and writers.** Every figure has its formula, source and date on the methodology page, and every disclosed purchase links to its filing.
+
+You do not need a wallet, an account or any money to use the board, the lenses, the calculator or the exit check.
+
+## Try it in two minutes
+
+1. Open the [board](https://look-through-psi.vercel.app/board). The three cards at the top name the cheapest backing, the biggest gap between headline and reality, and the easiest token to get out of.
+2. Click the lens switch (Basic, Diluted, After debt) and watch the "You pay per $1.00" column change.
+3. Open [Forward Industries](https://look-through-psi.vercel.app/c/fwdi). Read the verdict under "In plain English".
+4. In "Try it with your own money", type an amount. The third box is a live quote.
+5. Open the "Exit and trade" tab and press the $25K preset.
 
 ## The idea
 
@@ -36,12 +78,13 @@ The headline figure everywhere is **what you pay per $1.00 of backing**. Each co
 
 ## What it does
 
-- **Board.** Every treasury company with a tokenized share on Solana: crypto held, token price, backing per share, look-through multiple, gap to the listed share, on-chain liquidity. Sort, filter by reserve asset, switch lens.
-- **Company page.** The bridge from crypto held to what is left per share, the three lenses side by side, 180 days of history, every disclosed purchase with its source, and a risk column built from that company's own numbers.
+- **Board.** Every treasury company with a tokenized share on Solana: crypto held, token price, backing per share, what you pay per $1.00, on-chain liquidity. Sort, filter by reserve asset, switch lens, or view it as a map. Three live cards summarise the cheapest backing, the widest headline gap and the deepest market.
+- **Company page.** A one-sentence verdict that changes with the lens, a calculator for your own amount, the bridge from crypto held to what is left per share, 180 days of history, every disclosed purchase with its source, and a risk column built from that company's own numbers.
 - **Compare.** Any two companies side by side on the same lens, with a shared dollar scale, live exit quotes for each, and a shareable link for the pair.
 - **Exit check.** A real routed Jupiter quote for selling 25%, 50% and all of a position, restated as a look-through multiple at the price you would actually get. Connect a wallet to check what you already hold.
 - **Trade.** Buy or sell through Jupiter from your own wallet. Orders are built unsigned on the server and signed only in the wallet.
 - **Methodology.** Every formula, source, date and limitation.
+- **Everywhere.** Light and dark themes, a command palette (⌘K) to jump to any company, and layouts built for phone screens, including wallet in-app browsers.
 
 ## Run it
 
@@ -97,7 +140,7 @@ Attribution appears in the footer, on the board, on each company page and in the
 ## How Solana is used
 
 - Tokenized shares are SPL and Token-2022 tokens on Solana mainnet; every figure is anchored to their on-chain price and liquidity.
-- **Wallet connection** through the Wallet Standard (Phantom, Solflare, Backpack and others), with no wallet SDK dependency.
+- **Wallet connection** through the Wallet Standard (Phantom, Solflare, Backpack, MetaMask's Solana wallet and others), with no wallet SDK dependency. The picker lists wallets found in the browser first and links to the well-known ones that are missing.
 - **Token balances** read from the connected wallet over RPC, to run the exit check on what you hold.
 - **Jupiter quotes** across every Solana venue for the exit check.
 - **Signed swaps** through Jupiter: the user reviews and signs a transaction in their wallet.
@@ -119,7 +162,9 @@ src/
   components/               UI
 scripts/
   build-universe.mjs        regenerate the universe from CoinGecko
+  build-logos.mjs           regenerate company and coin logos from CoinGecko
   snapshot.mjs              regenerate the holdings seed
+video/                      the demo film: capture, composition and renderer
 ```
 
 Two decisions worth knowing about:
@@ -131,6 +176,7 @@ Two decisions worth knowing about:
 
 - **Capital structures are reviewed by hand** and so far cover three companies. Every other company is shown on the basic lens and labelled as such.
 - **Access is restricted.** Most issuers do not offer these tokens to US persons, and several exclude other jurisdictions. Look-Through does not check eligibility. Anyone can use the board, lenses and exit check without trading.
+- **Trading is lightly tested.** Wallet connection is verified with a real wallet; the swap path builds and quotes correctly but has not been exercised with a signed mainnet trade.
 - **A discount is not a forecast.** A share cannot be redeemed for the company's crypto, and nothing forces a discount to close.
 - Not investment advice. Not an offer of securities.
 
