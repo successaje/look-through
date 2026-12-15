@@ -22,11 +22,15 @@
 
   /* Browser window */
   .winwrap { position: absolute; inset: 0; z-index: 2; transform-style: preserve-3d; will-change: transform, opacity; display: none; }
-  .win { position: absolute; left: 0; top: 0; width: 1440px; transform-origin: 0 0; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 60px 120px -30px rgba(5, 10, 30, 0.55), 0 0 0 1px rgba(15, 23, 42, 0.14); will-change: transform; }
-  .bar { height: 44px; display: flex; align-items: center; gap: 9px; padding: 0 18px; background: #eceef2; border-bottom: 1px solid #d9dde4; }
+  .win { position: absolute; left: 0; top: 0; width: 1440px; transform-origin: 0 0; will-change: transform; }
+  /* MacBook lid: black bezel with a camera dot */
+  .win::before { content: ""; position: absolute; z-index: -1; left: -26px; right: -26px; top: -30px; bottom: -26px; border-radius: 36px 36px 14px 14px; background: radial-gradient(circle at 50% 15px, #30343c 0 4px, transparent 5px), #08090c; box-shadow: 0 0 0 3px #b9bcc2, 0 0 0 4px #7f838b, 0 70px 130px -30px rgba(5, 10, 30, 0.6); }
+  /* MacBook base: aluminium deck with the opening notch */
+  .win::after { content: ""; position: absolute; left: -150px; right: -150px; top: calc(100% + 29px); height: 38px; border-radius: 6px 6px 30px 30px; background: linear-gradient(to right, transparent 43.5%, #8d9097 43.5%, #a5a8ae 50%, #8d9097 56.5%, transparent 56.5%) top / 100% 11px no-repeat, linear-gradient(#eceef1 0%, #c9ccd1 45%, #8e9198 100%); box-shadow: 0 40px 60px -18px rgba(5, 10, 30, 0.55), inset 0 1px 0 #fff; }
+  .bar { height: 44px; display: flex; align-items: center; gap: 9px; padding: 0 18px; background: #eceef2; border-bottom: 1px solid #d9dde4; border-radius: 12px 12px 0 0; }
   .bar i { width: 13px; height: 13px; border-radius: 50%; display: block; }
   .bar .url { margin: 0 auto; transform: translateX(-30px); height: 28px; min-width: 520px; padding: 0 16px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 8px; background: #fff; border: 1px solid #d9dde4; color: #475467; font-size: 14px; font-weight: 500; }
-  .vp { width: 1440px; height: 900px; overflow: hidden; background: #fff; }
+  .vp { width: 1440px; height: 900px; overflow: hidden; background: #fff; border-radius: 0 0 8px 8px; }
   .vp img { display: block; width: 1440px; height: 900px; }
 
   /* Phone */
@@ -213,11 +217,11 @@ function key(kfs, t) {
   return kfs[kfs.length - 1].slice(1);
 }
 
-const BASE = 0.86;
+const BASE = 0.8;
 /** Place a browser window so the camera looks at (fx, fy) of the page at zoom z. */
 function camera(win, z, fx, fy) {
   const S = BASE * z;
-  const cy = Math.min(486 + (z - 1) * 60, 540);
+  const cy = Math.min(476 + (z - 1) * 70, 540);
   win.style.transform = `translate3d(${960 - fx * S}px,${cy - (fy + 44) * S}px,0) scale(${S})`;
 }
 /** Window entrance and exit. kind: rise | flipIn | flipOut | lift */
