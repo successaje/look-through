@@ -9,6 +9,8 @@ import { MarketClockPill } from "@/components/site/spot-ticker";
 import { BoardSkeleton, BoardTable } from "./board-table";
 import { BoardMap } from "./board-map";
 import { DataNotice } from "@/components/ui/data-notice";
+import { BoardInsights, BoardLegend } from "./board-insights";
+import { Reveal } from "@/components/ui/reveal";
 
 const RESERVES = [
   { id: "all", label: "All" },
@@ -67,6 +69,12 @@ export function BoardView() {
         </div>
       </header>
 
+      {data && (
+        <Reveal className="mt-9">
+          <BoardInsights rows={data.rows} />
+        </Reveal>
+      )}
+
       <div className="mt-9 flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
         <LensSwitch showBlurb />
         <div className="flex flex-wrap items-center gap-2.5">
@@ -114,7 +122,13 @@ export function BoardView() {
         </div>
       </div>
 
-      <section className="mt-6" aria-label="Board">
+      {view === "table" && (
+        <div className="mt-6 hidden md:block">
+          <BoardLegend />
+        </div>
+      )}
+
+      <section className="mt-4" aria-label="Board">
         {error ? (
           <DataNotice title="The board could not load" body={error.message} />
         ) : isLoading || !data ? (
@@ -131,7 +145,7 @@ export function BoardView() {
       </section>
 
       <p className="mt-6 max-w-3xl text-xs leading-relaxed text-faint">
-        “You pay per $1.00” is the token price divided by the backing behind one share under the selected lens. A star marks a company where the selected lens has no data and the strictest available lens is shown instead. Treasury and price data by CoinGecko API; liquidity and share reference prices by Jupiter.
+        “You pay per $1.00” is the token price divided by the backing behind one share under the selected lens. Select any row for the full breakdown. A star marks a company where the selected lens has no data and the strictest available lens is shown instead. Treasury and price data by CoinGecko API; liquidity and share reference prices by Jupiter.
       </p>
     </div>
   );
