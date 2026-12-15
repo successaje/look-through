@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { useBoard } from "@/lib/hooks";
 import { usdCompact } from "@/lib/format";
 import { BoardSkeleton, BoardTable } from "@/components/board/board-table";
@@ -16,10 +17,18 @@ export function Hero() {
   const live = data ? data.rows.filter((r) => r.primaryToken >= 0).length : null;
   const tokens = data ? data.rows.reduce((s, r) => s + r.tokens.length, 0) : null;
 
+  // The product frame starts tipped back and settles flat as the page scrolls, like a screen being set down in front of you.
+  const reduce = useReducedMotion();
+  const { scrollY } = useScroll();
+  const eased = useSpring(scrollY, { stiffness: 120, damping: 30, mass: 0.4 });
+  const rotateX = useTransform(eased, [0, 420], [reduce ? 0 : 9, 0]);
+  const scale = useTransform(eased, [0, 420], [reduce ? 1 : 0.965, 1]);
+
   return (
     <section className="relative overflow-hidden">
       {/* A soft wash of the brand colour behind the product, nothing more. */}
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[640px]" style={{ background: "radial-gradient(60% 55% at 50% 0%, var(--lens-soft), transparent 70%)" }} aria-hidden />
+      <div className="dot-field pointer-events-none absolute inset-x-0 top-0 h-[640px]" aria-hidden />
 
       <div className="relative mx-auto max-w-[1200px] px-4 pt-16 sm:px-6 sm:pt-24">
         <div className="mx-auto max-w-4xl text-center">
@@ -45,8 +54,8 @@ export function Hero() {
         </div>
 
         {/* The product itself, live. */}
-        <div className="rise mt-14 sm:mt-20" style={rise(4)}>
-          <div className="overflow-hidden rounded-xl border border-line bg-raised shadow-frame">
+        <div className="rise mt-14 sm:mt-20" style={{ ...rise(4), perspective: 1600 }}>
+          <motion.div style={{ rotateX, scale, transformOrigin: "50% 0%" }} className="overflow-hidden rounded-xl border border-line bg-raised shadow-frame">
             <div className="flex items-center gap-3 border-b border-line bg-sunken px-4 py-3">
               <span className="flex gap-1.5" aria-hidden>
                 <span className="size-2.5 rounded-full bg-line-strong" />
@@ -60,7 +69,7 @@ export function Hero() {
               </span>
             </div>
             <div className="p-2 sm:p-3">{data ? <BoardTable board={data} rows={data.rows} limit={6} /> : <BoardSkeleton rows={6} />}</div>
-          </div>
+          </motion.div>
         </div>
 
         <dl className="mt-10 grid grid-cols-1 divide-y divide-line rounded-xl border border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">

@@ -181,6 +181,25 @@ body {
   box-shadow: var(--shadow-card);
 }
 
+/* A surface that is a link: it lifts a little when pointed at. */
+.card-hover {
+  transition: transform 0.25s var(--ease-out-quint), box-shadow 0.25s var(--ease-out-quint), border-color 0.25s;
+}
+.card-hover:hover {
+  transform: translateY(-3px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-pop);
+}
+
+/* Faint dotted field behind a hero, fading out toward the edges. */
+.dot-field {
+  background-image: radial-gradient(var(--line-strong) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(60% 60% at 50% 30%, #000 0%, transparent 75%);
+  -webkit-mask-image: radial-gradient(60% 60% at 50% 30%, #000 0%, transparent 75%);
+  opacity: 0.55;
+}
+
 .skeleton {
   border-radius: 6px;
   background: linear-gradient(90deg, var(--bg-sunken) 25%, var(--line) 50%, var(--bg-sunken) 75%);

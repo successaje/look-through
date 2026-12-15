@@ -23,7 +23,7 @@ export function Tour() {
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {FEATURES.map((f, i) => (
             <Reveal key={f.title} delay={i * 0.06} className="h-full">
-              <Link href={f.href} className="card group flex h-full flex-col p-6 transition-shadow duration-200 hover:shadow-pop">
+              <Link href={f.href} className="card card-hover group flex h-full flex-col p-6">
                 <span className="grid size-10 place-items-center rounded-lg bg-lens-soft text-lens">
                   <f.icon className="size-5" strokeWidth={1.8} />
                 </span>
