@@ -10,6 +10,8 @@ Public companies hold billions of dollars of SOL, BTC and ETH, and their shares 
 
 **Live app: https://look-through-psi.vercel.app**
 
+**Demo video (1:54): https://x.com/finishr/status/2132875148101349700**
+
 Built for [Long Tail](https://superteam.fun/earn/hackathon/long-tail/), the CoinGecko API hackathon on Solana (Trading & Financial Markets track).
 
 ![Landing page: the headline above the live board](docs/screenshots/landing.png)
