@@ -23,6 +23,8 @@ import { ExitCheck } from "./exit-check";
 import { HistoryChart } from "./history-chart";
 import { LensLadder } from "./lens-ladder";
 import { TradePanel } from "./trade-panel";
+import { Stake } from "./stake";
+import { verdict } from "@/lib/verdict";
 import { multipleTone } from "@/lib/tone";
 
 export function CompanyView({ id, fallbackName, ticker }: { id: string; fallbackName: string; ticker: string }) {
@@ -59,9 +61,9 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
   const price = hasMarket ? token!.price : row.share.price;
   const lead = row.reserves[0];
   const single = row.reserves.length === 1 || row.reserves[1].valueUsd < 0.05 * row.cryptoValueUsd;
-  const implied = single ? impliedAssetPrice(view?.multiple ?? null, lead.spotUsd) : null;
+  const implied = single && row.kind !== "operating" ? impliedAssetPrice(view?.multiple ?? null, lead.spotUsd) : null;
   const empty = !!view && view.backingPerShare <= 0;
-  const discount = view?.multiple != null && view.multiple < 1;
+  const say = verdict(row, lenses, lens, view);
   const cap = row.capital;
   const liabilities = (cap?.debtUsd ?? 0) + (cap?.preferredUsd ?? 0);
   const dilution = cap?.dilutedShares && cap.commonShares ? cap.dilutedShares / cap.commonShares - 1 : null;
@@ -115,41 +117,46 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
           <div className="relative">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="flex items-center gap-1.5 text-sm text-muted">
-                You pay, per $1.00 of {single ? lead.symbol : "crypto"}
-                <Hint>{GLOSSARY.youPay}</Hint>
+                {row.kind === "operating" && !empty ? (
+                  <>Share of the price that is {single ? lead.symbol : "crypto"}</>
+                ) : (
+                  <>
+                    You pay, per $1.00 of {single ? lead.symbol : "crypto"}
+                    <Hint>{GLOSSARY.youPay}</Hint>
+                  </>
+                )}
               </p>
               <LensSwitch />
             </div>
             {empty ? (
-              <>
-                <p className="display mt-6 text-[2.2rem] text-premium sm:text-[2.6rem]">Nothing left after debt.</p>
-                <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-muted">
-                  On this lens, {row.name}&apos;s debt and preferred stock are larger than the crypto it holds. Shareholders are paying for the chance that the crypto rises or the debt converts.
-                </p>
-              </>
+              <p className="display mt-6 text-[2.2rem] text-premium sm:text-[2.6rem]">Nothing left after debt.</p>
             ) : (
               <>
                 <p className={cn("mt-4 text-[4rem] font-semibold leading-none tracking-[-0.04em] sm:text-[5.25rem]", multipleTone(view?.multiple))}>
-                  <Num value={view?.multiple} format={perDollar} />
+                  {row.kind === "operating" ? <span className="num text-fg">{smallPct(view?.multiple ? 1 / view.multiple : null)}</span> : <Num value={view?.multiple} format={perDollar} />}
                 </p>
-                <DollarMeter multiple={view?.multiple ?? null} size="lg" className="mt-6" />
-                <div className="mt-2 flex justify-between text-xs text-faint">
-                  <span className="num">$0</span>
-                  <span className="num">$1.00 · price equals backing</span>
-                  <span className="num">$2.00</span>
-                </div>
-                <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">
-                  {view?.multiple == null
-                    ? "No price is available for this share right now."
-                    : row.kind !== "treasury"
-                      ? `Crypto explains only ${((1 / view.multiple) * 100).toFixed(view.multiple > 20 ? 1 : 0)}% of this price. The rest is the business.`
-                      : discount
-                        ? `A ${pct(view.premium).replace("−", "")} discount on the ${LENS_COPY[lens].label.toLowerCase()} lens.`
-                        : `A ${pct(view.premium).replace("+", "")} premium on the ${LENS_COPY[lens].label.toLowerCase()} lens.`}
-                  {fellBack && " The lens you selected has no reviewed data here, so the strictest available one is shown."}
-                </p>
+                {row.kind !== "operating" && (
+                  <>
+                    <DollarMeter multiple={view?.multiple ?? null} size="lg" className="mt-6" />
+                    <div className="mt-2 flex justify-between text-xs text-faint">
+                      <span className="num">$0</span>
+                      <span className="num">$1.00 · price equals backing</span>
+                      <span className="num">$2.00</span>
+                    </div>
+                  </>
+                )}
               </>
             )}
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div key={say.headline} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }} className="mt-6 border-t border-line pt-5">
+                <p className="label">In plain English</p>
+                <p className={cn("mt-2 text-xl font-semibold leading-snug tracking-[-0.02em]", say.tone === "discount" ? "text-discount" : say.tone === "premium" ? "text-premium" : "text-fg")}>{say.headline}</p>
+                <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-muted">
+                  {say.detail}
+                  {fellBack && " The lens you selected has no reviewed data here, so the strictest available one is shown."}
+                </p>
+              </motion.div>
+            </AnimatePresence>
           </div>
         </div>
 
@@ -203,7 +210,7 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
       )}
 
       {/* Tabs */}
-      <div role="tablist" aria-label="Company detail" className="no-scrollbar sticky top-14 z-30 -mx-4 mt-9 flex gap-1 overflow-x-auto border-b border-line bg-bg/85 px-4 backdrop-blur-xl sm:-mx-6 sm:px-6">
+      <div role="tablist" aria-label="Company detail" className="no-scrollbar sticky top-16 z-30 -mx-4 mt-9 flex items-center gap-1 overflow-x-auto border-b border-line bg-bg/85 px-4 backdrop-blur-xl sm:-mx-6 sm:px-6">
         {tabs.map((t) => {
           const on = t.id === tab;
           return (
@@ -221,6 +228,19 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
             </button>
           );
         })}
+        <p className="ml-auto hidden shrink-0 items-center gap-2 pl-4 text-sm text-muted md:flex">
+          <span className="num font-medium text-fg">{token?.symbol ?? row.ticker}</span>
+          {empty ? (
+            <span className="text-premium">nothing left after debt</span>
+          ) : row.kind === "operating" ? (
+            <span>operating business</span>
+          ) : (
+            <>
+              <span className={cn("num font-semibold", multipleTone(view?.multiple))}>{perDollar(view?.multiple)}</span>
+              <span className="text-faint">per $1.00 · {LENS_COPY[lens].short.toLowerCase()}</span>
+            </>
+          )}
+        </p>
       </div>
 
       <AnimatePresence mode="wait" initial={false}>
@@ -236,6 +256,12 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
           className="mt-7 min-h-[420px]"
         >
           {tab === "overview" && (
+            <div className="space-y-5">
+            {price != null && view && (
+              <Panel title="Try it with your own money" description="Type an amount to see what you would hold, what stands behind it, and what you would get back if you sold straight away.">
+                <Stake row={row} token={hasMarket ? token : undefined} view={view} lens={lens} price={price} />
+              </Panel>
+            )}
             <div className="grid gap-5 lg:grid-cols-[1.15fr_1fr]">
               <Panel title="From the crypto to your share" description="What the company holds, what is paid out first, and what is left for each share.">
                 <Bridge row={row} price={price} />
@@ -259,6 +285,7 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
                   </Panel>
                 )}
               </div>
+            </div>
             </div>
           )}
 
@@ -337,6 +364,13 @@ function Loaded({ detail }: { detail: CompanyDetail }) {
 }
 
 /* ---------- building blocks ---------- */
+
+/** A share of the price as a percentage, without rounding a small one down to zero. */
+function smallPct(ratio: number | null): string {
+  if (ratio === null || !Number.isFinite(ratio)) return "—";
+  const p = ratio * 100;
+  return p < 0.1 ? "<0.1%" : `${p.toFixed(p < 10 ? 1 : 0)}%`;
+}
 
 function Panel({ title, description, children }: { title: string; description?: string; children: React.ReactNode }) {
   return (
